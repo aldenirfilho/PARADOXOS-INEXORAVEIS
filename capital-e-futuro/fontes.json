@@ -1,0 +1,87 @@
+{
+  "title": "O custo do medo e o potencial do capital",
+  "web_revision_date": "2026-12-18",
+  "original_pdf_date": "2026-11-17",
+  "verification_scope": "Quatro referências estruturantes da síntese web; não representa revalidação integral dos acervos históricos.",
+  "indicators": [
+    {
+      "id": "sipri-military-2025",
+      "publisher": "SIPRI",
+      "label": "Gasto militar mundial em 2025",
+      "value": 2887,
+      "unit": "USD billion per year",
+      "reference_year": 2025,
+      "publication_date": "2026-04",
+      "type": "annual expenditure estimate",
+      "scope": "Global; includes more than arms procurement",
+      "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025"
+    },
+    {
+      "id": "wfe-equities-2025",
+      "publisher": "World Federation of Exchanges",
+      "label": "Capitalização acionária global ao final de 2025",
+      "value": 151.94,
+      "unit": "USD trillion",
+      "reference_year": 2025,
+      "publication_date": "2026-02-27",
+      "type": "market value stock",
+      "scope": "WFE equity market capitalisation; not cash available for withdrawal",
+      "url": "https://www.world-exchanges.org/news/articles/new-wfe-data-public-markets-post-strong-growth-2025-despite-geopolitical-instability"
+    },
+    {
+      "id": "unctad-sdg-gap-2026",
+      "publisher": "UNCTAD",
+      "label": "Lacuna anual estimada de financiamento dos ODS",
+      "value": 4.3,
+      "unit": "USD trillion per year",
+      "publication_date": "2026-12-07",
+      "type": "estimated financing gap",
+      "scope": "Developing countries; not the consolidated cost of all global social and environmental problems",
+      "url": "https://unctad.org/news/affordable-finance-key-keeping-development-track-says-un-debt-conference"
+    },
+    {
+      "id": "unep-adaptation-needs-2035",
+      "publisher": "UNEP / PNUMA",
+      "label": "Necessidades anuais estimadas de financiamento da adaptação para 2035",
+      "value": 305,
+      "unit": "USD billion per year",
+      "constant_price_year": 2024,
+      "target_year": 2035,
+      "publication_date": "2026-11-04",
+      "type": "estimated financing needs",
+      "scope": "Developing countries; predominantly public or mixed interventions; not the exact net financing gap",
+      "url": "https://www.unep.org/en/publications/report/adaptation-gap-report-2026",
+      "full_report": "https://wedocs.unep.org/handle/20.500.11822/50093"
+    }
+  ],
+  "scenario_method": {
+    "public_base_usd_billion_per_year": 2887,
+    "public_reallocation_percentages": [
+      10,
+      20,
+      30
+    ],
+    "public_gross_scenarios_usd_billion_per_year": [
+      288.7,
+      577.4,
+      866.1
+    ],
+    "private_annual_targets_usd_billion": [
+      100,
+      300,
+      600
+    ],
+    "private_targets_status": "Independent editorial hypotheses of new productive investment, not withdrawals from market capitalisation or funds already mobilised",
+    "public_central_allocation_usd_billion": {
+      "education": 97,
+      "nutrition": 13,
+      "adaptation": 150,
+      "health_and_social_protection": 120,
+      "water_and_sanitation": 65,
+      "science_and_technology": 50,
+      "biodiversity": 35,
+      "transition_diplomacy_and_execution": 47.4
+    },
+    "limitations": "Gross illustrative amounts. Execution rates are assumptions. No impact forecast, automatic transfer, consolidated needs total, inflation adjustment or guarantee of availability. Allocation choices are not independently costed programmes."
+  }
+}

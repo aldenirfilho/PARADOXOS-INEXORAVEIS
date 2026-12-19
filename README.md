@@ -2,31 +2,43 @@
 
 **Idealização:** Aldenir Rocha de Oliveira Filho · Projeto 360X Brasil.
 
-Site público em português sobre saúde, recursos, defesa, mercados e memória RAM. O conteúdo parte do material fornecido pelo autor, com estimativas declaradas, limites metodológicos e um simulador de cenários.
+Ensaios públicos sobre recursos, escolhas coletivas e qualidade de vida. A atualização de **18/12/2026** integra **O custo do medo e o potencial do capital**, com síntese em HTML, cenários, referências e o PDF original de 22 páginas.
 
-## Conteúdo
+## Ler o projeto
 
-- Proposta ilustrativa de unidades de terapia intensiva e centros de cuidado ao neurodesenvolvimento.
-- Comparação de ordens de grandeza entre implantação, custeio e referências de gastos anuais.
-- Distinção entre valor de mercado e recursos disponíveis.
-- Seção sobre memória RAM reproduzindo a abordagem do material de origem.
-- Simulador com parâmetros editáveis e exportação de cenários.
-- Referências, premissas e limitações.
+- [Página principal](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/)
+- [O custo do medo e o potencial do capital](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/capital-e-futuro/)
+- [PDF completo — edição de 17/11/2026](capital-e-futuro/Paradoxos_Inexoraveis_O_Custo_do_Medo_e_o_Potencial_do_Capital.pdf)
+- [O Preço do Medo — dossiê e comparações revistas](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/preco-do-medo/)
+- [Coleção de Paradoxos no Realmetaverso](https://aldenirfilho.github.io/realmetaverso/paradoxos/)
+- [Códice III no Projeto 360X Mundo](https://aldenirfilho.github.io/projeto-360x-mundo/codice-iii.html)
+
+## Escopo da atualização
+
+1. Síntese web com quatro fontes primárias verificadas em 18/12/2026, distinguindo os anos-base.
+2. Cenários públicos de 10%, 20% e 30% do gasto militar mundial de 2025: possibilidades brutas, não recursos já disponíveis.
+3. Separação entre despesa pública anual, capitalização acionária e novo investimento privado.
+4. Alocação ilustrativa e simulador de realocação e execução, com limites explícitos.
+5. Integração aos acervos existentes, preservando os nove códices e suas edições.
+6. Revisão do Fólio VI de O Preço do Medo: a soma antiga de estimativas não demonstrava o custo consolidado de resolver todos os problemas.
+
+## Edições preservadas
+
+O estudo de saúde, mercados e memória RAM da página principal registra premissas fornecidas pelo autor em outubro de 2026. Seus parâmetros e estatísticas não foram integralmente revalidados nesta atualização. O simulador original continua em `/#simulador`.
+
+O dossiê de novembro e seus dois PDFs históricos foram preservados. O novo PDF de 22 páginas é um ensaio distinto, identificado por título e data. A atualização web não altera silenciosamente os documentos anteriores.
+
+## Método
+
+Valores de mercado não equivalem a dinheiro em caixa. Orçamentos públicos não são intercambiáveis com investimentos privados. Necessidades, lacunas financeiras e metas políticas podem ter escopos sobrepostos e bases de preços diferentes; não devem ser somadas automaticamente.
+
+As propostas dependem de acordos internacionais, segurança, capacidade de execução, equipes, manutenção, investimentos adicionais e avaliação de resultados. São cenários educativos e escolhas editoriais; não constituem orçamento executivo, garantia de impacto, protocolo clínico ou recomendação de investimento.
+
+Referências e datas estão na nova página e em [fontes.json](capital-e-futuro/fontes.json). Consulte o [registro de mudanças](ATUALIZACOES.md).
 
 ## Publicação
 
-Arquivo principal: `index.html`. O site não requer servidor de aplicação, instalação de dependências ou cadastro de visitantes.
+Site estático no GitHub Pages, branch `main`, raiz do repositório. A página principal respondeu HTTP 200 na verificação de 18/12/2026. A implantação do conteúdo novo deve ser conferida depois do envio.
 
-Endereço previsto no GitHub Pages, após a ativação e implantação:
+Acesso gratuito, sem cadastro, anúncios ou rastreamento incorporado pela atualização. A leitura e as tabelas da nova página funcionam sem JavaScript; os controles do simulador dependem dele. Arquivos locais e fontes do sistema. Esta revisão não altera as licenças dos acervos ou dos materiais de terceiros.
 
-https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/
-
-A existência deste repositório não comprova que o GitHub Pages já esteja ativo.
-
-Para publicar pela branch: **Settings → Pages → Deploy from a branch → main → /(root) → Save**.
-
-## Limites
-
-Os valores são cenários ilustrativos do material fornecido; esta edição não constitui auditoria independente das estatísticas, orçamento executivo, protocolo clínico ou recomendação de investimento. Quantidades de unidades não comprovam cobertura assistencial efetiva. Estoque patrimonial não equivale a caixa disponível, e projeções não devem ser tratadas como despesas já realizadas.
-
-Edição preparada em 22 de outubro de 2026.

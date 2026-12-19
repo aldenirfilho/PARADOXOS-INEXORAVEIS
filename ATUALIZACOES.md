@@ -1,0 +1,31 @@
+# Atualizações editoriais
+
+## 18/12/2026 — Capital e futuro
+
+- Nova leitura `capital-e-futuro/`: síntese do ensaio, referências, prioridades propostas e simulador de cenários públicos.
+- Integração do PDF de 22 páginas, edição original de **17/11/2026**, sem alteração de seu conteúdo.
+- Destaque na página principal e links para o acervo do Realmetaverso e o Códice III do Projeto 360X Mundo.
+- Preservação das nove edições/códices do acervo e dos dois PDFs anteriores do dossiê.
+
+### Revisão metodológica
+
+- SIPRI: **US$ 2,887 trilhões** refere-se ao gasto militar mundial de **2025**.
+- WFE: **US$ 151,94 trilhões** é capitalização acionária no encerramento de **2025**, não caixa disponível.
+- UNCTAD: **US$ 4,3 trilhões anuais** é lacuna estimada de financiamento dos Objetivos de Desenvolvimento Sustentável nos países em desenvolvimento.
+- PNUMA: **US$ 305 bilhões anuais** são necessidades estimadas de adaptação para **2035**, em dólares constantes de **2024**; não representam gasto de 2026 nem lacuna líquida exata.
+- No Fólio VI de O Preço do Medo, a soma antiga de estimativas de fome, educação, água, biodiversidade e clima foi substituída por cenários percentuais e pela explicação dos escopos distintos. Essa soma não demonstrava um “pacote inteiro” de solução.
+- Fatos geopolíticos, arsenais, premissas locais de saúde e dados de RAM das edições históricas **não foram integralmente revalidados**.
+
+### Documento integrado
+
+Arquivo: `capital-e-futuro/Paradoxos_Inexoraveis_O_Custo_do_Medo_e_o_Potencial_do_Capital.pdf`.
+
+Edição de 17/11/2026; 22 páginas; 255.351 bytes.
+
+SHA-256: `6050c0051d4a9e5806a7c67729cfe43f8fb77ed8e0ef841e032998bc1835850a`.
+
+Este documento é distinto dos PDFs anteriores de O Preço do Medo e dos volumes do Realmetaverso.
+
+### Autoria
+
+Tema concebido por Aldenir Rocha. Síntese, revisão de fontes, organização e implementação com assistência de inteligência artificial. Conteúdo público educativo, sem incorporação de informações clínicas ou pessoais privadas.
