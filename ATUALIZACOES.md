@@ -2,6 +2,8 @@
 
 ## 21/12/2026 — Completude do Complexo
 
+- Abertura ilustrada e três esquemas acessíveis sobre estrutura, mecanismos do relato e propostas.
+- Oito atos na perspectiva do narrador, com perguntas editoriais e sem cifras ou detalhes pessoais.
 - Leitura crítica do manuscrito de 2021, com referências às páginas, contexto sobre neurodiversidade e ilustração original.
 - Adaptação da proposta das páginas 78 e 79 em seis perguntas interativas, sem envio ou armazenamento das respostas pelo site.
 - Destaque na abertura, link no acervo de Capital e futuro e opção de ampliar o texto.
