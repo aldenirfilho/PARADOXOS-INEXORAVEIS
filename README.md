@@ -2,18 +2,23 @@
 
 **Idealização:** Aldenir Rocha de Oliveira Filho · Projeto 360X Brasil.
 
-Ensaios públicos sobre recursos, escolhas coletivas e qualidade de vida. A atualização de **18/12/2026** integra **O custo do medo e o potencial do capital**, com síntese em HTML, cenários, referências e o PDF original de 22 páginas.
+Ensaios públicos sobre escolhas, neurodiversidade e qualidade de vida. Em **21/12/2026**, a coleção recebeu uma leitura crítica de **Completude do Complexo**, com seis perguntas para refletir antes de confirmar uma decisão.
 
 ## Ler o projeto
 
 - [Página principal](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/)
+- [Completude do Complexo](completude-do-complexo/) · [Seis perguntas](completude-do-complexo/#perguntas)
 - [O custo do medo e o potencial do capital](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/capital-e-futuro/)
 - [PDF completo — edição de 17/11/2026](capital-e-futuro/Paradoxos_Inexoraveis_O_Custo_do_Medo_e_o_Potencial_do_Capital.pdf)
 - [O Preço do Medo — dossiê e comparações revistas](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/preco-do-medo/)
 - [Coleção de Paradoxos no Realmetaverso](https://aldenirfilho.github.io/realmetaverso/paradoxos/)
 - [Códice III no Projeto 360X Mundo](https://aldenirfilho.github.io/projeto-360x-mundo/codice-iii.html)
 
-## Escopo da atualização
+## Completude do Complexo · 21/12/2026
+
+A publicação inclui uma análise, uma ilustração original e uma lista interativa. O manuscrito e os anexos ficam fora do site. A leitura e as caixas de seleção funcionam mesmo sem JavaScript. A contagem, a limpeza das marcações e o controle de tamanho usam JavaScript local.
+
+## Capital e futuro · 18/12/2026
 
 1. Síntese web com quatro fontes primárias verificadas em 18/12/2026, distinguindo os anos-base.
 2. Cenários públicos de 10%, 20% e 30% do gasto militar mundial de 2025: possibilidades brutas, não recursos já disponíveis.
@@ -38,7 +43,7 @@ Referências e datas estão na nova página e em [fontes.json](capital-e-futuro/
 
 ## Publicação
 
-Site estático no GitHub Pages, branch `main`, raiz do repositório. A página principal respondeu HTTP 200 na verificação de 18/12/2026. A implantação do conteúdo novo deve ser conferida depois do envio.
+Site estático no GitHub Pages, branch `main`, raiz do repositório. Cada ensaio tem sua própria pasta e aparece na página principal.
 
 Acesso gratuito, sem cadastro, anúncios ou rastreamento incorporado pela atualização. A leitura e as tabelas da nova página funcionam sem JavaScript; os controles do simulador dependem dele. Arquivos locais e fontes do sistema. Esta revisão não altera as licenças dos acervos ou dos materiais de terceiros.
 

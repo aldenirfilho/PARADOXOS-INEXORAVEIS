@@ -1,5 +1,12 @@
 # Atualizações editoriais
 
+## 21/12/2026 — Completude do Complexo
+
+- Leitura crítica do manuscrito de 2021, com referências às páginas, contexto sobre neurodiversidade e ilustração original.
+- Adaptação da proposta das páginas 78 e 79 em seis perguntas interativas, sem envio ou armazenamento das respostas pelo site.
+- Destaque na abertura, link no acervo de Capital e futuro e opção de ampliar o texto.
+- A publicação exclui nomes dos envolvidos, conversas privadas, documentos e imagens do manuscrito.
+
 ## 18/12/2026 — Capital e futuro
 
 - Nova leitura `capital-e-futuro/`: síntese do ensaio, referências, prioridades propostas e simulador de cenários públicos.

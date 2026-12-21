@@ -1,0 +1,146 @@
+/* A identidade visual e a tipografia vêm da primeira edição do projeto. */
+.masthead nav { align-items: center; }
+.masthead nav a, .masthead nav button { font-size: .88rem; }
+.masthead nav a { color: var(--ink); }
+.masthead nav button, .controle button {
+  background: transparent;
+  border: 1px solid #8c794e;
+  border-radius: 4px;
+  min-height: 44px;
+  color: var(--gold);
+  padding: .5rem .9rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+.masthead nav button[aria-pressed="true"], .masthead nav button:hover, .controle button:hover {
+  background: var(--gold);
+  color: var(--bg);
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr;
+  align-items: center;
+  gap: clamp(18px, 4vw, 64px);
+  padding-block: clamp(38px, 5.2vw, 80px);
+}
+.hero > div { min-width: 0; }
+.hero h1 { font-size: clamp(3rem, 6.9vw, 5.75rem); line-height: 1.01; }
+.hero h1 em { color: #ebbd73; }
+.lede { font-size: clamp(1rem, 1.6vw, 1.17rem); max-width: 48ch; }
+.voo {
+  width: 100%;
+  height: auto;
+  display: block;
+  mask-image: radial-gradient(ellipse 66% 67% at center, black 71%, transparent 100%);
+}
+.section-nav nav { justify-content: space-between; }
+.section-nav a, .footer { font-size: .88rem; }
+.section-nav span { font-size: .75rem; }
+.leitura .section {
+  display: grid;
+  grid-template-columns: minmax(14rem, .37fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  font-size: 1.1rem;
+  line-height: 1.83;
+  padding-block: clamp(40px, 5vw, 72px);
+}
+.leitura .section > div { max-width: 66ch; }
+.leitura h2 { margin-bottom: .65em; }
+.leitura .eyebrow { font-size: .78rem; margin-bottom: .25rem; }
+.paginas, .nota, cite, .referencias p { color: var(--muted); }
+.paginas { font-size: .87rem; line-height: 1.6; }
+.nota, .referencias p { font-size: .93em; }
+.leitura p:last-child { margin-bottom: 0; }
+.leitura em { color: var(--gold); }
+.leitura blockquote {
+  margin: 2.3rem 0;
+  padding: .25rem 0 .25rem clamp(1rem, 3vw, 2rem);
+  border-left: 2px solid var(--gold);
+}
+blockquote p {
+  color: #ebc881;
+  font: italic 1.55em/1.46 var(--serif);
+  letter-spacing: -.012em;
+  margin: 0 0 .5em;
+}
+blockquote cite { font: .82em/1.5 var(--sans); }
+fieldset { border: 0; margin: 1.6rem 0 1rem; padding: 0; min-width: 0; }
+fieldset label {
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 1.4em 1fr;
+  align-items: start;
+  gap: .89em;
+  padding: .9em .3em;
+  font-size: 1em;
+  line-height: 1.55;
+  border-top: 1px solid var(--line);
+}
+fieldset label:last-child { border-bottom: 1px solid var(--line); }
+fieldset label:focus-within, fieldset label:hover { background-color: var(--panel); }
+input[type="checkbox"] { width: 1.2em; height: 1.2em; margin: .17em 0 0 .12em; font: inherit; accent-color: var(--cyan); cursor: pointer; }
+input:checked + span { color: var(--cyan); }
+.controle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--cyan);
+  gap: 1rem;
+  margin-block: 1rem;
+  font-size: .9em;
+}
+.controle button { font-size: .95em; }
+.referencias { padding-inline-start: 1.15em; }
+.referencias li { margin-top: 1.2em; padding-inline-start: .3em; }
+.referencias p { margin-block: .25em 0; }
+.footer a { text-decoration: underline; min-height: 44px; display: inline-flex; align-items: center; }
+@media screen {
+  .ampliado .leitura .section, .ampliado .lede { font-size: 1.32rem; line-height: 1.95; }
+  .ampliado .leitura .section > div { max-width: 55ch; }
+}
+@media (max-width: 900px) {
+  .leitura .section { grid-template-columns: 1fr; gap: .8rem; }
+  .leitura { max-width: 700px; }
+  .hero h1 { font-size: clamp(2.65rem, 6.9vw, 4rem); }
+  .hero-actions .button { padding-inline: 14px; }
+}
+@media (max-width: 720px) {
+  .masthead-inner { min-height: auto; align-items: start; flex-direction: column; padding-block: 18px 12px; gap: 12px; }
+  .masthead nav { gap: 4px 15px; width: 100%; justify-content: space-between; }
+  .masthead nav a, .masthead nav button { font-size: .8rem; }
+  .masthead nav button { padding: .4rem .6rem; }
+  .hero { grid-template-columns: 1fr; gap: 24px; padding-block: 30px 12px; }
+  .hero h1 { font-size: clamp(2.75rem, 12.5vw, 4.5rem); margin-bottom: 18px; }
+  .hero .eyebrow { font-size: .65rem; letter-spacing: .1em; gap: 6px; }
+  .hero .eyebrow::before { display: none; }
+  .hero-actions { margin-top: 1.2rem; gap: 9px; }
+  .hero-actions .button { flex: 1 1 auto; padding: 10px 11px; font-size: .83rem; }
+  .byline { margin-top: 14px; }
+  .voo { width: min(100%, 350px); justify-self: center; }
+  .section-nav nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 6px; }
+  .section-nav a { gap: 5px; font-size: .78rem; }
+  .section-nav span { font-size: .68rem; }
+  .leitura .section { font-size: 1.03rem; }
+  blockquote p { font-size: 1.32em; }
+}
+@media (max-width: 370px) {
+  .masthead nav { gap: 4px 8px; }
+  .masthead nav a, .masthead nav button { font-size: .76rem; }
+  .section-nav nav { grid-template-columns: repeat(2, 1fr); }
+}
+@media print {
+  .voo, .controle, .footer { display: none; }
+  .hero, .leitura .section { display: block; padding-block: 12pt; font-size: 10.5pt; line-height: 1.55; }
+  .hero h1 { font-size: 30pt; }
+  .hero h1 em, blockquote p, .lede { color: var(--ink); }
+  .hero h1 br { display: none; }
+  .hero h1 em::before { content: " "; }
+  .leitura .section > div, .lede { max-width: none; }
+  .leitura h2 { font-size: 19pt; }
+  .leitura header, .leitura h2 { break-after: avoid; }
+  .leitura blockquote, fieldset label, .referencias li { break-inside: avoid; }
+  .leitura blockquote { margin-block: 1rem; }
+  .leitura .paginas { font-size: 9pt; }
+  fieldset label { padding: .6em; }
+}
