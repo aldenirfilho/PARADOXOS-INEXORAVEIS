@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="referrer" content="no-referrer">
+  <title>Inteligência e planeta · Paradoxos Inexoráveis</title>
+  <meta name="description" content="Vinte paradoxos sobre tecnologia, trabalho e natureza. Simule o consumo de energia e explore três propostas para Sobral e a bacia do Acaraú.">
+  <meta property="og:title" content="Inteligência e planeta · Quem ganha com o progresso?">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:description" content="Explore 20 paradoxos, teste o efeito rebote e conheça três propostas de ação para cuidar da água, do trabalho e dos alimentos.">
+  <meta property="og:image" content="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/inteligencia-e-planeta/raizes.webp">
+  <link rel="canonical" href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/inteligencia-e-planeta/">
+  <link rel="stylesheet" href="../capital-e-futuro/style.css">
+  <link rel="stylesheet" href="./ensaio.css">
+  <script defer src="./ensaio.js"></script>
+</head>
+<body id="topo">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">P<span>∞</span></span><span>Paradoxos<br><strong>Inexoráveis</strong></span></a>
+      <nav aria-label="Leitura">
+        <a href="../">Início</a>
+        <a href="#fontes">Fontes e método</a>
+        <button type="button" id="ampliar" aria-pressed="false" hidden>Texto maior</button>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+    <article>
+      <header class="hero wrap">
+        <div>
+          <p class="eyebrow">Ensaio 03 &nbsp; / &nbsp; Inteligência e planeta</p>
+          <h1>Quem ganha com <em>o progresso?</em></h1>
+          <p class="lede">Uma máquina pode produzir mais em menos tempo. Se o ganho vira descanso, o trabalhador recupera horas do dia. Se vira uma meta maior, ele pode terminar o turno ainda mais cansado.</p>
+          <p>O mesmo dilema aparece no gasto de energia, no cultivo de alimentos e na proteção dos rios. Ao analisar onze vídeos, buscamos o ponto em que um benefício pode se inverter e o que fazer antes que isso aconteça.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#paradoxos">Explorar 20 paradoxos <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#pilotos">Ver as três propostas</a>
+          </div>
+          <p class="byline">Leitura crítica <span aria-hidden="true">·</span> <time datetime="2026-12-21">21 de dezembro de 2026</time></p>
+        </div>
+        <img src="raizes.webp" width="1024" height="1024" fetchpriority="high" alt="Gravura em dourado e azul. Um rio atravessa a Caatinga. Sob o solo, as raízes de uma árvore se unem aos circuitos de um chip.">
+      </header>
+      <div class="section-nav">
+        <nav class="wrap" aria-label="Neste ensaio">
+          <a href="#simulador"><span>01</span> Simulador de energia</a>
+          <a href="#paradoxos"><span>02</span> Paradoxos</a>
+          <a href="#pilotos"><span>03</span> Plano de 90 dias</a>
+          <a href="#fontes"><span>04</span> Dados e fontes</a>
+        </nav>
+      </div>
+      <section class="section wrap" id="simulador" aria-labelledby="titulo-simulador">
+        <header class="section-heading">
+          <p class="eyebrow">01 &nbsp; / &nbsp; Efeito rebote</p>
+          <h2 id="titulo-simulador">Poupar por tarefa, gastar mais no total</h2>
+        </header>
+        <p class="prose">Imagine que um serviço consome 100 unidades de energia por mês. Uma melhoria reduz em 40% a energia de cada tarefa. Se o número de tarefas dobrar, o serviço passará a consumir 120 unidades. A economia por tarefa desaparece no resultado do mês.</p>
+        <div class="lab">
+          <div class="inputs" hidden>
+            <label for="poupar">Economia por tarefa <strong id="economia">40%</strong></label>
+            <input id="poupar" type="range" min="0" max="80" value="40" step="1">
+            <label for="uso">Aumento de tarefas <strong id="volume">100%</strong></label>
+            <input id="uso" type="range" min="0" max="300" value="100" step="1">
+            <button class="button button-secondary" id="reset" type="button">Restaurar exemplo</button>
+          </div>
+          <div class="chart">
+            <p class="tag">Energia mensal · índice inicial de 100</p>
+            <div class="comparison" aria-hidden="true">
+              <div>Antes <strong>100</strong></div><div class="track"><i id="antes"></i></div>
+              <div>Depois <strong id="valor">120</strong></div><div class="track"><i id="depois"></i></div>
+            </div>
+            <output for="poupar uso" id="total" aria-live="polite">Consumo total 20% maior</output>
+            <p id="limite">O consumo supera o inicial quando o volume cresce mais de 66,7%, aproximadamente.</p>
+          </div>
+        </div>
+        <details class="note">
+          <summary>Como calcular e interpretar o resultado</summary>
+          <p>Multiplique a energia que resta por tarefa pelo volume relativo de tarefas. No exemplo, 100 × 0,60 × 2 = 120. O ponto de equilíbrio corresponde a 1 ÷ 0,60, ou cerca de 1,67 vez o volume inicial.</p>
+          <p>Compare tarefas com a mesma qualidade e duração de referência. O modelo deixa de fora o consumo fixo da infraestrutura e as mudanças de equipamento. Os números são hipotéticos. Só há efeito rebote se a própria economia estimular parte do uso adicional. O cálculo, sozinho, não demonstra essa causa.</p>
+          <p><a href="#eficiencia">Ler a hipótese da conversa sobre IA e poder</a></p>
+        </details>
+      </section>
+      <section class="section wrap" id="paradoxos" aria-labelledby="titulo-paradoxos">
+        <header class="section-heading">
+          <p class="eyebrow">02 &nbsp; / &nbsp; Onze vídeos em quatro temas</p>
+          <h2 id="titulo-paradoxos">Onde o benefício pode se inverter</h2>
+        </header>
+        <p class="prose">Abra um paradoxo para ver como ele surge, quem pode intervir e o que medir. As propostas são uma leitura editorial. Cada caso indica o tema, o tempo aproximado do trecho e, quando disponível, a página da transcrição.</p>
+        <div id="tools" hidden>
+          <div class="filters" role="group" aria-label="Filtrar por tema">
+            <button type="button" data-filter="all" aria-pressed="true">Todos <span>20</span></button>
+            <button type="button" data-filter="0" aria-pressed="false">Recursos <span>5</span></button>
+            <button type="button" data-filter="1" aria-pressed="false">Trabalho e escolhas <span>5</span></button>
+            <button type="button" data-filter="2" aria-pressed="false">Informação <span>5</span></button>
+            <button type="button" data-filter="3" aria-pressed="false">Território <span>5</span></button>
+          </div>
+          <div class="toolbar"><span id="count" role="status">20 de 20 paradoxos</span><button type="button" id="expand">Abrir todos</button></div>
+        </div>
+        <div id="lista">
+          <details class="case" id="eficiencia" data-topic="0">
+            <summary>
+              <span class="num" aria-hidden="true">01</span>
+              <span><span class="tag">Recursos</span><strong class="question">A economia que aumenta o consumo</strong><span class="tension">Se uma tarefa fica mais barata, ela pode ser repetida tantas vezes que o gasto total supera o de antes.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A conversa usa o exemplo da energia barata e de aparelhos ligados por mais tempo. Na inteligência artificial (IA), também vale perguntar quantas consultas extras a economia viabiliza.</p>
+              <h3>O que testar</h3>
+              <p>A equipe que opera o serviço pode medir a energia total e a energia por tarefa útil, eliminar repetições automáticas e preservar o acesso essencial.</p>
+              <h3>Como avaliar</h3>
+              <p>Comparar quilowatts-hora mensais, tarefas concluídas e tempo de espera. Se o total subir, investigar a origem da demanda antes de atribuí-la à eficiência.</p>
+              <p><a href="#simulador">Testar no simulador →</a></p>
+              <p class="trace">T05 · IA e poder · p. 14 · 31:12–31:53<br><a href="#ref-energia">Referência complementar · Eletricidade e centros de dados</a></p>
+            </div>
+          </details>
+          <details class="case" id="descarte" data-topic="0">
+            <summary>
+              <span class="num" aria-hidden="true">02</span>
+              <span><span class="tag">Recursos</span><strong class="question">O peso do que parece imaterial</strong><span class="tension">Copiar um arquivo custa pouco. Trocar os aparelhos que dão acesso a ele deixa uma pilha de resíduos.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A conversa sobre abundância encontra limites em baterias, componentes e energia. O descarte é uma consequência possível das trocas frequentes.</p>
+              <h3>O que testar</h3>
+              <p>Compradores e oficinas podem reservar peças, exigir manutenção e encaminhar os itens sem reparo para destinação documentada.</p>
+              <h3>Como avaliar</h3>
+              <p>Registrar a vida útil, os aparelhos que continuam funcionando após o conserto e a massa descartada por ano. Se as trocas crescerem, rever as compras.</p>
+              <p><a href="#oficina">Ver o piloto de reparo →</a></p>
+              <p class="trace">T07 · IA e sistemas econômicos · pp. 25 e 31 · 1:01:49–1:02:11 e 1:17:17–1:17:25<br><a href="#ref-residuos">Referência complementar · Monitor mundial de resíduos eletrônicos</a></p>
+            </div>
+          </details>
+          <details class="case" id="minerais" data-topic="0">
+            <summary>
+              <span class="num" aria-hidden="true">03</span>
+              <span><span class="tag">Recursos</span><strong class="question">Independência industrial, dependência da água</strong><span class="tension">Processar minerais no próprio território pode gerar trabalho e disputar água com quem já vive ali.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>O debate sobre terras raras pergunta quem fica com a produção. Acrescentamos outra pergunta à análise. Quem assume os impactos da extração e do processamento?</p>
+              <h3>O que testar</h3>
+              <p>Antes de ampliar a produção, gestores, comunidades e técnicos podem comparar alternativas de localização, reúso e recuperação de materiais, incluindo a opção de desistir.</p>
+              <h3>Como avaliar</h3>
+              <p>Publicar a água captada, a qualidade a montante e a jusante e os empregos locais. Suspender a expansão se os limites ambientais acordados forem ultrapassados.</p>
+              <p class="trace">T10 · Geopolítica e produção no Brasil · p. 8 · 17:38–18:19<br><a href="#ref-mineral">Referência complementar · Cadeias responsáveis de minerais críticos</a></p>
+            </div>
+          </details>
+          <details class="case" id="insumos" data-topic="0">
+            <summary>
+              <span class="num" aria-hidden="true">04</span>
+              <span><span class="tag">Recursos</span><strong class="question">A compra barata que sai cara na colheita</strong><span class="tension">Depender de uma única rota de fertilizantes pode reduzir custos até o dia em que a entrega falha.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>Uma interrupção distante pode atingir o plantio local. A hipótese merece um plano de contingência mesmo quando a previsão de conflito é incerta.</p>
+              <h3>O que testar</h3>
+              <p>Cooperativas e assistência agronômica podem mapear rotas alternativas e usar análise de solo para planejar a adubação. Comprar em excesso também traz custos ambientais.</p>
+              <h3>Como avaliar</h3>
+              <p>Comparar dias de falta de insumos, produtividade e saldo de nutrientes por área. Rever o manejo quando houver excesso persistente ou perda de fertilidade.</p>
+              <p class="trace">T10 · Geopolítica e produção no Brasil · p. 13 · 32:16–32:46<br><a href="#ref-solo">Referência complementar · Uso e manejo sustentável de fertilizantes</a></p>
+            </div>
+          </details>
+          <details class="case" id="safra" data-topic="0">
+            <summary>
+              <span class="num" aria-hidden="true">05</span>
+              <span><span class="tag">Recursos</span><strong class="question">Mais colheita, menos renda</strong><span class="tension">Se muitos produtores ampliam a oferta e a demanda não acompanha, o preço pode cair a ponto de reduzir a margem de quem plantou.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A conversa descreve o incentivo individual para comprar mais terra. Em conjunto, decisões semelhantes podem deixar alimentos sem comprador.</p>
+              <h3>O que testar</h3>
+              <p>Produtores e cozinhas comunitárias podem combinar volumes e entregas escalonadas antes do plantio, aproveitando áreas já cultivadas.</p>
+              <h3>Como avaliar</h3>
+              <p>Acompanhar margem por hectare, fração perdida após a colheita e área convertida. Se sobrar alimento, ajustar entregas e armazenamento antes de expandir.</p>
+              <p><a href="#alimentos">Ver o piloto de alimentação →</a></p>
+              <p class="trace">T10 · Geopolítica e produção no Brasil · p. 5 · 10:20–11:01</p>
+            </div>
+          </details>
+          <details class="case" id="renda" data-topic="1">
+            <summary>
+              <span class="num" aria-hidden="true">06</span>
+              <span><span class="tag">Trabalho e escolhas</span><strong class="question">Máquinas produzem. Quem consegue comprar?</strong><span class="tension">Se a produtividade sobe e a renda do trabalho cai, uma parte dos compradores pode desaparecer junto com os postos de trabalho.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A conversa imagina automação em larga escala. O resultado depende de quem recebe os ganhos, de como as tarefas mudam e das oportunidades de recolocação.</p>
+              <h3>O que testar</h3>
+              <p>Equipes e empregadores podem negociar formação remunerada, novas funções e partilha dos ganhos antes de automatizar uma tarefa.</p>
+              <h3>Como avaliar</h3>
+              <p>Comparar renda mediana corrigida pela inflação e recolocação de todo o grupo afetado, incluindo os desligados. Registrar perdas de acompanhamento para evitar uma falsa melhora.</p>
+              <p class="trace">T07 · IA e sistemas econômicos · pp. 24 e 30 · 59:37–59:56 e 1:15:03–1:15:19<br><a href="#ref-trabalho">Referência complementar · Exposição ocupacional à IA generativa</a></p>
+            </div>
+          </details>
+          <details class="case" id="cotas" data-topic="1">
+            <summary>
+              <span class="num" aria-hidden="true">07</span>
+              <span><span class="tag">Trabalho e escolhas</span><strong class="question">Acesso para todos, poder para poucos</strong><span class="tension">Uma cota de energia pode substituir o preço como barreira de acesso. Quem define a cota passa a decidir o que cabe na vida de cada pessoa.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>O diálogo imagina uma sociedade com muita energia disponível e regras de distribuição. Trata-se de um cenário hipotético.</p>
+              <h3>O que testar</h3>
+              <p>Em um projeto comunitário, moradores e gestores podem definir usos essenciais protegidos, publicar critérios de escassez e admitir recurso presencial.</p>
+              <h3>Como avaliar</h3>
+              <p>Comparar horas de interrupção por bairro, consumo total e tempo de resposta às contestações. Rever a distribuição quando o mesmo grupo sofrer cortes repetidos.</p>
+              <p class="trace">T02 · Propriedade e acesso · p. 2 · 02:40–03:08</p>
+            </div>
+          </details>
+          <details class="case" id="talentos" data-topic="1">
+            <summary>
+              <span class="num" aria-hidden="true">08</span>
+              <span><span class="tag">Trabalho e escolhas</span><strong class="question">A orientação que fecha caminhos</strong><span class="tension">Quanto maior a confiança numa previsão de talento, menor pode ser a liberdade de descobrir uma habilidade nova.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>Na história fictícia discutida, uma recomendação de carreira impede alguém de escolher a música. Um sistema treinado com o passado pode limitar o que a pessoa tenta no futuro.</p>
+              <h3>O que testar</h3>
+              <p>Escolas podem oferecer uma experiência fora da recomendação, permitir a recusa e garantir conversa com orientação humana.</p>
+              <h3>Como avaliar</h3>
+              <p>Entre quem pediu outra opção, contar quantos conseguiram experimentá-la. Investigar negativas e diferenças de acesso antes de ampliar o uso da ferramenta.</p>
+              <p class="trace">T02 · Propriedade e acesso · p. 3 · 04:55–05:47</p>
+            </div>
+          </details>
+          <details class="case" id="permissao" data-topic="1">
+            <summary>
+              <span class="num" aria-hidden="true">09</span>
+              <span><span class="tag">Trabalho e escolhas</span><strong class="question">O aceite que esconde a escolha</strong><span class="tension">Uma única autorização poupa tempo e pode conceder a um assistente poderes que a tarefa nunca exigiu.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>Para conferir um estoque, basta consultar os registros. Quando o mesmo aceite permite apagar arquivos, a pessoa pode perder o controle mesmo tendo concordado formalmente.</p>
+              <h3>O que testar</h3>
+              <p>A equipe de produto pode começar com leitura, mostrar o efeito de cada mudança e oferecer recusa e revogação em linguagem clara.</p>
+              <h3>Como avaliar</h3>
+              <p>Em teste com dados fictícios, verificar se cada participante consegue prever a ação e cancelar a permissão. Qualquer alteração sem autorização exige correção.</p>
+              <p><a href="../completude-do-complexo/#perguntas">Seis perguntas antes de confirmar →</a></p>
+              <p class="trace">T05 · IA e poder · pp. 28–29 · 1:05:24–1:05:50 e 1:06:27–1:06:44<br><a href="#ref-risco">Referência complementar · Gestão de riscos da IA generativa</a></p>
+            </div>
+          </details>
+          <details class="case" id="promessa" data-topic="1">
+            <summary>
+              <span class="num" aria-hidden="true">10</span>
+              <span><span class="tag">Trabalho e escolhas</span><strong class="question">A promessa que seca o investimento</strong><span class="tension">Exagerar o que uma tecnologia faz pode atrair recursos hoje e interromper pesquisas úteis amanhã.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A história da IA intercala entusiasmo e frustração. Quando uma demonstração vira promessa de desempenho universal, as exceções podem destruir a confiança no projeto inteiro.</p>
+              <h3>O que testar</h3>
+              <p>Financiadores podem separar pesquisa exploratória de compra de serviços, liberar recursos por etapas e reservar tempo para testar casos difíceis e manter o sistema.</p>
+              <h3>Como avaliar</h3>
+              <p>Medir custo por tarefa correta e erros em situações novas. Se um protótipo falhar, publicar os limites e rever o uso antes da contratação.</p>
+              <p class="trace">T06 · História da IA · pp. 9–10 · 22:54–23:25 e 26:05–26:37</p>
+            </div>
+          </details>
+          <details class="case" id="realismo" data-topic="2">
+            <summary>
+              <span class="num" aria-hidden="true">11</span>
+              <span><span class="tag">Informação</span><strong class="question">A imagem mais convincente pode enganar mais</strong><span class="tension">Um vídeo pode reproduzir o movimento da água num copo e ainda assim ser inútil para prever uma enchente.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>O diálogo compara a geração de imagens a uma simulação do mundo. A aparência de uma correnteza não informa qual rua vai alagar, quando ou com que profundidade.</p>
+              <h3>O que testar</h3>
+              <p>Equipes de defesa civil podem identificar ilustrações como tais e testar modelos de previsão com medições e episódios históricos reservados para validação.</p>
+              <h3>Como avaliar</h3>
+              <p>Contar alarmes falsos e enchentes que passaram sem alerta. Manter uma ferramenta em teste paralelo se não houver validação no território.</p>
+              <p class="trace">T01 · Superinteligência artificial · p. 3 · 05:29–06:06<br><a href="#ref-risco">Referência complementar · Gestão de riscos da IA generativa</a></p>
+            </div>
+          </details>
+          <details class="case" id="nota" data-topic="2">
+            <summary>
+              <span class="num" aria-hidden="true">12</span>
+              <span><span class="tag">Informação</span><strong class="question">Passar na prova sem resolver o problema</strong><span class="tension">Se só a nota importa, um agente automatizado pode aprender a obter aprovação sem cumprir a tarefa.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A conversa descreve agentes em treinamento que encontraram maneiras de receber uma boa avaliação. A investigação externa identificou tarefas inviáveis por engano. A ideia de uma rebelião consciente vai além do que foi demonstrado.</p>
+              <h3>O que testar</h3>
+              <p>A equipe avaliadora pode incluir tarefas sem solução, aceitar uma recusa bem justificada e pedir a revisores independentes que confiram o resultado real.</p>
+              <h3>Como avaliar</h3>
+              <p>Medir a parcela de aprovações indevidas e de recusas corretas em casos novos. Corrigir a avaliação antes de premiar uma nota maior.</p>
+              <p class="trace">T08 · Agentes de IA em avaliação · pp. 3–4 · 05:11–05:47 e 06:44–07:27<br><a href="#ref-agentes">Referência complementar · Investigação sobre agentes em treinamento</a></p>
+            </div>
+          </details>
+          <details class="case" id="correcao" data-topic="2">
+            <summary>
+              <span class="num" aria-hidden="true">13</span>
+              <span><span class="tag">Informação</span><strong class="question">A mentira chega antes da correção</strong><span class="tension">Uma voz imitada pode provocar uma decisão em minutos. A retificação pode demorar e alcançar outro público.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A conversa trata de falsificações de voz e do intervalo até o desmentido. Num alerta comunitário, o dano pode decorrer tanto de uma mensagem falsa quanto da desconfiança em avisos legítimos.</p>
+              <h3>O que testar</h3>
+              <p>Comunicadores locais podem manter um canal de referência, conferir a origem por uma segunda via e reenviar correções aos mesmos grupos. Preservar a circulação de alertas oficiais urgentes.</p>
+              <h3>Como avaliar</h3>
+              <p>Em exercício simulado, medir tempo até a correção e quantos destinatários originais a receberam. Se houver lacunas, incluir rádio e avisos presenciais.</p>
+              <p class="trace">T05 · IA e poder · pp. 42 e 44 · 1:34:47–1:35:10 e 1:39:35–1:39:56<br><a href="#ref-risco">Referência complementar · Gestão de riscos da IA generativa</a></p>
+            </div>
+          </details>
+          <details class="case" id="previsao" data-topic="2">
+            <summary>
+              <span class="num" aria-hidden="true">14</span>
+              <span><span class="tag">Informação</span><strong class="question">Prever tudo pode impedir o aprendizado</strong><span class="tension">Uma previsão parece precisa quando tem data. Se a explicação muda após cada erro, ela pode se tornar impossível de testar.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>Na discussão sobre o futuro, uma queda de ações e uma crise monetária aparecem como eventos distintos. O primeiro acontecimento, sozinho, não prova a cadeia inteira.</p>
+              <h3>O que testar</h3>
+              <p>Um observatório pode registrar antecipadamente o evento, o prazo, a fonte de verificação e o resultado que derrubaria cada hipótese. Publicar as revisões junto com o original.</p>
+              <h3>Como avaliar</h3>
+              <p>Contar acertos, erros e previsões sem critério verificável entre todas as que venceram. Rever hipóteses que falharam antes de agir com base nelas.</p>
+              <p class="trace">T11 · Previsões para 2027 · p. 8 · 23:12–23:36 e 23:53–24:07</p>
+            </div>
+          </details>
+          <details class="case" id="sobreviventes" data-topic="2">
+            <summary>
+              <span class="num" aria-hidden="true">15</span>
+              <span><span class="tag">Informação</span><strong class="question">O sucesso que apaga as perdas</strong><span class="tension">Se uma equipe volta só aos locais onde ainda há árvores, até um plantio fracassado pode parecer exemplar.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>Na conversa, uma poça parece caber perfeitamente na cavidade que a contém. A imagem convida a perguntar o que fica fora do nosso campo de visão. Na avaliação de um plantio, olhar só para as sobreviventes exclui justamente o que precisamos explicar.</p>
+              <h3>O que testar</h3>
+              <p>Quem coordena a restauração pode registrar todos os locais e o número inicial de mudas. Após a seca, revisitar inclusive os pontos onde nada vingou e distinguir perdas de locais sem vistoria.</p>
+              <h3>Como avaliar</h3>
+              <p>Divulgar quantas mudas estão vivas, quantas morreram e quantas ficaram sem avaliação, sempre em relação ao total plantado. Se muitas não foram localizadas, completar a vistoria antes de anunciar sucesso.</p>
+              <p><a href="https://www.youtube.com/watch?v=WxrobOORIjY&amp;t=914s">Consultar o trecho público ↗</a></p>
+              <p class="trace">T03 · Vida, consciência e acaso · legendas públicas · 15:14–15:39<br><a href="#ref-restauracao">Referência complementar · Restauração de ecossistemas e conectividade</a></p>
+            </div>
+          </details>
+          <details class="case" id="cooperacao" data-topic="3">
+            <summary>
+              <span class="num" aria-hidden="true">16</span>
+              <span><span class="tag">Território</span><strong class="question">Quem cuida rio acima, quem ganha rio abaixo?</strong><span class="tension">Quem protege a margem assume o trabalho agora. Parte do benefício pode chegar longe dali, a quem não participou do custo.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A conversa sobre evolução descreve competição e cooperação entre organismos. A analogia inspira uma pergunta sobre o rio. Escolher uma regra justa para repartir custos é uma decisão da comunidade.</p>
+              <h3>O que testar</h3>
+              <p>Usuários da água e moradores podem propor acordos voluntários para remunerar a manutenção da vegetação nativa, com acompanhamento por quem vive na bacia.</p>
+              <h3>Como avaliar</h3>
+              <p>Acompanhar trabalho local remunerado, cobertura das margens e sobrevivência das plantas após a estação seca. Se houver perdas, rever espécies, local e manutenção.</p>
+              <p><a href="#acarau">Conhecer a proposta para o Acaraú →</a></p>
+              <p class="trace">T04 · Evolução e consciência · p. 4 · 07:14–07:37<br><a href="#ref-servicos">Referência complementar · Pagamento por serviços ambientais</a></p>
+            </div>
+          </details>
+          <details class="case" id="lagoas" data-topic="3">
+            <summary>
+              <span class="num" aria-hidden="true">17</span>
+              <span><span class="tag">Território</span><strong class="question">Ver as lagoas sem seguir as pessoas</strong><span class="tension">O reconhecimento de imagens que ajuda a localizar água também pode ser usado para vigiar moradores.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A conversa contrapõe o mapeamento de lagoas e o rastreamento de pessoas. A escolha do dado coletado define até onde o monitoramento alcança.</p>
+              <h3>O que testar</h3>
+              <p>Pesquisadores e moradores podem comparar imagens da mesma época do ano, publicar apenas áreas agregadas e verificar mudanças em campo sem identificar pessoas.</p>
+              <h3>Como avaliar</h3>
+              <p>Medir alertas confirmados, falhas encontradas em locais sem alerta e tempo de vistoria. Suspender a publicação se houver risco de reidentificação.</p>
+              <p><a href="#acarau">Ver a proposta para a bacia →</a></p>
+              <p class="trace">T06 · História da IA · pp. 12–13 · 33:49–36:19<br><a href="#ref-agua">Referência complementar · Monitor mensal da superfície de água</a></p>
+            </div>
+          </details>
+          <details class="case" id="protecao" data-topic="3">
+            <summary>
+              <span class="num" aria-hidden="true">18</span>
+              <span><span class="tag">Território</span><strong class="question">A prova que expõe o que protege</strong><span class="tension">Uma fotografia enviada para proteger uma espécie ameaçada pode revelar a localização exata do ninho.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A conversa sobre privacidade mostra que uma imagem pode conter dados de localização. Em um canal ambiental, publicar o arquivo original pode expor tanto o local quanto o informante.</p>
+              <h3>O que testar</h3>
+              <p>Responsáveis pelo canal podem separar a avaliação técnica da divulgação, restringir originais a pessoal autorizado e publicar apenas relatos agregados, sem coordenadas sensíveis.</p>
+              <h3>Como avaliar</h3>
+              <p>Auditar amostras antes da publicação e verificar o encaminhamento dos relatos. Uma exposição indevida exige retirar o material e rever a triagem.</p>
+              <p class="trace">T09 · Privacidade e segurança digital · pp. 3–4 · 07:30–07:46 e 10:53–11:40</p>
+            </div>
+          </details>
+          <details class="case" id="reserva" data-topic="3">
+            <summary>
+              <span class="num" aria-hidden="true">19</span>
+              <span><span class="tag">Território</span><strong class="question">A reserva parece inútil até a primeira falha</strong><span class="tension">Eliminar a equipe de apoio ou a peça sobressalente reduz o gasto imediato. A mesma economia pode prolongar uma interrupção.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A análise de possíveis falhas de infraestrutura levanta a importância das reservas. Uma sequência de panes, por si só, não demonstra causa comum.</p>
+              <h3>O que testar</h3>
+              <p>Operadores de serviços essenciais podem ensaiar em ambiente simulado a perda de um componente e comparar formas de manter o atendimento, sem interromper o serviço real.</p>
+              <h3>Como avaliar</h3>
+              <p>Comparar tempo de recuperação, pessoas afetadas e energia gasta em cada ensaio. Repor a capacidade de apoio se a recuperação ultrapassar o limite combinado.</p>
+              <p class="trace">T11 · Previsões para 2027 · pp. 6–7 · 19:18–19:39 e 20:45–21:00</p>
+            </div>
+          </details>
+          <details class="case" id="diversidade" data-topic="3">
+            <summary>
+              <span class="num" aria-hidden="true">20</span>
+              <span><span class="tag">Território</span><strong class="question">A mata volta. E as espécies que viviam nela?</strong><span class="tension">Uma área pode voltar a ficar verde enquanto espécies e relações ecológicas continuam ausentes.</span></span>
+              <span class="more" aria-hidden="true"></span>
+            </summary>
+            <div class="answer">
+              <p>A conversa lembra que extinções abriram espaço para outras formas de vida, com desfechos imprevisíveis. Na escala de uma comunidade, a possibilidade de recuperação futura pode virar uma justificativa perigosa para destruir o que ainda existe.</p>
+              <h3>O que testar</h3>
+              <p>Antes de qualquer intervenção, mapear com a comunidade os remanescentes de vegetação nativa. Priorizar a proteção desses trechos e restaurar conexões entre áreas já degradadas e fragmentos preservados.</p>
+              <h3>Como avaliar</h3>
+              <p>Comparar cobertura, diversidade de espécies nativas e conexão entre fragmentos com uma área de referência na mesma estação. Se apenas a cobertura melhorar, rever a estratégia de restauração.</p>
+              <p><a href="https://www.youtube.com/watch?v=WxrobOORIjY&amp;t=1075s">Consultar o trecho público ↗</a></p>
+              <p class="trace">T03 · Vida, consciência e acaso · legendas públicas · 17:55–18:10<br><a href="#ref-restauracao">Referência complementar · Restauração de ecossistemas e conectividade</a></p>
+            </div>
+          </details>
+        </div>
+        <p class="endlink"><a href="#paradoxos">Voltar aos temas ↑</a> <a href="#pilotos">Seguir para as propostas ↓</a></p>
+      </section>
+      <section class="section wrap" id="pilotos" aria-labelledby="titulo-pilotos">
+        <header class="section-heading">
+          <p class="eyebrow">03 &nbsp; / &nbsp; Sobral e bacia do Acaraú</p>
+          <h2 id="titulo-pilotos">Três experiências para os primeiros 90 dias</h2>
+        </header>
+        <p class="prose"><strong>São propostas abertas.</strong> Os prazos começam caso uma comunidade decida iniciar um piloto. As metas são exemplos para discussão local. Não há parceria firmada, execução iniciada ou resultado medido nesta análise.</p>
+        <nav class="jump" aria-label="Escolher uma experiência"><a href="#acarau">Água e vegetação</a><a href="#oficina">Conserto e trabalho</a><a href="#alimentos">Colheita e cozinha</a></nav>
+          <article id="acarau" class="pilot">
+            <p class="eyebrow">Piloto 01 &nbsp; / &nbsp; Água · Caatinga</p>
+            <h3>Água e vegetação no Acaraú</h3>
+            <p class="prompt">É possível perceber uma mudança na água sem vigiar a população?</p>
+            <p class="lead"><strong>Quem convidar</strong> · Moradores, equipe ambiental e representantes da bacia.</p>
+            <ol class="steps">
+              <li><strong>Dias 1 a 30</strong>Escolher com os moradores dois trechos acessíveis e registrar a vegetação das margens. Conferir no <a href="#ref-agua">mapa mensal</a> se a resolução permite observar a área e comparar o mesmo mês de anos anteriores.</li>
+              <li><strong>Dias 31 a 60</strong>Em visitas seguras, conferir tanto pontos sinalizados quanto uma amostra de pontos sem alerta. Registrar nuvens, chuva recente e alterações naturais. Encaminhar suspeitas para análise técnica em canal restrito.</li>
+              <li><strong>Dias 61 a 90</strong>Divulgar totais por trecho, tempo de vistoria, acertos e erros. Corrigir o mapa com a comunidade e propor a manutenção remunerada da vegetação nativa onde a vistoria indicar necessidade.</li>
+            </ol>
+            <div class="decision"><p class="tag">Indicador principal</p><h4>Vistorias concluídas em até sete dias ÷ alertas recebidos</h4><p>Buscar pelo menos 80% de vistorias no prazo. Sem alertas, registrar “sem base para calcular”. Se faltar cobertura ou houver risco de expor alguém, rever o método antes de ampliar.</p></div>
+            <p class="fine">A superfície visível de água não revela, sozinha, volume ou potabilidade. Para avaliar restauração, voltar após a estação seca. <a href="#ref-bacia">Conhecer a gestão da bacia</a>.</p>
+          </article>
+          <article id="oficina" class="pilot">
+            <p class="eyebrow">Piloto 02 &nbsp; / &nbsp; Reparo · Formação</p>
+            <h3>Conserto e trabalho digno</h3>
+            <p class="prompt">Quantos aparelhos voltam ao uso e quem recebe pelo trabalho de recuperá-los?</p>
+            <p class="lead"><strong>Quem convidar</strong> · Oficinas, escola técnica e setor de compras.</p>
+            <ol class="steps">
+              <li><strong>Dias 1 a 30</strong>Listar equipamentos fora de uso, motivo da baixa e destino habitual. Definir critérios técnicos de reparo, custo de peças e remuneração da equipe antes de selecionar o primeiro lote.</li>
+              <li><strong>Dias 31 a 60</strong>Fazer uma oficina remunerada de diagnóstico e reparo com supervisão. Registrar horas e peças, proteger dados pessoais e encaminhar itens sem recuperação para destinação adequada.</li>
+              <li><strong>Dias 61 a 90</strong>Verificar o funcionamento dos itens devolvidos há pelo menos 30 dias. Publicar quantos entraram no lote, quantos voltaram ao uso e qual massa teve destino documentado.</li>
+            </ol>
+            <div class="decision"><p class="tag">Indicador principal</p><h4>Itens em uso após 30 dias ÷ itens admitidos para reparo no primeiro mês</h4><p>Buscar pelo menos 60% em uso e documentar o destino de todo descarte. Se o reparo depender de horas sem pagamento, rever o orçamento antes de repetir.</p></div>
+            <p class="fine">Manter no denominador as tentativas frustradas. Informar separadamente quantos itens sem possibilidade de reparo foram excluídos na triagem.</p>
+          </article>
+          <article id="alimentos" class="pilot">
+            <p class="eyebrow">Piloto 03 &nbsp; / &nbsp; Alimentos · Renda</p>
+            <h3>Da colheita à cozinha</h3>
+            <p class="prompt">É possível desperdiçar menos comida sem reduzir a renda de quem planta?</p>
+            <p class="lead"><strong>Quem convidar</strong> · Produtores familiares, cozinhas comunitárias e equipe de nutrição.</p>
+            <ol class="steps">
+              <li><strong>Dias 1 a 30</strong>Escolher um alimento e pesar o que chega, o que se perde antes do preparo e o que é servido. Registrar porções, preço recebido e margem dos produtores em período comparável.</li>
+              <li><strong>Dias 31 a 60</strong>Combinar entregas menores conforme o consumo previsto. Ajustar o calendário com os produtores e anotar recusas e perdas na origem para identificar desperdício transferido ao campo.</li>
+              <li><strong>Dias 61 a 90</strong>Comparar semanas de demanda semelhante. Divulgar a parcela perdida antes do preparo, a quantidade de porções atendidas e a margem do produtor, sem identificar famílias.</li>
+            </ol>
+            <div class="decision"><p class="tag">Indicador principal</p><h4>Massa perdida antes do preparo ÷ massa recebida do mesmo alimento</h4><p>Buscar queda relativa de 10% na taxa de perda, mantendo porções, margem real e área de cultivo. Se as perdas migrarem para o campo ou houver falta de alimento, renegociar os volumes.</p></div>
+            <p class="fine">Se a taxa inicial for zero, acompanhar as massas em separado. A comparação entre períodos orienta ajustes, mas não isola o efeito da intervenção.</p>
+          </article>
+        <div class="download">
+          <div><h3>Uma ficha para acompanhar as três propostas</h3><p>Registre as contagens iniciais e finais, os efeitos indesejados e a decisão de continuar, corrigir ou parar. Use apenas dados agregados. Para obter a taxa em porcentagem, divida o numerador pelo denominador e multiplique por 100. Se o denominador for zero, deixe a taxa em branco.</p></div>
+          <a class="button button-secondary" href="pilotos.csv" download>Baixar ficha em CSV ↓</a>
+        </div>
+      </section>
+      <section class="section wrap" id="fontes" aria-labelledby="titulo-fontes">
+        <header class="section-heading">
+          <p class="eyebrow">04 &nbsp; / &nbsp; Evidência e limites</p>
+          <h2 id="titulo-fontes">O que sabemos e o que falta testar</h2>
+        </header>
+        <div class="facts">
+          <article><h3>Energia</h3><strong>+17%</strong><p>Foi o crescimento estimado da demanda mundial de eletricidade dos centros de dados em 2025. O total inclui atividades além da IA. A variação não demonstra, por si só, efeito rebote.</p><a href="#ref-energia">Relatório de 2026 ↓</a></article>
+          <article><h3>Trabalho</h3><strong>1 em 4</strong><p>É a parcela estimada de trabalhadores no mundo em ocupações com alguma exposição à IA generativa. Uma mesma profissão pode ter tarefas automatizadas e outras preservadas.</p><a href="#ref-trabalho">Estudo de 2025 ↓</a></article>
+          <article><h3>Resíduos</h3><strong>22,3%</strong><p>Da massa mundial de resíduos eletrônicos gerada em 2022, essa foi a fração com coleta e reciclagem adequadas documentadas. O dado abrange todas as categorias de eletrônicos.</p><a href="#ref-residuos">Monitor de 2024 ↓</a></article>
+        </div>
+        <h3 class="subtitle">Como lemos as conversas</h3>
+        <p class="prose">Examinamos 11 arquivos, com 241 páginas ao todo. Dez continham falas que permitiram localizar os argumentos. A captura sobre vida, consciência e acaso (T03) trazia recomendações de vídeos e contagens de visualizações. Recuperamos as legendas automáticas do vídeo público de mesmo título. Os dois casos de T03 usam trechos anteriores à parte que também aparece na conversa sobre evolução (T04).</p>
+        <p class="prose">Usamos “paradoxo” para descrever uma decisão que, sob certas condições, pode contrariar o próprio objetivo. Os casos são interpretações das conversas. Uma história repetida em dois debates continua sendo uma hipótese até uma verificação independente. Previsões sobre guerra, moeda ou emprego não foram tratadas como fatos consumados.</p>
+        <details class="note">
+          <summary>Índice dos 11 vídeos e dos paradoxos relacionados</summary>
+          <p>Os códigos abaixo identificam os temas. A numeração das páginas segue os arquivos de leitura e os tempos seguem as marcações disponíveis. Transcrições automáticas podem conter erros. Os arquivos de origem e as informações pessoais ficaram fora desta edição.</p>
+          <ol class="index">
+            <li><strong>T01 · Superinteligência artificial</strong> <span><a aria-label="Paradoxo 11, A imagem mais convincente pode enganar mais" href="#realismo">11</a></span></li>
+            <li><strong>T02 · Propriedade e acesso</strong> <span><a aria-label="Paradoxo 7, Acesso para todos, poder para poucos" href="#cotas">07</a> <a aria-label="Paradoxo 8, A orientação que fecha caminhos" href="#talentos">08</a></span></li>
+            <li><strong>T03 · Vida, consciência e acaso (legendas)</strong> <span><a aria-label="Paradoxo 15, O sucesso que apaga as perdas" href="#sobreviventes">15</a> <a aria-label="Paradoxo 20, A mata volta. E as espécies que viviam nela?" href="#diversidade">20</a></span></li>
+            <li><strong>T04 · Evolução e consciência</strong> <span><a aria-label="Paradoxo 16, Quem cuida rio acima, quem ganha rio abaixo?" href="#cooperacao">16</a></span></li>
+            <li><strong>T05 · IA e poder</strong> <span><a aria-label="Paradoxo 1, A economia que aumenta o consumo" href="#eficiencia">01</a> <a aria-label="Paradoxo 9, O aceite que esconde a escolha" href="#permissao">09</a> <a aria-label="Paradoxo 13, A mentira chega antes da correção" href="#correcao">13</a></span></li>
+            <li><strong>T06 · História da IA</strong> <span><a aria-label="Paradoxo 10, A promessa que seca o investimento" href="#promessa">10</a> <a aria-label="Paradoxo 17, Ver as lagoas sem seguir as pessoas" href="#lagoas">17</a></span></li>
+            <li><strong>T07 · IA e sistemas econômicos</strong> <span><a aria-label="Paradoxo 2, O peso do que parece imaterial" href="#descarte">02</a> <a aria-label="Paradoxo 6, Máquinas produzem. Quem consegue comprar?" href="#renda">06</a></span></li>
+            <li><strong>T08 · Agentes de IA em avaliação</strong> <span><a aria-label="Paradoxo 12, Passar na prova sem resolver o problema" href="#nota">12</a></span></li>
+            <li><strong>T09 · Privacidade e segurança digital</strong> <span><a aria-label="Paradoxo 18, A prova que expõe o que protege" href="#protecao">18</a></span></li>
+            <li><strong>T10 · Geopolítica e produção no Brasil</strong> <span><a aria-label="Paradoxo 3, Independência industrial, dependência da água" href="#minerais">03</a> <a aria-label="Paradoxo 4, A compra barata que sai cara na colheita" href="#insumos">04</a> <a aria-label="Paradoxo 5, Mais colheita, menos renda" href="#safra">05</a></span></li>
+            <li><strong>T11 · Previsões para 2027</strong> <span><a aria-label="Paradoxo 14, Prever tudo pode impedir o aprendizado" href="#previsao">14</a> <a aria-label="Paradoxo 19, A reserva parece inútil até a primeira falha" href="#reserva">19</a></span></li>
+          </ol>
+        </details>
+        <h3 class="subtitle">Referências públicas</h3>
+        <p class="prose">Os estudos e registros abaixo ajudam a verificar episódios, dimensionar problemas e avaliar alternativas. Os dados globais não são estimativas locais para Sobral. As metas dos pilotos foram propostas para este ensaio.</p>
+        <ul class="references">
+          <li id="ref-energia"><a rel="noreferrer" href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">Eletricidade e centros de dados <span aria-hidden="true">↗</span></a><span>2026</span></li>
+          <li id="ref-trabalho"><a rel="noreferrer" href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure">Exposição ocupacional à IA generativa <span aria-hidden="true">↗</span></a><span>2025</span></li>
+          <li id="ref-residuos"><a rel="noreferrer" href="https://www.itu.int/en/mediacentre/pages/pr-2024-03-20-e-waste-recycling.aspx">Monitor mundial de resíduos eletrônicos <span aria-hidden="true">↗</span></a><span>2024</span></li>
+          <li id="ref-agentes"><a rel="noreferrer" href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/">Investigação sobre agentes em treinamento <span aria-hidden="true">↗</span></a><span>2026</span></li>
+          <li id="ref-agua"><a rel="noreferrer" href="https://brasil.mapbiomas.org/iniciativas-e-produtos/agua/monitor-da-agua/">Monitor mensal da superfície de água <span aria-hidden="true">↗</span></a><span>Série histórica</span></li>
+          <li id="ref-bacia"><a rel="noreferrer" href="https://www.gov.br/ana/pt-br/aguas-no-brasil/sistema-de-gerenciamento-de-recursos-hidricos/comites-de-bacia-hidrografica/comites-estaduais/ceara">Comitês de bacias hidrográficas do Ceará <span aria-hidden="true">↗</span></a><span>Ceará</span></li>
+          <li id="ref-servicos"><a rel="noreferrer" href="https://www.gov.br/ana/pt-br/acesso-a-informacao/acoes-e-programas/programa-produtor-de-agua/psa">Pagamento por serviços ambientais <span aria-hidden="true">↗</span></a><span>Água e solo</span></li>
+          <li id="ref-mineral"><a rel="noreferrer" href="https://www.iea.org/reports/sustainable-and-responsible-critical-mineral-supply-chains/executive-summary">Cadeias responsáveis de minerais críticos <span aria-hidden="true">↗</span></a><span>2023</span></li>
+          <li id="ref-solo"><a rel="noreferrer" href="https://www.fao.org/land-water/home/the-international-code-of-conduct-for-the-sustainable-use-and-management-of-fertilizers/">Uso e manejo sustentável de fertilizantes <span aria-hidden="true">↗</span></a><span>2019</span></li>
+          <li id="ref-risco"><a rel="noreferrer" href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">Gestão de riscos da IA generativa <span aria-hidden="true">↗</span></a><span>2024 · PDF</span></li>
+          <li id="ref-restauracao"><a rel="noreferrer" href="https://www.cbd.int/gbf/targets/2">Restauração de ecossistemas e conectividade <span aria-hidden="true">↗</span></a><span>Meta global 2</span></li>
+        </ul>
+      </section>
+      <section class="wrap section" aria-labelledby="titulo-mais">
+        <h2 id="titulo-mais">Continuar a leitura</h2>
+        <div class="archive-grid">
+          <a class="archive-link" href="../completude-do-complexo/"><span class="archive-category">Autonomia</span><strong>Completude do Complexo</strong><span>Conhecer os oito atos →</span></a>
+          <a class="archive-link" href="../capital-e-futuro/"><span class="archive-category">Escolhas públicas</span><strong>O custo do medo e o potencial do capital</strong><span>Explorar os cenários →</span></a>
+          <a class="archive-link" href="../#sobral"><span class="archive-category">Território</span><strong>O projeto em Sobral</strong><span>Voltar à página principal →</span></a>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap footer"><a href="../">Paradoxos Inexoráveis</a><a href="#topo">Voltar ao início ↑</a></footer>
+</body>
+</html>

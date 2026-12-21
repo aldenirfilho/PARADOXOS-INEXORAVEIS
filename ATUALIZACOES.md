@@ -1,5 +1,12 @@
 # Atualizações editoriais
 
+## 21/12/2026 — Inteligência e planeta
+
+- Leitura de 11 arquivos, com dez transcrições aproveitadas e uma falha de captura suprida pelas legendas do vídeo público.
+- Abertura ilustrada, simulador do efeito rebote e 20 paradoxos com trechos de origem, propostas e indicadores.
+- Três pilotos propostos para Sobral e a bacia do Acaraú, com ficha de acompanhamento em CSV.
+- Destaques na página principal e no acervo de Capital e futuro. Os documentos originais permanecem fora do site.
+
 ## 21/12/2026 — Completude do Complexo
 
 - Abertura ilustrada e três esquemas acessíveis sobre estrutura, mecanismos do relato e propostas.

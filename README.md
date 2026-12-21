@@ -2,17 +2,24 @@
 
 **Idealização:** Aldenir Rocha de Oliveira Filho · Projeto 360X Brasil.
 
-Ensaios públicos sobre escolhas, neurodiversidade e qualidade de vida. Em **21/12/2026**, a coleção recebeu uma leitura crítica de **Completude do Complexo**, com seis perguntas para refletir antes de confirmar uma decisão.
+Ensaios públicos sobre escolhas, neurodiversidade, tecnologia, qualidade de vida e meio ambiente.
 
 ## Ler o projeto
 
 - [Página principal](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/)
+- [Inteligência e planeta](inteligencia-e-planeta/) · [Simulador de energia](inteligencia-e-planeta/#simulador) · [Plano de 90 dias](inteligencia-e-planeta/#pilotos)
 - [Completude do Complexo](completude-do-complexo/) · [Seis perguntas](completude-do-complexo/#perguntas)
 - [O custo do medo e o potencial do capital](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/capital-e-futuro/)
 - [PDF completo — edição de 17/11/2026](capital-e-futuro/Paradoxos_Inexoraveis_O_Custo_do_Medo_e_o_Potencial_do_Capital.pdf)
 - [O Preço do Medo — dossiê e comparações revistas](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/preco-do-medo/)
 - [Coleção de Paradoxos no Realmetaverso](https://aldenirfilho.github.io/realmetaverso/paradoxos/)
 - [Códice III no Projeto 360X Mundo](https://aldenirfilho.github.io/projeto-360x-mundo/codice-iii.html)
+
+## Inteligência e planeta · 21/12/2026
+
+O ensaio reúne 20 paradoxos organizados em quatro temas. Dez transcrições contribuíram com trechos identificados por página e tempo. Para o arquivo que continha apenas recomendações, a análise usou as legendas públicas do vídeo correspondente, com marcações diretas e sem duplicar trechos. A página distingue essas falas da leitura editorial, das fontes públicas e dos três pilotos propostos.
+
+O conteúdo, as referências e a ficha CSV funcionam sem JavaScript. O script local habilita filtros, ajuste de texto, simulação e impressão integral. O estilo básico é compartilhado com `capital-e-futuro/`. O simulador usa um índice inicial de 100 e não coleta informações do visitante.
 
 ## Completude do Complexo · 21/12/2026
 
