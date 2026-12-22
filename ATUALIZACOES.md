@@ -1,5 +1,12 @@
 # Atualizações editoriais
 
+## 21/12/2026 — Quando o aviso muda o futuro
+
+- 17 paradoxos com referência de origem, separação entre ciência, fé e previsões e registro de uma sobreposição entre duas transcrições.
+- Duas gravuras, três ilustrações esquemáticas, dados públicos sobre alertas e simulação de dois canais sem contagem dupla.
+- Cinco previsões condicionais com critérios de revisão e tabela em CSV. Seis exercícios articulam o Realmetaverso à Carta NEXUS COSMOS 360X.
+- Versão autônoma para oficinas sem internet e links na capa e no ensaio anterior.
+
 ## 21/12/2026 — Inteligência e planeta
 
 - Leitura de 11 arquivos, com dez transcrições aproveitadas e uma falha de captura suprida pelas legendas do vídeo público.

@@ -7,6 +7,7 @@ Ensaios públicos sobre escolhas, neurodiversidade, tecnologia, qualidade de vid
 ## Ler o projeto
 
 - [Página principal](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/)
+- [Quando o aviso muda o futuro](ciencia-fe-e-futuro/) · [Simulação](ciencia-fe-e-futuro/#alcance) · [Realmetaverso e NEXUS 360X](ciencia-fe-e-futuro/#projetos)
 - [Inteligência e planeta](inteligencia-e-planeta/) · [Simulador de energia](inteligencia-e-planeta/#simulador) · [Plano de 90 dias](inteligencia-e-planeta/#pilotos)
 - [Completude do Complexo](completude-do-complexo/) · [Seis perguntas](completude-do-complexo/#perguntas)
 - [O custo do medo e o potencial do capital](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/capital-e-futuro/)
@@ -14,6 +15,12 @@ Ensaios públicos sobre escolhas, neurodiversidade, tecnologia, qualidade de vid
 - [O Preço do Medo — dossiê e comparações revistas](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/preco-do-medo/)
 - [Coleção de Paradoxos no Realmetaverso](https://aldenirfilho.github.io/realmetaverso/paradoxos/)
 - [Códice III no Projeto 360X Mundo](https://aldenirfilho.github.io/projeto-360x-mundo/codice-iii.html)
+
+## Ciência, fé e previsões · 21/12/2026
+
+A página `ciencia-fe-e-futuro/` relaciona 17 paradoxos a seis exercícios de revisão humana. Os dados internacionais, a simulação fictícia com 100 domicílios e as cinco previsões de 2027 a 2030 aparecem separados. As referências aos projetos parceiros são links de leitura. O site não transmite registros de participantes.
+
+Após alterar o ensaio, seus estilos, o script, as ilustrações ou a tabela CSV, execute `python3 ferramentas/oficina_offline.py` na raiz para atualizar o HTML distribuído para leitura sem conexão. Mantenha os arquivos fonte das transcrições fora da publicação.
 
 ## Inteligência e planeta · 21/12/2026
 
