@@ -1,5 +1,11 @@
 # Atualizações editoriais
 
+## 22/12/2026 — Soberania Produtiva 360X
+
+- Quatro paradoxos sobre reposição e uma oficina fictícia inspirada no Portal do Acaraú.
+- Piloto proposto para Sobral, com roteiro de 90 dias, cinco cenas, PDF e simulador local de atrasos.
+- A ficha JSON pode ser revisada no NEXUS 360X. A transferência é manual e não envia o arquivo a um servidor.
+
 ## 21/12/2026 — Quando o aviso muda o futuro
 
 - 17 paradoxos com referência de origem, separação entre ciência, fé e previsões e registro de uma sobreposição entre duas transcrições.

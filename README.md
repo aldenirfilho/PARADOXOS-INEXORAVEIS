@@ -4,6 +4,12 @@
 
 Ensaios públicos sobre escolhas, neurodiversidade, tecnologia, qualidade de vida e meio ambiente.
 
+## Soberania Produtiva 360X
+
+[Oficina de Sobral](soberania-produtiva/) · [Revisão do NEXUS](https://aldenirfilho.github.io/NEXUS-360-X-IA/soberania-produtiva/)
+
+Teste o exemplo com zero e três dias de atraso. A cobertura deve cair de duas para uma peça. Salve e abra o JSON no NEXUS. O exemplo não permite recomendar ampliação. O mesmo modelo de cálculo e a versão sobral-sp360x-1 devem ser mantidos nos três sites.
+
 ## Ler o projeto
 
 - [Página principal](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/)
