@@ -1,5 +1,12 @@
 # Atualizações editoriais
 
+## 23/12/2026 — Brasil dos Paradoxos, aba Escola (versão 1.2)
+
+- Nova aba Escola: proposta de uma disciplina de conta e honra casada com a matemática, do 1º ano ao ensino médio, com seis eixos, jornada em sete etapas, guildas, salvaguardas e implantação por fases.
+- Simulador "A geração da conta": parte dos adultos formados de 2030 a 2070, em três ritmos de implantação e três tamanhos de efeito. É cenário, não previsão, e mostra também o resultado desfavorável do ensaio usado como base.
+- Dois infográficos na pasta (`escola-jornada.jpg` e `escola-geracao.jpg`) e 26 referências novas: a aba Fontes e método passa a 124 referências, 115 com link.
+- A proposta, o nome de trabalho e as regras da Liga aguardam ratificação do autor. Na doca, o rótulo "Paradoxos" virou "Cartas" para caber a nova aba.
+
 ## 23/12/2026 — Brasil dos Paradoxos
 
 - Site didático em página única sobre o dinheiro público e privado do Brasil (2006–2025) e o custo do medo: trilha de oito estações com perguntas, 35 cartas de paradoxos, três simuladores e roteiro de roda de conversa.

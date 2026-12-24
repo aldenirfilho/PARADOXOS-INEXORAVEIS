@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brasil dos Paradoxos</title>
-<meta name="claude:search" content="Site didático e interativo sobre o dinheiro público e privado do Brasil de 2006 a 2025 e sobre o custo do medo. A pessoa percorre uma trilha de oito estações com quiz e XP, abre cartas de paradoxos com humor e fonte, mexe em simuladores de cenários e usa um roteiro de roda de conversa. Visual escuro de códice medieval, com dourado e ciano. Funciona como explicador de orçamento, painel de educação cívica ou jogo de perguntas.">
+<meta name="claude:search" content="Site didático e interativo sobre o dinheiro público e privado do Brasil de 2006 a 2025 e sobre o custo do medo. A pessoa percorre uma trilha de oito estações com quiz e XP, abre cartas de paradoxos com humor e fonte, mexe em simuladores de cenários, usa um roteiro de roda de conversa e conhece a proposta de uma escola da conta e da honra, com jornada por idade e simulador de gerações. Visual escuro de códice medieval, com dourado e ciano. Funciona como explicador de orçamento, painel de educação cívica ou jogo de perguntas.">
 <meta name="author" content="Aldenir Rocha de Oliveira Filho · Projeto 360X">
-<meta name="description" content="Brasil dos Paradoxos: a conta da ignorância e do medo, 2006–2025. Trilha didática, cartas de paradoxos, simuladores e roda de conversa. Projeto 360X.">
+<meta name="description" content="Brasil dos Paradoxos: a conta da ignorância e do medo, 2006–2025. Trilha didática, cartas de paradoxos, simuladores, roda de conversa e a proposta da escola da conta e da honra. Projeto 360X.">
 <link rel="canonical" href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/brasil-dos-paradoxos/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Paradoxos Inexoráveis · Projeto 360X">
 <meta property="og:title" content="Brasil dos Paradoxos">
-<meta property="og:description" content="A conta da ignorância e do medo, com fonte, régua e riso. Trilha de 8 estações, 35 cartas de paradoxos, simuladores e roda de conversa.">
+<meta property="og:description" content="A conta da ignorância e do medo, com fonte, régua e riso. Trilha de 8 estações, 35 cartas de paradoxos, simuladores, roda de conversa e a escola da conta e da honra.">
 <meta property="og:url" content="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/brasil-dos-paradoxos/">
 <meta property="og:image" content="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/brasil-dos-paradoxos/capa.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -62,8 +62,8 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer}
 .marca{font-family:var(--titulo);font-weight:700;font-size:1.32rem;color:var(--ouro2);text-decoration:none;line-height:1;flex:1;min-width:0}
 .chip-xp,.chip-aa{border:1px solid var(--linha);background:var(--painel);border-radius:999px;padding:5px 11px;font-size:.8rem;white-space:nowrap}
 .chip-xp{text-decoration:none;color:var(--perg)}.chip-xp b{color:var(--ouro2)}.chip-aa{color:var(--ciano)}
-.doca{position:fixed;left:50%;transform:translateX(-50%);bottom:10px;width:min(560px,calc(100% - 16px));display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:5px;background:rgba(18,22,31,.97);border:1px solid var(--linha);border-radius:16px;z-index:20;box-shadow:0 10px 30px rgba(0,0,0,.55)}
-.doca a{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 2px 5px;border-radius:11px;text-decoration:none;color:var(--perg2);font-size:.66rem;line-height:1.2;border-top:2px solid transparent}
+.doca{position:fixed;left:50%;transform:translateX(-50%);bottom:10px;width:min(560px,calc(100% - 16px));display:grid;grid-template-columns:repeat(6,1fr);gap:1px;padding:5px;background:rgba(18,22,31,.97);border:1px solid var(--linha);border-radius:16px;z-index:20;box-shadow:0 10px 30px rgba(0,0,0,.55)}
+.doca a{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 1px 5px;border-radius:11px;text-decoration:none;color:var(--perg2);font-size:.62rem;min-width:0;line-height:1.2;border-top:2px solid transparent}
 .doca a span{font-size:1.25rem;line-height:1.1}
 .doca a.on{color:var(--ouro2);background:var(--alto);border-top-color:var(--ouro)}
 .btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ciano);color:var(--ciano);background:transparent;border-radius:10px;padding:9px 14px;text-decoration:none;font-weight:700;font-size:.92em;line-height:1.25}
@@ -97,8 +97,9 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer}
 <nav class="doca" aria-label="Seções do site">
   <a href="#inicio" data-v="inicio"><span>🏰</span>Início</a>
   <a href="#trilha" data-v="trilha"><span>🧭</span>Trilha</a>
-  <a href="#paradoxos" data-v="paradoxos"><span>🃏</span>Paradoxos</a>
+  <a href="#paradoxos" data-v="paradoxos"><span>🃏</span>Cartas</a>
   <a href="#simuladores" data-v="simuladores"><span>🚰</span>Simular</a>
+  <a href="#escola" data-v="escola"><span>🎓</span>Escola</a>
   <a href="#roda" data-v="roda"><span>🤝</span>Roda</a>
 </nav>
 <main>
@@ -140,6 +141,7 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer}
     <div class="fila">
       <a class="btn cheio" href="#trilha">🧭 Começar a trilha</a>
       <a class="btn" href="#paradoxos">🃏 Ver os paradoxos</a>
+      <a class="btn" href="#escola">🎓 A escola</a>
     </div>
     <p class="peq mudo">Autoria e direção: <b>Aldenir Rocha de Oliveira Filho</b> · Projeto 360X</p>
   </div>
@@ -154,6 +156,14 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer}
       <div class="ladrilho"><span class="gr">96,2% com medo</span><p>de sofrer alguma violência, no ano com a menor taxa de mortes violentas desde 2012.</p><p class="pi">🃏 O medo não leu o boletim: estava bloqueando um golpe no celular.</p><p><span class="et dado">Dado</span></p></div>
       <div class="ladrilho luz"><span class="gr">R$ 35 a 94 bi por ano</span><p>é o que os cenários levam aos serviços públicos sem cortar um real da segurança.</p><p class="pi">🃏 A boa notícia veio por último, como manda a etiqueta do reino.</p><p><span class="et est">Cenário</span></p></div>
     </div>
+  </div>
+
+  <div class="painel pilha" style="border-color:rgba(127,212,154,.5)">
+    <span class="olho">🎓 Novo · proposta para debate</span>
+    <h2>E a saída? A escola da conta e da honra</h2>
+    <p>Se os paradoxos vivem de ignorância e de medo, a resposta de longo prazo é ensinar a fazer a conta, prestar contas e competir limpo, do 1º ano ao ensino médio. A aba Escola mostra a proposta, os dois lados e quanto tempo levaria.</p>
+    <p><a class="btn cheio" href="#escola">🎓 Ver a proposta</a></p>
+    <p class="peq"><span class="et prop">Proposta</span><span class="et est">Cenário</span></p>
   </div>
 
   <div class="pilha">
@@ -411,7 +421,7 @@ select,input[type=number]{background:var(--obs);border:1px solid var(--linha);bo
 
 <section class="view" id="v-fontes">
  <div class="col pilha" style="gap:20px">
-  <div class="cab"><span class="olho">📚 Prova antes de ponto</span><h2>Fontes e método</h2><p>O site resume três documentos-base do Projeto 360X, pesquisados e conferidos em 23/12/2026.</p></div>
+  <div class="cab"><span class="olho">📚 Prova antes de ponto</span><h2>Fontes e método</h2><p>O site resume quatro documentos-base do Projeto 360X, pesquisados e conferidos em 23/12/2026.</p></div>
   <div class="painel pilha">
     <h3>Método em seis linhas</h3>
     <ul class="lst">
@@ -433,9 +443,189 @@ select,input[type=number]{background:var(--obs);border:1px solid var(--linha);bo
       <li>Em vários casos foi lida a cobertura da imprensa ou a página de divulgação, não a íntegra do estudo. É o caso do Anuário 2026, do Atlas 2026 e do estudo do Diálogo Interamericano.</li>
       <li>A soma de cerca de 1 milhão de homicídios em 20 anos é aproximada.</li>
       <li>O modelo de liga e as regras de placar são propostas em redação, ainda pendentes de ratificação do autor.</li>
+      <li>A aba Escola é proposta e cenário. Os efeitos aplicados vêm de um programa de ensino médio de 2010 e 2011 e nunca foram testados para doze anos de aula. O modelo de gerações interpola projeções do IBGE e, na fase de expansão, usa a média de cada geração.</li>
     </ul>
   </div>
   <div id="fontes-lista" class="pilha" style="gap:16px"></div>
+ </div>
+</section>
+
+<style>
+/* Aba Escola (v1.2): proposta da Parte 4. Mesmo códice: painéis, etiquetas e ouro; o simulador usa as marcas já validadas. */
+.arte{display:block;width:100%;height:auto;border:1px solid var(--linha);border-radius:14px;background:linear-gradient(180deg,#151b2d,#0c0f16)}
+.tres{counter-reset:c;list-style:none;padding:0;display:grid;gap:10px}
+.tres li{counter-increment:c;display:grid;grid-template-columns:2.1em 1fr;gap:4px;background:var(--painel);border:1px solid var(--linha);border-radius:12px;padding:12px 14px}
+.tres li::before{content:counter(c);font-family:var(--titulo);font-weight:800;font-size:1.9rem;line-height:1;color:var(--ouro)}
+.tres b{display:block;font-size:1.06em}
+.eixos{display:grid;gap:10px}
+@media(min-width:620px){.eixos{grid-template-columns:1fr 1fr}}
+.eixo{background:var(--painel);border:1px solid var(--linha);border-radius:6px 20px 6px 20px;padding:14px;display:grid;gap:7px;align-content:start;min-width:0}
+.eixo h3{font-size:1.32rem}
+.eixo .id{font-size:.9em;border-left:2px solid var(--ciano);padding-left:8px}
+.eixo .id b{color:var(--ciano)}
+.etapas{display:grid;gap:10px}
+.etapa{display:grid;grid-template-columns:2.2em 1fr;gap:2px 10px;background:var(--painel);border:1px solid var(--linha);border-radius:12px;padding:12px 14px}
+.etapa>div{min-width:0}
+.etapa .nn{font-family:var(--titulo);font-weight:800;font-size:2rem;line-height:.95;color:var(--ouro);text-align:center}
+.etapa h3{font-size:1.24rem}
+.etapa dl{margin:7px 0 0;display:grid;gap:5px;font-size:.92em}
+.etapa dt{color:var(--perg2);font-size:.76em;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.etapa dd{margin:0}
+.gx{font:10.5px var(--padrao);fill:var(--perg2)}
+.gv{font:700 12.5px var(--padrao);fill:var(--perg);paint-order:stroke;stroke:#1a2030;stroke-width:3.5px;stroke-linejoin:round}
+#esc-graf svg{display:block;width:100%;height:auto}
+.res{display:grid;gap:6px}
+.res p{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:baseline;padding:8px 10px;background:var(--alto);border-radius:8px;font-size:.93em}
+.res b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.res .av{border-left:3px solid var(--ambar)}
+.fases{display:grid;gap:8px}
+@media(min-width:620px){.fases{grid-template-columns:1fr 1fr}}
+.fase{background:var(--alto);border-radius:10px;padding:10px 12px;display:grid;gap:3px;align-content:start}
+.fase .qd{color:var(--ciano);font-weight:700;font-size:.8em;letter-spacing:.05em;text-transform:uppercase}
+.fase .pt{font-size:.9em;color:var(--folha)}
+.imgs{display:grid;gap:10px}
+@media(min-width:620px){.imgs{grid-template-columns:1fr 1fr}}
+.imgs img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--linha)}
+.lado ul{display:grid;gap:6px;padding-left:1.1em}
+.lado li b{display:inline;font-size:inherit;letter-spacing:0;text-transform:none;margin:0}
+</style>
+<section class="view" id="v-escola">
+ <div class="col pilha" style="gap:22px">
+  <div class="cab"><span class="olho">🎓 A saída de longo prazo · proposta para debate</span><h2>A escola da conta e da honra</h2><p>Uma disciplina do 1º ano ao ensino médio, casada com a matemática, para ensinar três coisas: fazer a conta, prestar contas e fazer valer a pena. Aqui estão o desenho, os dois lados e o tempo que levaria.</p></div>
+
+  <svg class="arte" viewBox="0 0 360 224" role="img" aria-label="Ilustração: uma trilha de sete marcos sobe a colina, da tenra infância até a torre da escola, onde tremula a bandeira da guilda.">
+    <g fill="#d9b45f" opacity=".75"><circle cx="118" cy="30" r="1.2"/><circle cx="170" cy="54" r="1"/><circle cx="214" cy="24" r="1.3"/><circle cx="262" cy="48" r="1"/><circle cx="150" cy="92" r=".9"/><circle cx="22" cy="104" r="1"/><circle cx="286" cy="18" r=".9"/></g>
+    <circle cx="56" cy="48" r="13" fill="#d9b45f"/>
+    <g stroke="#d9b45f" stroke-width="2" stroke-linecap="round"><path d="M56 26v-6M56 76v-6M34 48h-6M84 48h-6M40.4 32.4l-4.2-4.2M71.6 63.6l4.2 4.2M71.6 32.4l4.2-4.2M40.4 63.6l-4.2 4.2"/></g>
+    <path d="M0 204C60 190 110 178 166 174S270 150 300 132S340 116 360 112V224H0Z" fill="#171d2c" stroke="#2b3447"/>
+    <path d="M0 214C80 200 150 204 220 198S320 180 360 172V224H0Z" fill="#0e1119"/>
+    <polyline points="34,192 78,181 122,173 166,169 210,159 254,144 292,128 318,120" fill="none" stroke="#d9b45f" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+    <path d="M326.5 64V40" stroke="#b3ad9b" stroke-width="1.6"/>
+    <path d="M326.5 40l20 5.5-20 6.5Z" fill="#d9b45f"/>
+    <path d="M310 121V70h4v-6h5v6h5v-6h5v6h5v-6h5v6h4v51Z" fill="#1a2030" stroke="#d9b45f" stroke-width="1.6" stroke-linejoin="round"/>
+    <rect x="322" y="80" width="9" height="12" rx="4.5" fill="#58d5e3"/>
+    <path d="M321 121v-10a5.5 5.5 0 0 1 11 0v10Z" fill="#0b0d12" stroke="#d9b45f" stroke-width="1.2"/>
+    <g font-family="Atkinson Hyperlegible,system-ui,sans-serif" text-anchor="middle">
+      <g font-size="9.5" font-weight="700" fill="#efe9da">
+        <circle cx="34" cy="192" r="9" fill="#12161f" stroke="#d9b45f" stroke-width="1.6"/><text x="34" y="195.4">1</text>
+        <circle cx="78" cy="181" r="9" fill="#12161f" stroke="#d9b45f" stroke-width="1.6"/><text x="78" y="184.4">2</text>
+        <circle cx="122" cy="173" r="9" fill="#12161f" stroke="#d9b45f" stroke-width="1.6"/><text x="122" y="176.4">3</text>
+        <circle cx="166" cy="169" r="9" fill="#12161f" stroke="#d9b45f" stroke-width="1.6"/><text x="166" y="172.4">4</text>
+        <circle cx="210" cy="159" r="9" fill="#12161f" stroke="#d9b45f" stroke-width="1.6"/><text x="210" y="162.4">5</text>
+        <circle cx="254" cy="144" r="9" fill="#12161f" stroke="#d9b45f" stroke-width="1.6"/><text x="254" y="147.4">6</text>
+        <circle cx="292" cy="128" r="9" fill="#12161f" stroke="#d9b45f" stroke-width="1.6"/><text x="292" y="131.4">7</text>
+      </g>
+      <g font-size="7.6" fill="#b3ad9b">
+        <text x="34" y="213">0–5</text><text x="78" y="202">6–7</text><text x="122" y="194">8–10</text><text x="166" y="190">11–12</text><text x="210" y="180">13–14</text><text x="254" y="165">15–17</text><text x="292" y="149">18–24</text>
+      </g>
+    </g>
+  </svg>
+  <p class="peq mudo" style="margin-top:-12px">Sete marcos, por idade, da tenra infância à torre. A cada etapa a conta fica mais difícil e o círculo de responsabilidade cresce: a turma, a casa, o bairro, a cidade, o país.</p>
+
+  <div class="pilha">
+    <div class="cab"><span class="olho">Por que agora</span><h2>Quatro números de partida</h2></div>
+    <div class="ladrilhos" id="esc-porque"></div>
+  </div>
+
+  <div class="pilha">
+    <div class="cab"><span class="olho">O coração da aula</span><h2>As três contas</h2><p>Toda decisão, da merenda ao orçamento da cidade, passa pelas mesmas três perguntas.</p></div>
+    <ol class="tres">
+      <li><span><b>A conta fecha?</b>Matemática: somar, medir, comparar e conferir.</span></li>
+      <li><span><b>Fecha para todos?</b>Justiça: quem paga, quem recebe e quem ficou de fora.</span></li>
+      <li><span><b>Eu assinaria embaixo em público?</b>Honra: o que eu faria se todo mundo visse.</span></li>
+    </ol>
+    <p class="peq"><span class="et prop">Proposta</span>Nome de trabalho: <b>Conta e Honra</b>. Uma aula por semana, um projeto de guilda por bimestre e uma prestação de contas pública por semestre.</p>
+  </div>
+
+  <div class="pilha">
+    <div class="cab"><span class="olho">O que se forma</span><h2>Seis eixos</h2></div>
+    <div class="eixos" id="esc-eixos"></div>
+  </div>
+
+  <div class="pilha">
+    <div class="cab"><span class="olho">Da tenra infância ao adulto</span><h2>A jornada em sete etapas</h2><p>Na tenra infância tudo é brincadeira. A aula começa no 1º ano, e a conta cresce com a idade.</p></div>
+    <div class="etapas" id="esc-etapas"></div>
+  </div>
+
+  <div class="painel pilha">
+    <h3>🛡️ Guildas e a Liga: competir limpo, cooperar sempre</h3>
+    <p>O espírito empreendedor e competitivo entra pela guilda: uma equipe mista de 5 ou 6 alunos, com papéis que giram entre tesouraria, conferência, produção e cuidado com as pessoas.</p>
+    <ul class="lst" id="esc-liga"></ul>
+    <div class="folha peq"><b>Três honras ao mérito.</b> <span id="esc-honras"></span></div>
+    <p class="peq"><span class="et prop">Proposta</span>O quarto solidário copia a lógica do Prêmio Escola Nota Dez, do Ceará: a escola premiada só recebe a última parte quando a escola que ela apoia melhora.</p>
+  </div>
+
+  <div class="painel sim" id="sim-esc">
+    <h3>⏳ A geração da conta</h3>
+    <p class="mudo">Escola muda o país na velocidade de uma geração. Escolha o ritmo de implantação, o ano e o tamanho do efeito.</p>
+    <div class="campo"><span class="rot">Ritmo de implantação</span><div class="fila" id="esc-ritmo" role="group" aria-label="Ritmo de implantação"></div><span class="peq mudo" id="esc-ritmo-n"></span></div>
+    <div class="campo"><label for="esc-ano">Ano: <b id="esc-ano-v">2050</b></label><input id="esc-ano" type="range" min="2030" max="2070" step="5" value="2050"></div>
+    <div><span class="saida-n" id="esc-p6">–</span><div class="mudo peq" id="esc-n6"></div></div>
+    <div class="graf"><p class="h4">Parte dos adultos com seis anos ou mais da disciplina</p><div id="esc-graf"></div><p class="nota">Linha dourada: o ritmo escolhido. Linhas cinzas: os outros dois ritmos. Ponto ciano: o ano escolhido.</p></div>
+    <div class="trio"><div><b id="esc-p1">–</b><span>dos adultos com 1 ano ou mais</span></div><div><b id="esc-p12">–</b><span>com quase os 12 anos de aula</span></div><div><b id="esc-marco">–</b><span>ano em que 1 em cada 4 adultos chega lá</span></div></div>
+    <div class="campo"><span class="rot">Tamanho do efeito</span><div class="fila" id="esc-efeito" role="group" aria-label="Tamanho do efeito"></div><span class="peq mudo" id="esc-efeito-n"></span></div>
+    <div class="res" id="esc-res"></div>
+    <details class="gov"><summary>Ver os números em tabela</summary><div class="rolar" id="esc-tab" style="display:block;overflow-x:auto"></div></details>
+    <p class="peq mudo"><span class="et est">Cenário</span>Não é previsão. O modelo de gerações usa projeções do IBGE; os efeitos são os de um programa de ensino médio de 2010 e 2011, aplicados aos adultos com seis anos ou mais da disciplina. Honra, boa índole e corrupção não têm efeito medido que se possa aplicar: por isso o piloto mede, em vez de prometer.</p>
+  </div>
+
+  <div class="painel pilha">
+    <h3>🧾 Quanto custa</h3>
+    <p class="mudo">Em reais de 2026, para cerca de 26,5 milhões de alunos da rede pública do ensino fundamental e do médio.</p>
+    <div class="graf" id="esc-custo"></div>
+    <p class="peq mudo"><span class="et est">Conta</span>A opção A soma formação de professores, material, um orçamento de R$ 10 por aluno decidido pelos próprios alunos e 5% de gestão e avaliação. A opção B acrescenta uma aula semanal pelo piso do magistério. A parcela de 80% dos alunos na rede pública é hipótese.</p>
+  </div>
+
+  <div class="painel pilha">
+    <h3>⚖️ Dois lados, sem veredito</h3>
+    <div class="lados" id="esc-lados"></div>
+    <p class="peq"><span class="et prop">Proposta</span>A evidência é mais firme para a parte da conta do que para a parte do caráter. Por isso o desenho amarra as duas: a honra é praticada em tarefas com dinheiro e dados de verdade, e o projeto só cresce se o piloto com sorteio mostrar efeito.</p>
+  </div>
+
+  <div class="painel pilha">
+    <h3>🚧 Salvaguardas: o que a escola não pode virar</h3>
+    <ul class="lst" id="esc-salv"></ul>
+    <p class="peq mudo"><span class="et dado">Dado</span>A Educação Moral e Cívica foi criada pelo Decreto-Lei 869, de 1969, e extinta em 1993. Críticos a leem como instrumento de obediência; defensores, como escola de civismo e respeito.</p>
+    <p class="peq"><span class="et prop">Proposta</span>Esta disciplina é outra coisa: ensina a conferir a conta de quem manda, seja qual for o governo.</p>
+  </div>
+
+  <div class="painel pilha">
+    <h3>🏗️ Implantação com portões</h3>
+    <p class="mudo">Cada fase só começa se a anterior passar pelo portão. As datas são desejadas, não obrigatórias.</p>
+    <div class="fases" id="esc-fases"></div>
+    <p class="peq mudo"><span class="et prop">Proposta</span>Sobral é a candidata natural do autor para o piloto. Nenhuma rede foi consultada, e o caminho legal depende de parecer.</p>
+  </div>
+
+  <div class="painel pilha">
+    <h3>🔮 No Realmetaverso</h3>
+    <p class="peq"><span class="et fe">Ficção e fé</span>A régua do autor entra no desenho. Na rede pública a disciplina é laica: estes princípios inspiram as regras do jogo, não o conteúdo da aula.</p>
+    <div class="pares" id="esc-rmv"></div>
+    <p class="peq mudo">A minuta do ato no Diário Oficial do Realmetaverso aguarda ratificação e numeração do autor.</p>
+  </div>
+
+  <div class="quiz" id="esc-quiz"></div>
+
+  <div class="painel pilha">
+    <h3>🤲 Três contas para hoje</h3>
+    <p class="mudo peq">Ações pequenas, sem partido e sem custo. Cada uma vale 15 XP.</p>
+    <div class="comp" id="esc-comp"></div>
+  </div>
+
+  <div class="painel pilha">
+    <h3>💬 Para levar ao grupo</h3>
+    <div id="esc-msgs" class="pilha" style="gap:10px"></div>
+    <div class="imgs">
+      <a href="escola-jornada.jpg"><img src="escola-jornada.jpg" width="1080" height="1350" loading="lazy" alt="Infográfico: a jornada em sete etapas, da tenra infância ao jovem adulto, com o tema e a conta de cada idade."></a>
+      <a href="escola-geracao.jpg"><img src="escola-geracao.jpg" width="1080" height="1350" loading="lazy" alt="Infográfico: a escola muda o país na velocidade de uma geração, com a parte dos adultos formados de 2030 a 2070 em três ritmos."></a>
+    </div>
+    <p class="peq mudo">Toque numa imagem para abrir em tamanho cheio e salvar.</p>
+  </div>
+
+  <div class="painel pilha">
+    <h3>📚 Fontes desta aba</h3>
+    <ul class="lst peq" id="esc-fontes"></ul>
+    <p class="peq mudo">O desenho completo está na Parte 4 dos documentos-base do Projeto 360X. O nome, a Liga e as honras são propostas em redação, ainda pendentes de ratificação do autor.</p>
+  </div>
  </div>
 </section>
 </main>
@@ -443,7 +633,7 @@ select,input[type=number]{background:var(--obs);border:1px solid var(--linha);bo
 <footer class="rodape">
  <div class="col">
   <p><b>Autoria e direção:</b> ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X. Idealizador, gerador, coordenador, diretor e promotor da Equipe 360X.</p>
-  <p>Pesquisa, contas, redação e montagem assistidas por IA (Claude), em 23/12/2026. Versão 1.1. <a href="#fontes">Fontes e método</a></p>
+  <p>Pesquisa, contas, redação e montagem assistidas por IA (Claude), em 23/12/2026. Versão 1.2, com a aba Escola. <a href="#fontes">Fontes e método</a></p>
   <p>Sem cadastro, anúncios, cookies ou rastreadores: seu progresso fica só no seu navegador. A hospedagem é do GitHub Pages e as fontes tipográficas ficam no próprio site.</p>
   <p>Parte da coleção <a href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/">Paradoxos Inexoráveis</a>.</p>
   <p>O Realmetaverso é obra de ficção, filosofia e construção de mundo. Este site não é parecer jurídico, auditoria contábil nem recomendação de voto.</p>
@@ -814,6 +1004,102 @@ var FONTES = {
   "t": "FBSP, 2022: armas de fogo e homicídios",
   "u": "https://forumseguranca.org.br/wp-content/uploads/2022/09/informe-armas-fogo-homicidios-no-brasil.pdf"
  },
+ "pisafin": {
+  "t": "OCDE: PISA 2022, letramento financeiro, ficha do Brasil",
+  "u": "https://www.oecd.org/en/publications/pisa-2022-results-volume-iv-factsheets_34d60137-en/brazil_1c815ef9-en.html"
+ },
+ "saeb25": {
+  "t": "Todos Pela Educação: níveis de aprendizagem no Saeb 2025",
+  "u": "https://todospelaeducacao.org.br/wordpress/wp-content/uploads/2026/08/estudo-evolucao-dos-niveis-de-aprendizagem-na-educacao-basica-2025-todos-pela-educacao.pdf"
+ },
+ "peic": {
+  "t": "CNC: endividamento das famílias em outubro de 2026 (Diário de Pernambuco)",
+  "u": "https://www.diariodepernambuco.com.br/economia/2026/11/11728429-endividamento-atinge-8-de-cada-10-familias-no-brasil-diz-cnc.html"
+ },
+ "bruhn": {
+  "t": "Banco Mundial: efeitos de longo prazo da educação financeira no ensino médio brasileiro",
+  "u": "https://blogs.worldbank.org/en/allaboutfinance/what-are-long-term-effects-high-school-financial-education"
+ },
+ "bcb563": {
+  "t": "Banco Central: Trabalho para Discussão 563, o mesmo ensaio",
+  "u": "https://www.bcb.gov.br/pec/wps/port/wp563.asp?frame=1&idiom=P"
+ },
+ "kaiser": {
+  "t": "NBER: revisão de 76 experimentos de educação financeira",
+  "u": "https://www.nber.org/papers/w27057"
+ },
+ "ies": {
+  "t": "IES, Estados Unidos: ensaio com sete programas de formação de caráter",
+  "u": "https://ies.ed.gov/use-work/resource-library/report/research-report/efficacy-schoolwide-programs-promote-social-and-character-development-and-reduce-problem-behavior"
+ },
+ "durlak": {
+  "t": "Durlak e outros, 2011: revisão de 213 programas socioemocionais",
+  "u": "https://pubmed.ncbi.nlm.nih.gov/21291449/"
+ },
+ "bizworld": {
+  "t": "VU Amsterdã: educação empreendedora no fim do primário",
+  "u": "https://research.vu.nl/en/publications/the-effect-of-early-entrepreneurship-education-evidence-from-a-fi/"
+ },
+ "heckman": {
+  "t": "Universidade de Chicago: retorno de programas de primeira infância",
+  "u": "https://news.uchicago.edu/story/investment-early-childhood-programs-yields-robust-returns"
+ },
+ "notadez": {
+  "t": "Ipece: Prêmio Escola Nota Dez e a cooperação entre escolas",
+  "u": "https://www.ipece.ce.gov.br/wp-content/uploads/sites/45/2021/11/APOIO-A-COOPERACAO-TECNICA-ENTRE-ESCOLAS-NA-EDUCACAO-FUNDAMENTAL.pdf"
+ },
+ "tcuatitude": {
+  "t": "TCU: projeto Estudantes de Atitude, em Goiás",
+  "u": "https://portal.tcu.gov.br/imprensa/noticias/tcu-visita-projeto-estudantes-de-atitude-em-goias"
+ },
+ "conaci": {
+  "t": "CGE Goiás: piloto nacional de auditoria cívica nas escolas",
+  "u": "https://goias.gov.br/controladoria/rascunho-automatico-2/"
+ },
+ "jepp": {
+  "t": "Sebrae: Jovens Empreendedores Primeiros Passos",
+  "u": "https://semed.portovelho.ro.gov.br/uploads/arquivos/2026/02/86198/1770043379jepp-jovens-empreendedores-primeiros-passos-sebrae.pdf"
+ },
+ "ope": {
+  "t": "Governo de Portugal: Orçamento Participativo das Escolas",
+  "u": "https://portugal.gov.pt/gc21/comunicacao/noticias/um-milhao-de-euros-para-o-orcamento-participativo-das-escolas"
+ },
+ "lei15468": {
+  "t": "Lei 15.468/2026: educação política e cidadania na escola (Correio da Manhã)",
+  "u": "https://www.correiodamanha.com.br/nacional/2026/07/302992-educacao-politica-passa-a-ser-obrigatoria-no-curriculo-basico.html"
+ },
+ "pl2979": {
+  "t": "PL 2.979/2023: educação financeira na LDB (Quero Bolsa)",
+  "u": "https://querobolsa.com.br/revista/senado-aprova-educacao-financeira-nas-escolas"
+ },
+ "dl869": {
+  "t": "Decreto-Lei 869/1969 e a Educação Moral e Cívica (Dialnet)",
+  "u": "https://dialnet.unirioja.es/descarga/articulo/6209213.pdf"
+ },
+ "emc93": {
+  "t": "O fim da Moral e Cívica em 1993 (CartaCapital)",
+  "u": "https://www.cartacapital.com.br/?p=142093"
+ },
+ "emccrit": {
+  "t": "Leitura crítica da Moral e Cívica (Série-Estudos, UCDB)",
+  "u": "https://serie-estudos.ucdb.br/serie-estudos/article/download/1445/1125/4338"
+ },
+ "emcfavor": {
+  "t": "Proposta de volta da Moral e Cívica (e-Cidadania, Senado)",
+  "u": "https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=77282"
+ },
+ "censo25": {
+  "t": "Inep: Censo Escolar 2025 (Agência Gov)",
+  "u": "https://agenciagov.ebc.com.br/noticias/202608/conheca-o-perfil-dos-46-milhoes-de-estudantes-da-educacao-basica-no-dia-do-estudante"
+ },
+ "piso26": {
+  "t": "Piso do magistério de 2026 (Agência Gov)",
+  "u": "https://agenciagov.ebc.com.br/noticias/202606/governo-do-brasil-sanciona-novo-piso-de-r-5-1-mil-com-ganho-real-para-professores-da-educacao-basica"
+ },
+ "ibgeproj": {
+  "t": "IBGE: Projeções da População 2024 (Agência Gov)",
+  "u": "https://agenciagov.ebc.com.br/noticias/202408/populacao-do-pais-vai-parar-de-crescer-em-2041"
+ },
  "ato75": {
   "t": "Ato nº 75: Protocolo Brasil Líder Mundial 2040, página pública",
   "u": "https://aldenirfilho.github.io/realmetaverso/brasil-2040/"
@@ -828,6 +1114,14 @@ var FONTES = {
  },
  "parte3": {
   "t": "Parte 3: o preço do medo (documento-base, acervo do autor)",
+  "u": ""
+ },
+ "parte4": {
+  "t": "Parte 4: a escola da conta e da honra (documento-base, acervo do autor)",
+  "u": ""
+ },
+ "atoescola": {
+  "t": "Minuta de ato do Realmetaverso sobre a Escola da Conta e da Honra (registro do autor, sem número)",
   "u": ""
  },
  "carta360": {
@@ -851,7 +1145,7 @@ var FONTES = {
   "u": ""
  }
 };
-var GRUPOS_F = [["Dinheiro público", ["rfb", "cofog", "carga", "despesa", "ifi", "bcb", "bcb2", "pib", "pibgov", "pop", "renuncias", "renuncias2", "emendas", "emendas2", "tcu", "petrobras", "inss", "fiesp", "ipc", "cgu", "eleicao"]], ["Indicadores sociais", ["sis", "pnad", "educ", "vida", "atlas", "ideb", "pisa", "fao", "inpe", "trata", "fjp"]], ["Público + privado e modelo de liga", ["saude", "saude2", "pof", "abdib", "pd", "idis", "ey", "ans", "iess", "integral", "abcon", "sdp", "cbf", "idss", "tpe", "proetica", "lei14133", "art174", "tema579", "os", "os2", "bid", "bm", "bm2"]], ["Medo, segurança e crime organizado", ["anuario", "anuario2", "mvi", "dialogo", "medo", "fbsp", "fbsp2", "fncp", "carbono", "mj", "antifaccao", "pec", "pec55", "defesa", "defesa2", "sipri", "justica", "presos", "vagas", "prisional", "bidcrime", "fmi", "sus", "unicef"]], ["O que funciona: evidência dos dois lados", ["fgv", "insper", "ep", "ppv", "unb", "rev", "csp", "td1808", "td258", "armas"]], ["Obra do autor e documentos-base", ["ato75", "carta360", "ato53", "ax150", "codice3", "parte1", "parte2", "parte3"]]];
+var GRUPOS_F = [["Dinheiro público", ["rfb", "cofog", "carga", "despesa", "ifi", "bcb", "bcb2", "pib", "pibgov", "pop", "renuncias", "renuncias2", "emendas", "emendas2", "tcu", "petrobras", "inss", "fiesp", "ipc", "cgu", "eleicao"]], ["Indicadores sociais", ["sis", "pnad", "educ", "vida", "atlas", "ideb", "pisa", "fao", "inpe", "trata", "fjp"]], ["Público + privado e modelo de liga", ["saude", "saude2", "pof", "abdib", "pd", "idis", "ey", "ans", "iess", "integral", "abcon", "sdp", "cbf", "idss", "tpe", "proetica", "lei14133", "art174", "tema579", "os", "os2", "bid", "bm", "bm2"]], ["Medo, segurança e crime organizado", ["anuario", "anuario2", "mvi", "dialogo", "medo", "fbsp", "fbsp2", "fncp", "carbono", "mj", "antifaccao", "pec", "pec55", "defesa", "defesa2", "sipri", "justica", "presos", "vagas", "prisional", "bidcrime", "fmi", "sus", "unicef"]], ["O que funciona: evidência dos dois lados", ["fgv", "insper", "ep", "ppv", "unb", "rev", "csp", "td1808", "td258", "armas"]], ["A escola da conta e da honra", ["pisafin", "saeb25", "peic", "bruhn", "bcb563", "kaiser", "ies", "durlak", "bizworld", "heckman", "notadez", "tcuatitude", "conaci", "jepp", "ope", "lei15468", "pl2979", "dl869", "emc93", "emccrit", "emcfavor", "censo25", "piso26", "ibgeproj"]], ["Obra do autor e documentos-base", ["ato75", "carta360", "ato53", "ax150", "codice3", "parte1", "parte2", "parte3", "parte4", "atoescola"]]];
 var POP = 213.4e6, PIB_BI = 12740;
 var NIVEIS = [[0, "Aprendiz"], [150, "Escudeiro(a) da Conta"], [400, "Cavaleiro(a) da Régua"], [800, "Guardiã(o) do Tesouro"], [1300, "Conselheiro(a) do Reino"]];
 var TEMAS = [["todos", "Todas"], ["dinheiro", "💰 Dinheiro"], ["vida", "🏥 Vida"], ["liga", "⚽ Liga"], ["medo", "😱 Medo"], ["crime", "🕸️ Crime"], ["saber", "🙈 Saber"], ["luz", "✅ Boas notícias"]];
@@ -1078,6 +1372,109 @@ var COMPROMISSOS = [
   ["c6", "📚 Conferir uma notícia na fonte antes de repassar."]
 ];
 
+/* ---------- Aba Escola (Parte 4): proposta de disciplina, jornada por idade e cenário de gerações.
+   "mod" é a saída do modelo de coortes (escola_modelo.json), injetada pelo build sem redigitação. ---------- */
+var ESCOLA = {
+  mod: {"anos": [2030, 2035, 2040, 2045, 2050, 2055, 2060, 2065, 2070], "m": {"rapido": {"universal": 2032, "primeira_geracao_completa_nasce": 2025, "vira_adulta": 2043, "ano_25pct_adultos_6anos": 2055, "ano_50pct_adultos_6anos": 2076}, "central": {"universal": 2034, "primeira_geracao_completa_nasce": 2027, "vira_adulta": 2045, "ano_25pct_adultos_6anos": 2057, "ano_50pct_adultos_6anos": 2079}, "lento": {"universal": 2040, "primeira_geracao_completa_nasce": 2032, "vira_adulta": 2050, "ano_25pct_adultos_6anos": 2062, "ano_50pct_adultos_6anos": 2086}}, "c": {"alunos_mi": 26.5, "hora_aula": 76.94, "hora_extra_aluno": 113.99, "A_por_aluno": 51.45, "A_bi": 1.36, "A_por_brasileiro": 6.38, "B_por_aluno": 171.13, "B_bi": 4.53, "B_por_brasileiro": 21.24, "orcamento_alunos_bi": 0.26}, "s": {"rapido": [[169.7, 0.0, 0.0, 0.0, 0.0], [174.0, 6.2, 0.0, 0.0, 0.0], [178.2, 13.3, 10.3, 5.8, 0.0], [177.8, 20.3, 22.6, 12.7, 4.1], [176.1, 27.1, 34.4, 19.5, 10.8], [174.5, 33.8, 45.6, 26.1, 17.4], [172.9, 40.3, 56.2, 32.5, 23.7], [171.3, 46.5, 66.3, 38.7, 29.8], [169.7, 52.6, 75.8, 44.7, 35.7]], "central": [[169.7, 0.0, 0.0, 0.0, 0.0], [174.0, 3.1, 0.0, 0.0, 0.0], [178.2, 10.2, 5.1, 2.9, 0.0], [177.8, 17.2, 17.4, 9.8, 1.4], [176.1, 24.1, 29.2, 16.6, 8.1], [174.5, 30.7, 40.4, 23.2, 14.6], [172.9, 37.1, 51.1, 29.5, 20.8], [171.3, 43.4, 61.1, 35.7, 26.9], [169.7, 49.4, 70.6, 41.6, 32.8]], "lento": [[169.7, 0.0, 0.0, 0.0, 0.0], [174.0, 0.0, 0.0, 0.0, 0.0], [178.2, 7.2, 0.0, 0.0, 0.0], [177.8, 14.2, 7.3, 4.1, 0.0], [176.1, 21.0, 19.1, 10.8, 1.3], [174.5, 27.6, 30.3, 17.4, 7.7], [172.9, 34.1, 41.0, 23.7, 14.0], [171.3, 40.3, 51.0, 29.8, 20.0], [169.7, 46.3, 60.5, 35.7, 25.8]]}},
+  ef: { cartao: 1.4, cheque: 0.9, atraso: 0.9, micro: 0.69, formal: 1.2 },
+  golpes: 186,
+  ritmos: [
+    ["rapido", "🚀 Rápido", "Rede pública inteira em 2032."],
+    ["central", "🎯 Central", "Rede pública inteira em 2034, depois de um piloto com sorteio."],
+    ["lento", "🐢 Lento", "Rede pública inteira em 2040."]
+  ],
+  efeitos: [
+    [0, "Efeito zero", "Nada muda. Foi o que um ensaio federal dos Estados Unidos achou para sete programas de formação de caráter."],
+    [1, "Efeito do ensaio", "O efeito medido nove anos depois de um programa de educação financeira em 892 escolas públicas brasileiras de ensino médio."],
+    [2, "Em dobro", "O dobro do ensaio, se doze anos de prática rendessem mais do que um programa curto. Não há evidência para isso."]
+  ],
+  porque: [
+    ["45%", "dos estudantes brasileiros de 15 anos ficaram abaixo do nível básico em letramento financeiro no PISA 2022. Na média da OCDE, 18%.", "O juro composto não espera ninguém aprender porcentagem."],
+    ["18,8%", "dos alunos do 9º ano da rede pública têm aprendizado adequado em matemática (Saeb 2025). Na 3ª série do ensino médio, 8,5%.", "A conta chega para todo mundo. A aula de conta, para um em cada cinco."],
+    ["81,6%", "das famílias tinham dívida em outubro de 2026, e 29,3% tinham conta em atraso (CNC).", "O carnê é a matéria que mais reprova no país."],
+    ["R$ 186 bi", "foi o que golpes digitais e furto de celular renderam ao crime em 12 meses (FBSP).", "O golpe tem roteiro, meta e treinamento. A defesa ainda não tem aula."]
+  ],
+  eixos: [
+    ["🏅", "Honra ao mérito", "Reconhecer esforço, progresso e boa ação. Ponto só soma.", "Ganha a medalha quem mais avançou, não quem chegou primeiro.", "Defende em público por que a outra guilda mereceu ganhar."],
+    ["🕊️", "Boa índole", "Dizer a verdade, cumprir a palavra e reparar o erro.", "Devolve o troco que veio a mais.", "Recusa o atalho no trabalho em grupo e avisa o erro que ninguém viu."],
+    ["🔎", "Auditoria geral", "Conferir, pedir prova e prestar contas.", "Conta duas vezes a caixinha da turma.", "Lê as contas da escola e de uma obra do bairro."],
+    ["💰", "Discernimento de gastos", "Separar necessidade, desejo e desperdício em casa, na empresa e no governo.", "Três potes: gastar, guardar e repartir.", "Compara o juro do cartão com o da poupança e o orçamento da cidade por habitante."],
+    ["🚀", "Empreender com honra", "Criar valor, competir limpo e repartir o resultado.", "Feira de trocas com preço justo.", "Cooperativa da turma com livro-caixa, imposto e meta social."],
+    ["🤝", "Humanidade", "Decidir pensando em quem fica de fora.", "Reparte o lanche e espera a vez.", "Projeto de serviço à comunidade, medido e publicado."]
+  ],
+  etapas: [
+    ["0 a 5 anos", "🌱 Tenra infância", "O meu, o seu e o nosso", "Contar, repartir, mais e menos.", "Feirinha de faz de conta.", "Esperar a vez e contar quem quebrou."],
+    ["6 e 7 anos", "🪙 1º e 2º ano", "A caixinha da turma", "Moedas, troco, somar e subtrair.", "Três potes e feira de trocas.", "Devolver o troco que veio a mais."],
+    ["8 a 10 anos", "🧾 3º ao 5º ano", "A conta da casa e da escola", "Quatro operações, frações, tabelas e medidas de água e luz.", "Produto da turma, com custo e preço justo.", "Ganhar sem humilhar; justo não é só igual."],
+    ["11 e 12 anos", "🏷️ 6º e 7º ano", "O preço das coisas e o valor das pessoas", "Porcentagem, razão, juros simples e probabilidade.", "Guilda da turma: miniempresa com livro-caixa e meta social.", "Cola, plágio e golpe digital."],
+    ["13 e 14 anos", "⚖️ 8º e 9º ano", "Juros, impostos e poder", "Juros compostos, funções e gráficos enganosos.", "Plano de negócio com imposto, salário justo e impacto.", "Pressão do grupo, conflito de interesse e reparação do erro."],
+    ["15 a 17 anos", "🏛️ Ensino médio", "Empresa, Estado e eu", "Matemática financeira, estatística, planilha e balanço.", "Cooperativa ou empresa júnior, na Liga das Guildas.", "Lucro que não mente; denunciar só com prova."],
+    ["18 a 24 anos", "🎓 Jovem adulto", "A primeira conta própria", "Orçamento real, crédito, tributos e previdência.", "Primeiro negócio ou emprego, e mentoria de uma guilda mais nova.", "Palavra em contrato, voto informado e serviço."]
+  ],
+  liga: [
+    ["O que a guilda faz:", "cria um produto ou serviço útil, calcula custo e preço, mantém livro-caixa e define uma meta social."],
+    ["Como a Liga pontua:", "resultado, progresso em relação ao ponto de partida e ajuda prestada a outra guilda."],
+    ["Quarto solidário:", "um quarto dos pontos só é liberado quando a guilda apadrinhada melhora."],
+    ["Trapaça:", "zera a rodada. Reparar o dano devolve a honra, porque o erro reconhecido soma."],
+    ["O que nunca se disputa:", "a dignidade de alguém. Não há ranking de pessoas nem prêmio em dinheiro para indivíduo."]
+  ],
+  honras: "Honra do esforço, para quem mais avançou desde o próprio ponto de partida. Honra da boa ação, para quem ajudou, reparou ou serviu. Honra da conferência, para quem achou o erro na conta, inclusive na própria.",
+  lados: {
+    a: [
+      "Uma revisão de 76 experimentos com mais de 160 mil pessoas achou efeito positivo da educação financeira em conhecimento e em comportamento.",
+      "No Brasil, nove anos depois de um programa no ensino médio: 1,4 ponto percentual a menos de dívida de cartão e 10% mais microempresas formais.",
+      "Em 213 programas socioemocionais com 270 mil alunos, o desempenho escolar subiu 11 pontos percentis.",
+      "Alunos já auditam serviços públicos: em Goiás, mais de 35 mil estudantes em 2024."
+    ],
+    b: [
+      "Um ensaio federal dos Estados Unidos com sete programas de formação de caráter não achou melhora em comportamento nem em desempenho.",
+      "O ensaio brasileiro também achou 1,2 ponto a menos de emprego formal e, no curto prazo, mais crédito caro e mais atraso.",
+      "Com 18,8% de aprendizado adequado em matemática no 9º ano, mais um tema pode tirar tempo do básico.",
+      "A Moral e Cívica de 1969 nasceu por decreto-lei na ditadura. Críticos veem risco de doutrinação; defensores pedem a volta do civismo.",
+      "Dívida não é só falta de aula: juros, renda e apostas pesam, e ensinar não substitui regular."
+    ]
+  },
+  salv: [
+    ["Laica e plural.", "Nenhuma religião, partido ou governo é conteúdo da aula."],
+    ["Ensina a pensar, não o que pensar.", "A prova cobra conta e leitura de dados, nunca opinião."],
+    ["Ninguém recebe nota de caráter.", "A conduta entra em registro descritivo, e a honra ao mérito só soma."],
+    ["Auditar não é delatar.", "Confere-se a conta, não a vida de colegas e famílias; os exercícios usam famílias fictícias."],
+    ["Sem banco, casa de aposta ou marca na sala.", "Convidados entram como voluntários, sem venda."],
+    ["Competição nas tarefas, cooperação entre as pessoas.", "Sem ranking de alunos e sem prêmio individual em dinheiro."],
+    ["A disciplina audita a si mesma.", "Avaliação externa com sorteio de escolas, conta aberta e cláusula de caducidade: sem efeito, acaba."]
+  ],
+  fases: [
+    ["Fase 0", "2027", "Desenho", "Matriz por ano, material-piloto, comitê plural e protocolo de avaliação registrado antes do início.", "material aprovado e parecer jurídico."],
+    ["Fase 1", "2028 e 2029", "Piloto com sorteio", "Uma rede municipal com cerca de 60 escolas: 30 com a disciplina e 30 de comparação.", "conhecimento sobe, leitura e matemática não caem e as famílias aprovam."],
+    ["Fase 2", "2030 a 2033", "Expansão por adesão", "Redes aderem até chegar a 10%, 25%, 50% e 75% das escolas.", "o efeito se repete fora do piloto."],
+    ["Fase 3", "2034 em diante", "País inteiro", "Diretriz nacional, livro didático, itens em avaliação externa e formação inicial de professores.", "revisão pública a cada quatro anos; sem efeito, a cláusula de caducidade encerra."]
+  ],
+  rmv: [
+    ["XP só soma", "A honra ao mérito registra atos e nunca tira ponto. O máximo é deixar de ganhar."],
+    ["Pensar não é julgar", "Auditar é mostrar a prova. Afirmar sem prova fica fora da aula."],
+    ["Não cobrar além do que se pode dar", "O progresso se mede contra o próprio ponto de partida."],
+    ["Casas por propósito", "Guildas mistas, sem nova discriminação, com papéis que giram."],
+    ["Desafiar sem combate", "A Liga das Guildas faz da disputa um jogo limpo: compete-se nas tarefas."],
+    ["Lei da Doação", "Toda guilda tem meta social, e um quarto dos pontos depende de ajudar outra."]
+  ],
+  quiz: { id: "esc", q: [
+    { q: "No PISA 2022, que parte dos estudantes brasileiros de 15 anos ficou abaixo do nível básico em letramento financeiro?", o: ["18%", "45%", "72%"], c: 1, x: "Foram 45%, contra 18% na média da OCDE. Só 2% chegaram ao nível mais alto." },
+    { q: "Nove anos depois de um programa de educação financeira em escolas públicas brasileiras, o que os pesquisadores acharam?", o: ["Nenhuma diferença entre os grupos", "Menos dívida cara e mais microempresas formais, mas também menos emprego formal", "Mais dívida em todos os tipos de crédito"], c: 1, x: "Menos 1,4 ponto percentual de dívida de cartão, 10% mais microempresas formais e 1,2 ponto a menos de emprego formal. Efeito real, pequeno e com dois sinais." },
+    { q: "Se a disciplina chegasse a toda a rede pública em 2034, quando um quarto dos adultos teria seis anos ou mais de aula?", o: ["2040", "2057", "2034"], c: 1, x: "Só em 2057, no cenário central. Escola muda o país na velocidade de uma geração." }
+  ] },
+  comp: [
+    ["esc1", "🧾 Conferir um troco ou uma nota fiscal hoje e contar a alguém o que achei."],
+    ["esc2", "👧 Fazer uma conta de casa junto com uma criança."],
+    ["esc3", "🛠️ Reconhecer um erro meu nesta semana e consertar."]
+  ],
+  msgs: [
+    "🎓 No PISA 2022, 45% dos estudantes brasileiros de 15 anos ficaram abaixo do nível básico em letramento financeiro. Na média da OCDE, 18%. Fonte: OCDE.",
+    "⏳ Escola muda o país na velocidade de uma geração: com uma disciplina de conta e honra em toda a rede pública em 2034, só em 2057 um quarto dos adultos teria seis anos ou mais de aula. Cenário, não previsão.",
+    "🧮 Uma aula semanal de conta e honra, casada com a matemática, custaria cerca de R$ 6,38 por brasileiro por ano em toda a rede pública. Conta com dados do Censo Escolar 2025; a parcela de 80% na rede pública é hipótese."
+  ],
+  fontes: ["pisafin", "saeb25", "peic", "fbsp", "bruhn", "bcb563", "kaiser", "ies", "durlak", "tcuatitude", "notadez", "ope", "lei15468", "pl2979", "dl869", "emc93", "emccrit", "emcfavor", "censo25", "piso26", "ibgeproj"]
+};
+
 </script>
 <script>
 /* Brasil dos Paradoxos · Projeto 360X. Script simples, sem biblioteca: monta as seções a partir de 10_data.js,
@@ -1086,7 +1483,7 @@ var COMPROMISSOS = [
 "use strict";
 var LS = "bdp360x.v1";
 var S = { v: 1, fonte: "facil", filtro: "todos", quiz: {}, cartas: {}, pegou: {}, comp: {}, sims: {}, env: {},
-          sim: { t1: 25, t3: 10, cres: true, prio: "pobreza", liga: 3, conv: 0, convv: "" } };
+          sim: { t1: 25, t3: 10, cres: true, prio: "pobreza", liga: 3, conv: 0, convv: "", er: "central", ea: 2050, ee: 1 } };
 var xpAnt = null, tAviso;
 
 function $(s, r) { return (r || document).querySelector(s); }
@@ -1098,7 +1495,7 @@ function rico(s) { return esc(s).replace(RX, "<b>$1</b>"); }
 function nf(v, d) { return Number(v).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d }); }
 function reais(v) { return "R$ " + nf(v, v >= 100 ? 0 : 2); }
 function bi(v) { return "R$ " + nf(v, 1) + " bi"; }
-function porId(id) { return ESTACOES.filter(function (e) { return e.id === id; })[0]; }
+function porId(id) { return id === "esc" ? ESCOLA.quiz : ESTACOES.filter(function (e) { return e.id === id; })[0]; }
 function cartaId(id) { return CARTAS.filter(function (c) { return c.id === id; })[0]; }
 function zap(t) { return "https://wa.me/?text=" + encodeURIComponent(t); }
 var SITE = (function () { var c = document.querySelector('link[rel="canonical"]'); return c && c.href ? " " + c.href : ""; })();
@@ -1112,6 +1509,9 @@ function fundir(d) {
   if (d.sim && typeof d.sim === "object") for (var j in S.sim) if (d.sim[j] !== undefined) S.sim[j] = d.sim[j];
   for (var q in S.quiz) { var a = S.quiz[q]; if (!a || typeof a !== "object") { delete S.quiz[q]; continue; } if (!Array.isArray(a.w)) a.w = []; a.t = a.t || 1; a.ok = !!a.ok; }
   if (!(S.sim.conv >= 0 && S.sim.conv < CONV.length)) S.sim.conv = 0;
+  if (!ESCOLA.mod.s[S.sim.er]) S.sim.er = "central";
+  S.sim.ea = +S.sim.ea; if (ESCOLA.mod.anos.indexOf(S.sim.ea) < 0) S.sim.ea = 2050;
+  S.sim.ee = +S.sim.ee; if ([0, 1, 2].indexOf(S.sim.ee) < 0) S.sim.ee = 1;
 }
 function carregar() { try { var t = localStorage.getItem(LS); if (t) fundir(JSON.parse(t)); } catch (e) {} }
 function salvar() { try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
@@ -1279,9 +1679,82 @@ function aplicaSims() {
   var s = S.sim;
   $("#conv-item").value = String(s.conv); $("#conv-val").value = s.convv;
   $("#t1").value = s.t1; $("#t3").value = s.t3; $("#cres").checked = !!s.cres; $("#liga").value = s.liga;
-  calcConv(); calcTorn(); calcLiga();
+  $("#esc-ano").value = s.ea;
+  calcConv(); calcTorn(); calcLiga(); calcEsc();
 }
 function tocou(k) { if (!S.sims[k]) { S.sims[k] = 1; pintar(); } else salvar(); }
+
+/* ---------- aba Escola ---------- */
+function renderEscola() {
+  var E = ESCOLA, c = E.mod.c;
+  function par(x) { return "<li><b>" + esc(x[0]) + "</b> " + esc(x[1]) + "</li>"; }
+  $("#esc-porque").innerHTML = E.porque.map(function (p) { return '<div class="ladrilho"><span class="gr">' + esc(p[0]) + "</span><p>" + esc(p[1]) + '</p><p class="pi">🃏 ' + esc(p[2]) + "</p><p>" + et("dado") + "</p></div>"; }).join("");
+  $("#esc-eixos").innerHTML = E.eixos.map(function (x) { return '<div class="eixo"><h3>' + x[0] + " " + esc(x[1]) + "</h3><p>" + esc(x[2]) + '</p><p class="id"><b>Aos 7 anos:</b> ' + esc(x[3]) + '</p><p class="id"><b>Aos 16 anos:</b> ' + esc(x[4]) + "</p></div>"; }).join("");
+  $("#esc-etapas").innerHTML = E.etapas.map(function (x, i) { return '<div class="etapa"><span class="nn">' + (i + 1) + '</span><div><span class="olho">' + esc(x[0]) + "</span><h3>" + esc(x[1]) + '</h3><p class="mudo">' + esc(x[2]) + "</p><dl><div><dt>Conta casada com a matemática</dt><dd>" + esc(x[3]) + "</dd></div><div><dt>Empreender com honra</dt><dd>" + esc(x[4]) + "</dd></div><div><dt>Dilema de honra</dt><dd>" + esc(x[5]) + "</dd></div></dl></div></div>"; }).join("");
+  $("#esc-liga").innerHTML = E.liga.map(par).join("");
+  $("#esc-honras").textContent = E.honras;
+  $("#esc-ritmo").innerHTML = E.ritmos.map(function (r) { return '<button class="btn leve" type="button" data-r="' + r[0] + '" aria-pressed="false">' + esc(r[1]) + "</button>"; }).join("");
+  $("#esc-efeito").innerHTML = E.efeitos.map(function (r) { return '<button class="btn leve" type="button" data-e="' + r[0] + '" aria-pressed="false">' + esc(r[1]) + "</button>"; }).join("");
+  var cu = [["Opção A: aula casada com a matemática, sem hora extra", c.A_bi, "a", c.A_por_brasileiro], ["Opção B: com uma aula semanal a mais", c.B_bi, "c", c.B_por_brasileiro], ["Para comparar: o que golpes digitais e furto de celular renderam ao crime em 12 meses", E.golpes, "", E.golpes * 1e9 / POP]];
+  $("#esc-custo").innerHTML = '<p class="h4">Custo anual da disciplina e uma perda anual do país</p>' + cu.map(function (r) {
+    var v = "R$ " + nf(r[1], r[1] < 100 ? 2 : 0) + " bi";
+    return '<div class="bar"><span class="l">' + esc(r[0]) + '</span><span class="t"><span class="f' + (r[2] ? " " + r[2] : "") + '" style="width:' + (r[1] / E.golpes * 100).toFixed(1) + '%" title="' + esc(r[0] + ": " + v) + '"></span></span><span class="v">' + v + " · " + reais(r[3]) + " por brasileiro</span></div>";
+  }).join("") + '<p class="nota">As duas primeiras barras quase não aparecem: é essa a escala.</p>';
+  function itens(r) { return r.map(function (x) { return "<li>" + rico(x) + "</li>"; }).join(""); }
+  $("#esc-lados").innerHTML = '<div class="lado"><b>O que sustenta</b><ul>' + itens(E.lados.a) + '</ul></div><div class="lado"><b>O que contesta</b><ul>' + itens(E.lados.b) + "</ul></div>";
+  $("#esc-salv").innerHTML = E.salv.map(par).join("");
+  $("#esc-fases").innerHTML = E.fases.map(function (f) { return '<div class="fase"><span class="qd">' + esc(f[0]) + " · " + esc(f[1]) + "</span><b>" + esc(f[2]) + "</b><span>" + esc(f[3]) + '</span><span class="pt">🚪 Portão: ' + esc(f[4]) + "</span></div>"; }).join("");
+  $("#esc-rmv").innerHTML = E.rmv.map(function (x) { return '<div class="par"><b>' + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div>"; }).join("");
+  var h = "<b>🎯 Três perguntas da escola</b>";
+  E.quiz.q.forEach(function (q, j) {
+    h += '<fieldset class="q" data-q="esc-' + j + '"><legend>' + (j + 1) + ". " + esc(q.q) + "</legend>";
+    q.o.forEach(function (o, n) { h += '<button type="button" data-o="' + n + '">' + esc(o) + "</button>"; });
+    h += '<p class="exp" hidden></p></fieldset>';
+  });
+  $("#esc-quiz").innerHTML = h;
+  $("#esc-comp").innerHTML = E.comp.map(function (x) { return '<label for="cp-' + x[0] + '"><input type="checkbox" id="cp-' + x[0] + '" data-c="' + x[0] + '"><span>' + esc(x[1]) + "</span></label>"; }).join("");
+  $("#esc-msgs").innerHTML = E.msgs.map(function (m, i) { return '<div class="msg" data-m="' + i + '"><p>' + rico(m) + '</p><div class="acoes"><button class="btn leve" type="button" data-a="copiar">📋 Copiar</button><a class="btn leve" data-a="zap" href="' + esc(zap(assina(m))) + '">WhatsApp</a></div></div>'; }).join("");
+  $("#esc-fontes").innerHTML = E.fontes.map(function (k) { var f = FONTES[k]; return "<li>" + (f.u ? '<a href="' + esc(f.u) + '">' + esc(f.t) + "</a>" : esc(f.t)) + "</li>"; }).join("") + '<li><a href="#fontes">Lista completa, método e limites</a></li>';
+}
+function escLinha(nome, ano) { var q = ESCOLA.mod.s[nome][ESCOLA.mod.anos.indexOf(ano)]; return { ad: q[0], p1: q[1], n6: q[2], p6: q[3], p12: q[4] }; }
+function escGraf() {
+  var s = S.sim, M = ESCOLA.mod, x0 = 34, x1 = 336, y0 = 166, y1 = 20;
+  function X(a) { return x0 + (a - 2030) / 40 * (x1 - x0); }
+  function Y(v) { return y0 - v / 50 * (y0 - y1); }
+  function pts(n) { return M.anos.map(function (a, i) { return X(a).toFixed(1) + "," + Y(M.s[n][i][3]).toFixed(1); }).join(" "); }
+  var v = escLinha(s.er, s.ea).p6, anc = s.ea >= 2060 ? "end" : s.ea <= 2035 ? "start" : "middle";
+  var h = '<svg viewBox="0 0 360 196" role="img" aria-label="Parte dos adultos com seis anos ou mais da disciplina, de 2030 a 2070, nos três ritmos. No ritmo e no ano escolhidos: ' + nf(v, 1) + '%.">';
+  [0, 25, 50].forEach(function (t) { h += '<line x1="' + x0 + '" x2="' + x1 + '" y1="' + Y(t) + '" y2="' + Y(t) + '" stroke="#2b3447"/><text x="' + (x0 - 5) + '" y="' + (Y(t) + 3.5) + '" text-anchor="end" class="gx">' + t + "%</text>"; });
+  [2030, 2040, 2050, 2060, 2070].forEach(function (a) { h += '<text x="' + X(a) + '" y="' + (y0 + 16) + '" text-anchor="middle" class="gx">' + a + "</text>"; });
+  ESCOLA.ritmos.forEach(function (r) { if (r[0] !== s.er) h += '<polyline points="' + pts(r[0]) + '" fill="none" stroke="#55607a" stroke-width="1.6" stroke-linejoin="round"><title>' + esc(r[1] + ": " + r[2]) + "</title></polyline>"; });
+  h += '<line x1="' + X(s.ea) + '" x2="' + X(s.ea) + '" y1="' + y1 + '" y2="' + y0 + '" stroke="#58d5e3" stroke-dasharray="2 4" opacity=".75"/>';
+  h += '<polyline points="' + pts(s.er) + '" fill="none" stroke="#b88f33" stroke-width="3" stroke-linejoin="round"/>';
+  M.anos.forEach(function (a, i) { var p = M.s[s.er][i][3], on = a === s.ea; h += '<circle cx="' + X(a).toFixed(1) + '" cy="' + Y(p).toFixed(1) + '" r="' + (on ? 6 : 3.4) + '" fill="' + (on ? "#58d5e3" : "#b88f33") + '" stroke="#1a2030" stroke-width="2"><title>' + a + ": " + nf(p, 1) + "% dos adultos</title></circle>"; });
+  h += '<text x="' + (X(s.ea) + (anc === "end" ? -9 : anc === "start" ? 9 : 0)).toFixed(1) + '" y="' + (Y(v) - 11).toFixed(1) + '" text-anchor="' + anc + '" class="gv">' + nf(v, 1) + "%</text>";
+  return h + "</svg>";
+}
+function calcEsc() {
+  var s = S.sim, E = ESCOLA, M = E.mod, r = escLinha(s.er, s.ea), m = s.ee, mk = M.m[s.er];
+  var rit = E.ritmos.filter(function (x) { return x[0] === s.er; })[0], efe = E.efeitos.filter(function (x) { return x[0] === m; })[0];
+  $$("#esc-ritmo button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-r") === s.er); });
+  $$("#esc-efeito button").forEach(function (b) { b.setAttribute("aria-pressed", +b.getAttribute("data-e") === m); });
+  $("#esc-ritmo-n").textContent = rit[2] + " A primeira geração com a disciplina em quase toda a escola nasce em " + mk.primeira_geracao_completa_nasce + " e faz 18 anos em " + mk.vira_adulta + ".";
+  $("#esc-efeito-n").textContent = efe[2];
+  $("#esc-ano-v").textContent = s.ea;
+  $("#esc-p6").textContent = nf(r.p6, 1) + "%";
+  $("#esc-n6").textContent = "dos adultos com seis anos ou mais da disciplina em " + s.ea + ": " + nf(r.n6, 1) + " milhões de " + nf(r.ad, 1) + " milhões";
+  $("#esc-p1").textContent = nf(r.p1, 1) + "%";
+  $("#esc-p12").textContent = nf(r.p12, 1) + "%";
+  $("#esc-marco").textContent = mk.ano_25pct_adultos_6anos;
+  $("#esc-graf").innerHTML = escGraf();
+  function mil(k) { return Math.round(r.n6 * E.ef[k] * 10 * m); }
+  function ln(t, n, cls) { return "<p" + (cls ? ' class="' + cls + '"' : "") + "><span>" + t + "</span><b>" + (!n ? "0" : n >= 1000 ? nf(n / 1000, 2) + (n >= 2000 ? " milhões" : " milhão") : nf(n, 0) + " mil") + "</b></p>"; }
+  var g = r.p6 / 100 * E.golpes * 0.1 * m;
+  $("#esc-res").innerHTML = ln("Pessoas a menos com dívida de cartão", mil("cartao")) + ln("A menos no cheque especial", mil("cheque")) + ln("A menos com empréstimo atrasado", mil("atraso")) + ln("Microempresas formais a mais", mil("micro")) +
+    ln("⚠️ Pessoas a menos em emprego formal, que o mesmo ensaio também achou", mil("formal"), "av") +
+    "<p><span>" + et("est") + (m ? "Golpes: perda evitada por ano se os formados perdessem " + (10 * m) + "% menos. Hipótese sem evidência direta." : "Golpes: perda evitada por ano.") + "</span><b>" + (m ? "R$ " + nf(g, 1) + " bi" : "0") + "</b></p>";
+  $("#esc-tab").innerHTML = '<table class="tb"><thead><tr><th>Ano</th><th>Adultos</th><th>Com 1 ano ou mais</th><th>Com 6 anos ou mais</th><th>Com quase os 12</th></tr></thead><tbody>' + M.anos.map(function (a, i) { var q = M.s[s.er][i]; return "<tr><td>" + a + "</td><td>" + nf(q[0], 1) + " mi</td><td>" + nf(q[1], 1) + "%</td><td>" + nf(q[3], 1) + "% · " + nf(q[2], 1) + " mi</td><td>" + nf(q[4], 1) + "%</td></tr>"; }).join("") + "</tbody></table>";
+}
 
 /* ---------- pintura do estado ---------- */
 function pintaFonte() {
@@ -1319,7 +1792,7 @@ function pintaRoda() {
   var ks = Object.keys(S.pegou).filter(function (k) { return S.pegou[k] && cartaId(k); }), t = $("#termometro");
   if (!ks.length) t.innerHTML = '<p class="mudo">Nenhuma carta marcada ainda. Abra as cartas e toque em “😳 Me pegou” nas que mexerem com você.</p><p><a class="btn" href="#paradoxos">Ir para as cartas</a></p>';
   else t.innerHTML = ks.map(function (k) { var c = cartaId(k); return "<p>" + c.e + " <b>" + esc(c.t) + "</b></p>"; }).join("") + '<p class="peq mudo">Leve a primeira da lista para a roda de conversa.</p>';
-  COMPROMISSOS.forEach(function (c) { var i = $("#cp-" + c[0]); if (i) i.checked = S.comp[c[0]] === 1; });
+  COMPROMISSOS.concat(ESCOLA.comp).forEach(function (c) { var i = $("#cp-" + c[0]); if (i) i.checked = S.comp[c[0]] === 1; });
 }
 function pintar() {
   var x = xpTotal(), n = nivel(x), prox = NIVEIS[n + 1], feitas = 0;
@@ -1343,7 +1816,7 @@ function pintar() {
 }
 
 /* ---------- abas ---------- */
-var VIEWS = ["inicio", "trilha", "paradoxos", "simuladores", "roda", "fontes"];
+var VIEWS = ["inicio", "trilha", "paradoxos", "simuladores", "escola", "roda", "fontes"];
 function rota() {
   var h = (location.hash || "").replace("#", "");
   if (VIEWS.indexOf(h) < 0) h = "inicio";
@@ -1368,7 +1841,7 @@ function copiar(txt, btn) {
 function ligar() {
   window.addEventListener("hashchange", rota);
   $("#btn-fonte").addEventListener("click", function () { S.fonte = S.fonte === "padrao" ? "facil" : "padrao"; pintaFonte(); salvar(); });
-  $("#estacoes").addEventListener("click", function (ev) {
+  function responde(ev) {
     var b = ev.target.closest("button[data-o]"); if (!b) return;
     var id = b.closest("fieldset").getAttribute("data-q"), p = id.split("-"), q = porId(p[0]).q[+p[1]], j = +b.getAttribute("data-o");
     var a = S.quiz[id] || (S.quiz[id] = { t: 0, ok: false, w: [] });
@@ -1376,7 +1849,9 @@ function ligar() {
     a.t++;
     if (j === q.c) a.ok = true; else if (a.w.indexOf(j) < 0) a.w.push(j);
     pintar();
-  });
+  }
+  $("#estacoes").addEventListener("click", responde);
+  $("#esc-quiz").addEventListener("click", responde);
   $("#filtros").addEventListener("click", function (ev) { var b = ev.target.closest("button[data-t]"); if (!b) return; S.filtro = b.getAttribute("data-t"); pintaCartas(); salvar(); });
   $("#cartas").addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-a]"); if (!b) return;
@@ -1392,7 +1867,18 @@ function ligar() {
     if (b.getAttribute("data-a") === "copiar") copiar(assina(MENSAGENS[+i]), b);
     if (!S.env[k]) { S.env[k] = 1; pintar(); }
   });
-  $("#compromissos").addEventListener("change", function (ev) { var c = ev.target.getAttribute("data-c"); if (!c) return; S.comp[c] = ev.target.checked ? 1 : 0; pintar(); });
+  function promete(ev) { var c = ev.target.getAttribute("data-c"); if (!c) return; S.comp[c] = ev.target.checked ? 1 : 0; pintar(); }
+  $("#compromissos").addEventListener("change", promete);
+  $("#esc-comp").addEventListener("change", promete);
+  $("#esc-msgs").addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-a]"); if (!b) return;
+    var i = b.closest(".msg").getAttribute("data-m"), k = "escmsg" + i;
+    if (b.getAttribute("data-a") === "copiar") copiar(assina(ESCOLA.msgs[+i]), b);
+    if (!S.env[k]) { S.env[k] = 1; pintar(); }
+  });
+  $("#esc-ritmo").addEventListener("click", function (ev) { var b = ev.target.closest("button[data-r]"); if (!b) return; S.sim.er = b.getAttribute("data-r"); calcEsc(); tocou("esc"); });
+  $("#esc-efeito").addEventListener("click", function (ev) { var b = ev.target.closest("button[data-e]"); if (!b) return; S.sim.ee = +b.getAttribute("data-e"); calcEsc(); tocou("esc"); });
+  $("#esc-ano").addEventListener("input", function (ev) { S.sim.ea = +ev.target.value; calcEsc(); tocou("esc"); });
   $("#conv-item").addEventListener("change", function (ev) { S.sim.conv = +ev.target.value; S.sim.convv = ""; $("#conv-val").value = ""; calcConv(); tocou("conv"); });
   $("#conv-val").addEventListener("input", function (ev) { S.sim.convv = ev.target.value; calcConv(); tocou("conv"); });
   $("#t1").addEventListener("input", function (ev) { S.sim.t1 = +ev.target.value; calcTorn(); tocou("torn"); });
@@ -1405,7 +1891,7 @@ function ligar() {
 
 /* ---------- partida ---------- */
 carregar();
-renderTrilha(); renderCartas(); renderSims(); renderRoda(); renderFontes();
+renderTrilha(); renderCartas(); renderSims(); renderRoda(); renderFontes(); renderEscola();
 ligar(); pintaFonte(); aplicaSims(); pintar(); rota();
 /* Se a página for republicada com alguém dentro, o progresso volta. */
 try {
