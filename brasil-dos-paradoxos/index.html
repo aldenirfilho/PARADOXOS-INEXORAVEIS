@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brasil dos Paradoxos</title>
+<meta name="claude:search" content="Site didático e interativo sobre o dinheiro público e privado do Brasil de 2006 a 2025 e sobre o custo do medo. A pessoa percorre uma trilha de oito estações com quiz e XP, abre cartas de paradoxos com humor e fonte, mexe em simuladores de cenários e usa um roteiro de roda de conversa. Visual escuro de códice medieval, com dourado e ciano. Funciona como explicador de orçamento, painel de educação cívica ou jogo de perguntas.">
+<meta name="author" content="Aldenir Rocha de Oliveira Filho · Projeto 360X">
+<meta name="description" content="Brasil dos Paradoxos: a conta da ignorância e do medo, 2006–2025. Trilha didática, cartas de paradoxos, simuladores e roda de conversa. Projeto 360X.">
+<link rel="canonical" href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/brasil-dos-paradoxos/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Paradoxos Inexoráveis · Projeto 360X">
+<meta property="og:title" content="Brasil dos Paradoxos">
+<meta property="og:description" content="A conta da ignorância e do medo, com fonte, régua e riso. Trilha de 8 estações, 35 cartas de paradoxos, simuladores e roda de conversa.">
+<meta property="og:url" content="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/brasil-dos-paradoxos/">
+<meta property="og:image" content="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/brasil-dos-paradoxos/capa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brasil dos Paradoxos: a conta da ignorância e do medo, com fonte, régua e riso. Projeto 360X.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/brasil-dos-paradoxos/capa.jpg">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 72'%3E%3Cpath d='M32 3 58 12v24c0 16-11 27-26 33C17 63 6 52 6 36V12Z' fill='%2312161f' stroke='%23d9b45f' stroke-width='3'/%3E%3Ccircle cx='32' cy='29' r='8' fill='%23d9b45f'/%3E%3Cg stroke='%23d9b45f' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M43 29h4M17 29h4M32 18v-4M39.8 21.2l2.8-2.8M24.2 21.2l-2.8-2.8M39.8 36.8l2.8 2.8M24.2 36.8l-2.8 2.8'/%3E%3C/g%3E%3Cg stroke='%2358d5e3' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M17 49h30M23 57h18'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Grenze Gotisch";font-weight:500;font-style:normal;font-display:swap;src:url(tipografia/grenze-gotisch-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Grenze Gotisch";font-weight:700;font-style:normal;font-display:swap;src:url(tipografia/grenze-gotisch-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Grenze Gotisch";font-weight:800;font-style:normal;font-display:swap;src:url(tipografia/grenze-gotisch-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:normal;font-display:swap;src:url(tipografia/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:normal;font-display:swap;src:url(tipografia/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:italic;font-display:swap;src:url(tipografia/atkinson-hyperlegible-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"OpenDyslexic";font-weight:400;font-style:normal;font-display:swap;src:url(tipografia/OpenDyslexic-Regular.woff) format("woff")}
+@font-face{font-family:"OpenDyslexic";font-weight:700;font-style:normal;font-display:swap;src:url(tipografia/OpenDyslexic-Bold.woff) format("woff")}
+@font-face{font-family:"OpenDyslexic";font-weight:400;font-style:italic;font-display:swap;src:url(tipografia/OpenDyslexic-Italic.woff) format("woff")}
+/* Plano: códice tecno-medieval em um só tema (escuro, por escolha). Obsidiana no fundo, ouro em títulos e brasão,
+   ciano no que se toca, âmbar para correção (nunca vermelho). Coluna única de leitura; doca de abas fixa embaixo. */
+:root{color-scheme:dark;--obs:#0b0d12;--painel:#12161f;--alto:#1a2030;--linha:#2b3447;--ouro:#d9b45f;--ouro2:#f0d48a;--ciano:#58d5e3;--perg:#efe9da;--perg2:#b3ad9b;--ambar:#f0a63a;--folha:#7fd49a;--m-ouro:#b88f33;--m-ciano:#27a0b2;--m-cinza:#55607a;--titulo:"Grenze Gotisch","Luminari",Georgia,serif;--padrao:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--texto:"OpenDyslexic",var(--padrao)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--obs);color:var(--perg);font:15px/1.62 var(--texto);padding-bottom:104px;overflow-wrap:break-word}
+body.padrao{--texto:var(--padrao);font-size:16.5px;line-height:1.58}
+h1,h2,h3{font-family:var(--titulo);font-weight:700;color:var(--ouro2);line-height:1.1;text-wrap:balance;margin:0;letter-spacing:.012em}
+h2{font-size:1.95rem}h3{font-size:1.4rem}
+p,ul,ol{margin:0}ul,ol{padding-left:1.2em}a{color:var(--ciano);text-underline-offset:3px}b,strong{color:var(--ouro2);font-weight:700}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--ciano);outline-offset:2px;border-radius:4px}
+.col{max-width:760px;margin:0 auto;padding:0 16px}
+.pilha{display:flex;flex-direction:column;gap:14px}.fila{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.view{display:none;padding-top:22px}.view.on{display:block}
+[hidden]{display:none!important}
+.mudo{color:var(--perg2)}.peq{font-size:.86em}.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.topo{position:sticky;top:0;z-index:15;background:rgba(11,13,18,.94);border-bottom:1px solid var(--linha)}
+.topo .col{display:flex;align-items:center;gap:10px;padding-top:8px;padding-bottom:8px}
+.topo svg{width:30px;height:34px;flex:none}
+.marca{font-family:var(--titulo);font-weight:700;font-size:1.32rem;color:var(--ouro2);text-decoration:none;line-height:1;flex:1;min-width:0}
+.chip-xp,.chip-aa{border:1px solid var(--linha);background:var(--painel);border-radius:999px;padding:5px 11px;font-size:.8rem;white-space:nowrap}
+.chip-xp{text-decoration:none;color:var(--perg)}.chip-xp b{color:var(--ouro2)}.chip-aa{color:var(--ciano)}
+.doca{position:fixed;left:50%;transform:translateX(-50%);bottom:10px;width:min(560px,calc(100% - 16px));display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:5px;background:rgba(18,22,31,.97);border:1px solid var(--linha);border-radius:16px;z-index:20;box-shadow:0 10px 30px rgba(0,0,0,.55)}
+.doca a{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 2px 5px;border-radius:11px;text-decoration:none;color:var(--perg2);font-size:.66rem;line-height:1.2;border-top:2px solid transparent}
+.doca a span{font-size:1.25rem;line-height:1.1}
+.doca a.on{color:var(--ouro2);background:var(--alto);border-top-color:var(--ouro)}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ciano);color:var(--ciano);background:transparent;border-radius:10px;padding:9px 14px;text-decoration:none;font-weight:700;font-size:.92em;line-height:1.25}
+.btn.cheio{background:var(--ouro);border-color:var(--ouro);color:#17130a}
+.btn.leve{border-color:var(--linha);color:var(--perg)}
+.btn[aria-pressed="true"]{background:var(--alto);border-color:var(--ouro);color:var(--ouro2)}
+.painel{background:var(--painel);border:1px solid var(--linha);border-radius:14px;padding:16px}
+.folha{background:var(--painel);border-left:3px double var(--ouro);padding:12px 14px}
+.et{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:4px;padding:1px 6px;margin-right:6px;border:1px solid currentColor;white-space:nowrap;vertical-align:.12em}
+.et.dado{color:var(--ciano)}.et.est{color:var(--ouro)}.et.prop{color:var(--folha)}.et.piada{color:var(--perg2)}.et.fe{color:#c9b6f2}.et.serio{color:var(--perg)}
+.cab{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.cab p{color:var(--perg2);max-width:62ch}
+.olho{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ciano);font-weight:700}
+#aviso-xp{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;background:var(--ouro);color:#17130a;font-weight:700;border-radius:999px;padding:6px 14px;font-size:.84rem;z-index:30;opacity:0;pointer-events:none;transition:opacity .25s;text-align:center;line-height:1.3;width:max-content;max-width:min(520px,calc(100% - 28px))}
+#aviso-xp.on{opacity:1}
+</style>
+<header class="topo">
+  <div class="col">
+    <svg viewBox="0 0 64 72" aria-hidden="true">
+      <path d="M32 3 58 12v24c0 16-11 27-26 33C17 63 6 52 6 36V12Z" fill="#12161f" stroke="#d9b45f" stroke-width="3"/>
+      <circle cx="32" cy="29" r="8" fill="#d9b45f"/>
+      <g stroke="#d9b45f" stroke-width="2.4" stroke-linecap="round"><path d="M43 29h4M17 29h4M32 18v-4M39.8 21.2l2.8-2.8M24.2 21.2l-2.8-2.8M39.8 36.8l2.8 2.8M24.2 36.8l-2.8 2.8"/></g>
+      <g stroke="#58d5e3" stroke-width="2.6" stroke-linecap="round"><path d="M17 49h30M23 57h18"/></g>
+    </svg>
+    <a class="marca" href="#inicio">Brasil dos Paradoxos</a>
+    <a class="chip-xp" href="#roda" id="chip-xp" aria-label="Seu XP cívico">⚜️ <b id="xp-topo">0</b> XP</a>
+    <button class="chip-aa" id="btn-fonte" type="button" aria-pressed="true" title="Alternar a fonte de leitura">Aa fácil</button>
+  </div>
+</header>
+<div id="aviso-xp" role="status" aria-live="polite"></div>
+<nav class="doca" aria-label="Seções do site">
+  <a href="#inicio" data-v="inicio"><span>🏰</span>Início</a>
+  <a href="#trilha" data-v="trilha"><span>🧭</span>Trilha</a>
+  <a href="#paradoxos" data-v="paradoxos"><span>🃏</span>Paradoxos</a>
+  <a href="#simuladores" data-v="simuladores"><span>🚰</span>Simular</a>
+  <a href="#roda" data-v="roda"><span>🤝</span>Roda</a>
+</nav>
+<main>
+<noscript><style>#inicio{display:block}</style><div class="col"><p style="margin-top:18px;padding:12px 14px;border:1px solid var(--ambar);border-radius:10px">Esta página usa JavaScript para abrir a trilha, as cartas, os simuladores e a lista de fontes. Ative o JavaScript no navegador para usar o site inteiro; sem ele, só o início aparece.</p></div></noscript>
+
+<style>
+.heroi{padding:8px 0 4px;display:flex;flex-direction:column;gap:14px}
+.heroi h1{font-size:clamp(3rem,13.5vw,5.2rem);font-weight:800;line-height:.92;color:var(--ouro);text-shadow:0 0 28px rgba(217,180,95,.18)}
+.heroi .sub{font-weight:700;color:var(--perg);font-size:1.08em;max-width:30ch}
+.capitular{max-width:60ch}
+.capitular::first-letter{font-family:var(--titulo);font-weight:800;font-size:4.1em;float:left;line-height:.74;padding:.1em .1em 0 0;color:var(--ouro);text-shadow:2px 2px 0 var(--obs),3px 3px 0 var(--ciano)}
+.bobo{border:1px dashed var(--ouro);border-radius:12px;padding:10px 12px;color:var(--ouro2);background:rgba(217,180,95,.06)}
+.ladrilhos{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:620px){.ladrilhos{grid-template-columns:1fr 1fr}}
+.ladrilho{position:relative;background:var(--painel);padding:16px 16px 14px;display:flex;flex-direction:column;gap:6px;border:1px solid var(--linha)}
+.ladrilho::before,.ladrilho::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--ouro)}
+.ladrilho::before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+.ladrilho::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+.ladrilho .gr{font-family:var(--titulo);font-weight:800;font-size:2.15rem;line-height:1;color:var(--ouro2);font-variant-numeric:tabular-nums}
+.ladrilho .pi{color:var(--perg2);font-style:italic;font-size:.9em}
+.ladrilho.luz .gr{color:var(--folha)}
+.modos{display:grid;gap:10px}
+.modo{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start;padding:12px 14px;background:var(--painel);border-radius:12px;border:1px solid var(--linha)}
+.modo .tempo{font-family:var(--titulo);font-weight:700;font-size:1.45rem;color:var(--ciano);line-height:1;grid-row:span 2;min-width:4.6em}
+.legenda{display:grid;gap:8px}
+.legenda div{display:flex;gap:4px;align-items:baseline;flex-wrap:wrap}
+.honra{counter-reset:h;list-style:none;padding:0;display:grid;gap:10px}
+.honra li{counter-increment:h;display:grid;grid-template-columns:2.1em 1fr;gap:4px}
+.honra li::before{content:counter(h);font-family:var(--titulo);font-weight:800;font-size:1.6rem;line-height:1;color:var(--ouro)}
+</style>
+<section class="view on" id="v-inicio">
+ <div class="col pilha" style="gap:26px">
+  <div class="heroi">
+    <span class="olho">Projeto 360X · Realmetaverso · 2006–2025</span>
+    <h1>Brasil dos Paradoxos</h1>
+    <p class="sub">A conta da ignorância e do medo, com fonte, régua e riso.</p>
+    <p class="capitular">Vinte anos de dinheiro público e privado cabem numa tela de celular. O autor defende uma tese: boa parte dos paradoxos deste site sobrevive porque ninguém mostra a conta (ignorância) e porque pagamos pelo cadeado em vez da causa (medo). O site mostra a conta. A conclusão é sua.</p>
+    <p class="bobo">🃏 Na corte, só o bobo podia dizer a verdade rindo. Aqui ele apresenta a conta a Vossa Majestade, o Contribuinte.</p>
+    <div class="fila">
+      <a class="btn cheio" href="#trilha">🧭 Começar a trilha</a>
+      <a class="btn" href="#paradoxos">🃏 Ver os paradoxos</a>
+    </div>
+    <p class="peq mudo">Autoria e direção: <b>Aldenir Rocha de Oliveira Filho</b> · Projeto 360X</p>
+  </div>
+
+  <div class="pilha">
+    <div class="cab"><span class="olho">⏱️ Modo 1 minuto</span><h2>A conta em seis números</h2></div>
+    <div class="ladrilhos">
+      <div class="ladrilho"><span class="gr">R$ 43,5 tri</span><p>entraram no caixa da União de 2006 a 2025, a preços de 2025.</p><p class="pi">🃏 Dá R$ 204 mil por brasileiro de hoje. Antes de olhar o bolso: virou aposentadoria, juros, escola e hospital.</p><p><span class="et dado">Dado</span><span class="et est">Conta</span></p></div>
+      <div class="ladrilho"><span class="gr">R$ 25 de cada R$ 100</span><p>que a União gastou em 2024 pagaram juros e encargos da dívida. A saúde recebeu R$ 6,50.</p><p class="pi">🃏 O maior programa do governo não tem nome nem fita de inauguração.</p><p><span class="et dado">Dado</span></p></div>
+      <div class="ladrilho"><span class="gr">R$ 440 bi por ano</span><p>é o custo direto do crime: 3,5% do PIB de 2025.</p><p class="pi">🃏 Quase três vezes o Bolsa Família, pagos em grade, seguro, alarme e susto.</p><p><span class="et dado">Dado</span></p></div>
+      <div class="ladrilho"><span class="gr">R$ 348 bi × R$ 264 bi</span><p>O que o crime organizado movimenta contra o que o Estado gasta para combatê-lo.</p><p class="pi">🃏 Na planilha, o crime é a empresa mais capitalizada do setor de segurança.</p><p><span class="et dado">Dado</span><span class="et est">Conta</span></p></div>
+      <div class="ladrilho"><span class="gr">96,2% com medo</span><p>de sofrer alguma violência, no ano com a menor taxa de mortes violentas desde 2012.</p><p class="pi">🃏 O medo não leu o boletim: estava bloqueando um golpe no celular.</p><p><span class="et dado">Dado</span></p></div>
+      <div class="ladrilho luz"><span class="gr">R$ 35 a 94 bi por ano</span><p>é o que os cenários levam aos serviços públicos sem cortar um real da segurança.</p><p class="pi">🃏 A boa notícia veio por último, como manda a etiqueta do reino.</p><p><span class="et est">Cenário</span></p></div>
+    </div>
+  </div>
+
+  <div class="pilha">
+    <div class="cab"><span class="olho">Escolha o fôlego</span><h2>Três jeitos de usar</h2></div>
+    <div class="modos">
+      <div class="modo"><span class="tempo">1 min</span><b>Os seis números acima.</b><span class="mudo">Já está feito. Vossa Majestade pode comentar no grupo da família.</span></div>
+      <div class="modo"><span class="tempo">10 min</span><b>Abra cinco cartas de paradoxo.</b><span><a href="#paradoxos">Ir para as cartas</a> e marcar a que mais pegou você.</span></div>
+      <div class="modo"><span class="tempo">1 hora</span><b>Faça a trilha de oito estações.</b><span><a href="#trilha">Ir para a trilha</a>, com quiz, XP e os dois lados de cada disputa.</span></div>
+    </div>
+  </div>
+
+  <div class="pilha">
+    <div class="cab"><span class="olho">Etiquetas</span><h2>Como ler este site</h2><p>Cada bloco diz o que é. Assim ninguém confunde número com opinião, nem piada com acusação.</p></div>
+    <div class="legenda painel">
+      <div><span class="et dado">Dado</span> número com fonte pública, listada em Fontes.</div>
+      <div><span class="et est">Conta</span> soma, estimativa ou cenário feito a partir dos dados.</div>
+      <div><span class="et prop">Proposta</span> ideia do autor para debate, não promessa.</div>
+      <div><span class="et piada">Piada</span> o Bobo da Corte rindo da conta, nunca de pessoa ou partido.</div>
+      <div><span class="et fe">Ficção e fé</span> princípios do Realmetaverso e da fé do autor.</div>
+    </div>
+    <p><a class="btn leve" href="#fontes">📚 Fontes, método e limites</a></p>
+  </div>
+
+  <div class="pilha">
+    <div class="cab"><span class="olho">Regras da casa</span><h2>Combinado de honra</h2></div>
+    <ol class="honra">
+      <li><span><b>Pensar não é julgar.</b> Afirmar sem prova é julgar; com prova é constatação.</span></li>
+      <li><span><b>Calendário não é causa.</b> Um indicador que muda num governo não prova que o governo causou a mudança.</span></li>
+      <li><span><b>Aqui ninguém perde ponto.</b> Errar e corrigir soma honra. O máximo que acontece é deixar de ganhar.</span></li>
+    </ol>
+    <p class="folha peq">O Realmetaverso é obra de ficção, filosofia e construção de mundo do autor; suas metas são propostas para debate democrático, não promessas. Os números vêm de fontes públicas; as contas próprias estão marcadas. Este site não atribui culpa a pessoa ou partido: avanços e falhas aparecem em governos do PT, do MDB e do PL. A tese da ignorância e do medo é do autor, e nem tudo cabe nela: há obrigações legais e disputas legítimas, mostradas com os dois lados.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.prog{height:8px;background:var(--alto);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--ouro);border-radius:99px}
+details.est{background:var(--painel);border:1px solid var(--linha);border-radius:14px}
+details.est>summary{list-style:none;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;padding:14px;cursor:pointer}
+details.est>summary::-webkit-details-marker{display:none}
+.est .n{font-family:var(--titulo);font-weight:800;font-size:2.3rem;color:var(--ouro);line-height:.9;min-width:1em;text-align:center;grid-row:span 2}
+.est h3{font-size:1.38rem}
+.est .selo{font-size:.76rem;color:var(--perg2)}
+.est[data-ok="1"] .selo{color:var(--folha)}
+.est[open]>summary{border-bottom:1px solid var(--linha)}
+.est .corpo{padding:14px;display:flex;flex-direction:column;gap:13px}
+.est .frase{font-weight:700;font-size:1.04em}
+.bl.piada{border:1px dashed var(--ouro);border-radius:10px;padding:8px 11px;color:var(--ouro2);background:rgba(217,180,95,.05)}
+.bl.serio{border-left:3px solid var(--perg);padding:9px 12px;background:var(--alto)}
+.graf{display:flex;flex-direction:column;gap:9px;padding:12px;background:var(--alto);border-radius:10px}
+.graf h4{margin:0;font-family:var(--texto);font-size:.94em;color:var(--perg);font-weight:700}
+.bar{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center}
+.bar .l{grid-column:1/-1;font-size:.84em}
+.bar .t{height:10px;display:flex;gap:2px}
+.bar .f{height:100%;background:var(--m-cinza);border-radius:0 4px 4px 0;min-width:3px}
+.bar .f.a{background:var(--m-ouro)}.bar .f.c{background:var(--m-ciano)}
+.bar .v{font-variant-numeric:tabular-nums;font-weight:700;font-size:.86em}
+.graf .nota,.fts{font-size:.8em;color:var(--perg2)}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 5px 0 0;vertical-align:-1px}
+.leg span{margin-right:14px;font-size:.82em;white-space:nowrap}
+.lados{display:grid;gap:8px}
+.lado{background:var(--alto);border-radius:10px;padding:10px 12px;border-top:2px solid var(--ciano);font-size:.94em}
+.lado+.lado{border-top-color:var(--ouro)}
+.lado b{display:block;font-size:.78em;letter-spacing:.04em;text-transform:uppercase;margin-bottom:3px}
+.mm{display:grid;gap:10px}
+.mm>div{background:var(--alto);border-radius:10px;padding:10px 12px}
+.mm ul{list-style:none;padding:0;display:grid;gap:7px;margin-top:6px}
+.mm li{font-size:.92em}.mm .seta{color:var(--perg2)}
+@media(min-width:640px){.lados,.mm{grid-template-columns:1fr 1fr}}
+.gov{border-top:1px solid var(--linha);padding-top:9px}
+.gov summary{cursor:pointer;font-weight:700;color:var(--ouro2)}
+.gov div{display:grid;gap:6px;margin-top:7px;font-size:.93em}
+.pares{display:grid;gap:6px}
+.par{display:grid;grid-template-columns:minmax(6.2em,.75fr) 2fr;gap:9px;padding:8px 10px;background:var(--alto);border-radius:8px;font-size:.92em}
+.par b{color:var(--ciano)}
+.rolar{overflow-x:auto}
+table.tb{border-collapse:collapse;width:100%;font-size:.88em;min-width:420px}
+.tb th,.tb td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--linha);vertical-align:top}
+.tb th{color:var(--perg2);font-size:.84em}
+.lst{display:grid;gap:6px}
+.h4{font-weight:700;color:var(--perg);margin-bottom:7px}
+.graf .h4{margin-bottom:0}
+.quiz{border:1px solid var(--linha);border-radius:12px;padding:12px;display:grid;gap:16px;background:rgba(88,213,227,.04)}
+.quiz>b{color:var(--ciano)}
+.q{border:0;padding:0;margin:0;display:grid;gap:7px;min-width:0}
+.q legend{font-weight:700;padding:0;margin-bottom:6px}
+.q button{text-align:left;border:1px solid var(--linha);background:var(--painel);border-radius:9px;padding:8px 11px}
+.q button.certa{border-color:var(--folha);color:var(--folha)}
+.q button.quase{border-color:var(--ambar);color:var(--ambar)}
+.q .exp{font-size:.92em;border-left:3px solid var(--folha);padding-left:9px}
+.q .exp.quase{border-left-color:var(--ambar)}
+</style>
+<section class="view" id="v-trilha">
+ <div class="col pilha">
+  <div class="cab"><span class="olho">🧭 Modo 1 hora</span><h2>Trilha de oito estações</h2><p>Cada estação traz uma frase, os números, os dois lados quando há disputa e três perguntas. Errou? Corrija: aqui o erro reconhecido soma honra.</p></div>
+  <div class="painel pilha" style="gap:8px"><div class="fila" style="justify-content:space-between"><b id="prog-txt">0 de 8 estações</b><span class="mudo peq" id="prog-nivel"></span></div><div class="prog" aria-hidden="true"><i id="prog-bar"></i></div></div>
+  <div class="pilha" id="estacoes"></div>
+ </div>
+</section>
+
+<style>
+.filtros{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.filtros::-webkit-scrollbar{display:none}
+.filtros button{flex:none;border:1px solid var(--linha);background:var(--painel);border-radius:999px;padding:6px 12px;font-size:.86em;white-space:nowrap}
+.filtros button[aria-pressed="true"]{border-color:var(--ouro);color:var(--ouro2);background:var(--alto)}
+.cartas{display:grid;gap:14px}
+@media(min-width:720px){.cartas{grid-template-columns:1fr 1fr;align-items:start}}
+.carta{background:linear-gradient(180deg,#171c29,#12161f);border:1px solid var(--linha);border-radius:6px 24px 6px 24px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.carta.luz{border-color:rgba(127,212,154,.55)}
+.carta .topo-c{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.carta .emo{font-size:2rem;line-height:1}
+.carta .motor{font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--perg2);border:1px solid var(--linha);border-radius:999px;padding:2px 8px;white-space:nowrap}
+.carta h3{font-size:1.55rem}
+.carta .piada-c{color:var(--ouro2);font-style:italic}
+.carta .verso{display:none;flex-direction:column;gap:10px;border-top:1px solid var(--linha);padding-top:10px}
+.carta.aberta .verso{display:flex}
+.carta .lados{grid-template-columns:1fr}
+.carta .saida{color:var(--folha);font-size:.93em}
+.acoes{display:flex;flex-wrap:wrap;gap:6px}
+.acoes .btn{padding:6px 10px;font-size:.82em}
+.copia{width:100%;min-height:5.5em;background:var(--obs);color:var(--perg);border:1px solid var(--linha);border-radius:8px;padding:8px;font:inherit;font-size:.85em}
+</style>
+<section class="view" id="v-paradoxos">
+ <div class="col pilha">
+  <div class="cab"><span class="olho">🃏 Modo 10 minutos</span><h2>Os paradoxos em cartas</h2><p>Na frente, a piada. No verso, o dado, os dois lados e a saída pela régua do autor. Cartas de borda verde são boas notícias. Onde o assunto é morte, o Bobo tira o chapéu e não faz piada.</p></div>
+  <div class="filtros" id="filtros" role="group" aria-label="Filtrar cartas por tema"></div>
+  <p class="peq mudo" id="cartas-n"></p>
+  <div class="cartas" id="cartas"></div>
+ </div>
+</section>
+
+<style>
+.sim{display:grid;gap:13px}
+.campo{display:grid;gap:5px}
+.campo label,.campo .rot{font-weight:700}
+input[type=range]{width:100%;accent-color:var(--ouro);height:30px;margin:0}
+select,input[type=number]{background:var(--obs);border:1px solid var(--linha);border-radius:9px;padding:9px 10px;width:100%}
+.saida-n{font-family:var(--titulo);font-weight:800;font-size:2.5rem;color:var(--ouro2);line-height:1;font-variant-numeric:tabular-nums}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.trio div{background:var(--alto);border-radius:10px;padding:9px 9px;min-width:0}
+.trio b{display:block;font-size:1.02em;font-variant-numeric:tabular-nums}
+.trio span{font-size:.74em;color:var(--perg2)}
+.cob{display:grid;gap:10px}
+.cob .t{height:12px;background:var(--obs);border-radius:99px;overflow:hidden;border:1px solid var(--linha);margin-top:3px}
+.cob .f{display:block;height:100%;background:var(--m-ciano);border-radius:99px}
+.marca-c{display:flex;gap:8px;align-items:flex-start}
+.marca-c input{width:20px;height:20px;accent-color:var(--ouro);margin-top:3px;flex:none}
+</style>
+<section class="view" id="v-simuladores">
+ <div class="col pilha" style="gap:20px">
+  <div class="cab"><span class="olho">🚰 Mexa nos números</span><h2>Simuladores</h2><p>Três ferramentas para dar tamanho às coisas. Tudo aqui é conta ou cenário: serve para dar escala, não para prever.</p></div>
+
+  <div class="painel sim" id="sim-conv">
+    <h3>📏 Conversor de bilhões</h3>
+    <p class="mudo">Bilhão só faz sentido dividido por gente. O país tem 213,4 milhões de habitantes e um PIB de R$ 12,7 trilhões (IBGE, 2025).</p>
+    <div class="campo"><label for="conv-item">Escolha uma conta</label><select id="conv-item"></select></div>
+    <div class="campo"><label for="conv-val">Ou digite um valor em R$ bilhões por ano</label><input id="conv-val" type="number" inputmode="decimal" min="0" step="0.1" placeholder="ex.: 50"></div>
+    <div><span class="saida-n" id="conv-ano">–</span><div class="mudo peq">por brasileiro, por ano</div></div>
+    <div class="trio"><div><b id="conv-mes">–</b><span>por mês</span></div><div><b id="conv-dia">–</b><span>por dia</span></div><div><b id="conv-pib">–</b><span>do PIB de 2025</span></div></div>
+    <p class="peq mudo"><span class="et est">Conta</span>Divisão simples pelo número de habitantes. Não é o que cada pessoa paga ou recebe: é a régua para comparar tamanhos. O percentual usa sempre o PIB de 2025; por isso valores de 2026 podem aparecer com fatia um pouco diferente da citada nas cartas.</p>
+  </div>
+
+  <div class="painel sim" id="sim-torn">
+    <h3>🚰 As três torneiras</h3>
+    <p class="mudo">Quanto dá para levar aos serviços públicos sem tirar um real da proteção? Mexa nas hipóteses.</p>
+    <div class="campo"><label for="t1">Torneira 1 · impostos recuperados dos mercados ilegais: <b id="t1-v">25%</b></label><input id="t1" type="range" min="0" max="50" step="5" value="25"><span class="peq mudo">Base: R$ 146,8 bilhões de impostos sonegados por ano no mercado ilegal (FNCP, 2025).</span></div>
+    <div class="marca-c"><input id="cres" type="checkbox" checked><label for="cres">Somar a arrecadação do crescimento extra: <b>R$ 20,6 bilhões</b> por ano. <span class="peq mudo">Hipótese do FMI: meio ponto a mais de crescimento se os homicídios caírem à média mundial; a conversão em arrecadação é conta própria.</span></label></div>
+    <div><span class="saida-n" id="torn-fundo">–</span><div class="mudo peq">por ano para o Fundo de Equidade (verba pública nova)</div></div>
+    <div class="campo"><span class="rot">O que o Fundo paga primeiro?</span><div class="fila"><button class="btn leve" type="button" id="prio-pobreza" aria-pressed="true">🍽️ Pobreza extrema</button><button class="btn leve" type="button" id="prio-san" aria-pressed="false">🚰 Saneamento</button></div></div>
+    <div class="cob" id="torn-cob"></div>
+    <div class="campo"><label for="t3">Torneira 3 · queda do custo direto do crime: <b id="t3-v">10%</b></label><input id="t3" type="range" min="0" max="50" step="5" value="10"><span class="peq mudo">Base: R$ 439,5 bilhões por ano (Diálogo Interamericano, 2025). Esse dinheiro não vira verba: sobra no bolso de famílias, empresas e governos à medida que a violência cai.</span></div>
+    <div class="trio"><div><b id="t3-total">–</b><span>custo evitado por ano</span></div><div><b id="t3-priv">–</b><span>volta a famílias e empresas</span></div><div><b id="t3-vidas">–</b><span>vidas por ano, na mesma proporção</span></div></div>
+    <p class="peq"><span class="et prop">Proposta</span>A torneira 2 não cria dinheiro: muda o destino dentro da própria segurança. Exemplo do documento: 5% do policiamento ostensivo dos estados (R$ 2 bilhões) aumentaria em quase 60% a verba de inteligência.</p>
+    <p class="bl piada peq">🃏 Cenário “cortar tudo”: R$ 382 bilhões livres e nenhum policial, juiz ou soldado. O Bobo fez a conta e trancou a porta. Esse teto serve só de régua.</p>
+    <p class="peq mudo"><span class="et dado">Dado</span>Trava legal: a Lei 15.358/2026 manda o dinheiro confiscado do crime para os fundos de segurança. Levar parte a outros serviços exigiria nova lei. O chão realista do estudo vai de R$ 35 a 94 bilhões por ano.</p>
+  </div>
+
+  <div class="painel sim" id="sim-liga">
+    <h3>⚽ A liga da eficiência</h3>
+    <p class="mudo">E se o campo de jogo rendesse um pouco mais? O campo soma ≈ R$ 2,25 trilhões de serviços públicos e ≈ R$ 1,37 trilhão de gasto privado nos mesmos setores.</p>
+    <div class="campo"><label for="liga">Ganho de eficiência: <b id="liga-v">3%</b></label><input id="liga" type="range" min="0" max="10" step="0.5" value="3"></div>
+    <div><span class="saida-n" id="liga-total">–</span><div class="mudo peq">por ano, somando os dois lados</div></div>
+    <div class="trio"><div><b id="liga-pub">–</b><span>lado público, pode ir ao orçamento</span></div><div><b id="liga-priv">–</b><span>lado privado, vira preço menor ou serviço melhor</span></div><div><b id="liga-piso">–</b><span>do piso de dignidade (R$ 50 bi por ano), só com o lado público</span></div></div>
+    <p class="peq mudo"><span class="et est">Hipótese</span>Nenhuma fonte garante que um modelo de liga capture esses percentuais. O BID estimou em até 3,9% do PIB a ineficiência do gasto público brasileiro.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.nivel .nome{font-family:var(--titulo);font-weight:800;font-size:2.2rem;color:var(--ouro2);line-height:1}
+.passos{counter-reset:p;list-style:none;padding:0;display:grid;gap:9px}
+.passos li{counter-increment:p;display:grid;grid-template-columns:2em 1fr;gap:6px}
+.passos li::before{content:counter(p);font-family:var(--titulo);font-weight:800;font-size:1.6rem;color:var(--ciano);line-height:1}
+.msg{background:var(--alto);border-radius:4px 16px 16px 16px;padding:11px 12px;display:grid;gap:8px}
+.comp{display:grid;gap:8px}
+.comp label{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:10px;background:var(--alto);border-radius:10px}
+.comp input{width:20px;height:20px;accent-color:var(--ouro);margin-top:3px}
+.grupo-f ul{display:grid;gap:6px;font-size:.92em;margin-top:6px}
+.rodape{margin-top:36px;border-top:1px solid var(--linha);padding:20px 0 8px;color:var(--perg2);font-size:.86em}
+.rodape .col{display:grid;gap:8px}
+</style>
+<section class="view" id="v-roda">
+ <div class="col pilha" style="gap:20px">
+  <div class="cab"><span class="olho">🤝 Leve para a mesa</span><h2>Roda de conversa</h2><p>Número guardado não muda nada. Aqui estão o seu placar, um roteiro de 15 minutos e mensagens prontas para o grupo.</p></div>
+
+  <div class="painel pilha nivel">
+    <span class="olho">⚜️ XP cívico</span>
+    <span class="nome" id="nivel-nome">Aprendiz</span>
+    <div class="prog" aria-hidden="true"><i id="nivel-bar"></i></div>
+    <p id="nivel-txt" class="mudo"></p>
+    <p class="peq"><span class="et fe">Ficção e fé</span>XP é honra e mérito, não dinheiro. Só soma: nada aqui tira ponto, e corrigir um erro vale mais do que nunca ter tentado.</p>
+  </div>
+
+  <div class="painel pilha">
+    <h3>😳 O que mais pegou você</h3>
+    <div id="termometro" class="pilha" style="gap:8px"></div>
+  </div>
+
+  <div class="painel pilha">
+    <h3>🕯️ Roteiro de 15 minutos</h3>
+    <ol class="passos">
+      <li><span><b>Escolham uma carta</b> (2 min). Uma só. Quem escolhe lê a frente em voz alta.</span></li>
+      <li><span><b>Cada um diz o que sentiu</b> (3 min), sem ser interrompido.</span></li>
+      <li><span><b>Separem o que é o quê</b> (3 min): dado, conta, proposta ou opinião.</span></li>
+      <li><span><b>Leiam os dois lados</b> do verso (3 min) e digam qual argumento do lado contrário é o mais forte.</span></li>
+      <li><span><b>Fechem com uma ação pequena</b> para a semana (4 min).</span></li>
+    </ol>
+    <div class="folha peq"><b>Regras de honra da roda.</b> Pensar não é julgar; afirmar sem prova é julgar. Não se cobra de ninguém mais do que pode dar. Ninguém é santo: errar e corrigir soma honra. Discute-se a ideia, nunca a pessoa.</div>
+    <div><b>Perguntas para puxar conversa</b>
+      <ul class="lst" style="margin-top:6px">
+        <li>Qual destes números você nunca tinha visto?</li>
+        <li>Do que você tem mais medo hoje: da rua ou do celular? O que mudou?</li>
+        <li>Com R$ 36,7 bilhões por ano na mão, o que você pagaria primeiro?</li>
+        <li>Que serviço do seu bairro merecia subir de divisão? Qual precisa de ajuda?</li>
+        <li>O que no seu município é medido e publicado? O que ninguém mede?</li>
+        <li>Que ação pequena cabe a você nesta semana?</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="painel pilha">
+    <h3>💬 Mensagens prontas para o grupo</h3>
+    <p class="mudo peq">Cada uma leva o número e a fonte. Copie ou abra direto no WhatsApp.</p>
+    <div id="mensagens" class="pilha" style="gap:10px"></div>
+  </div>
+
+  <div class="painel pilha">
+    <h3>🛡️ Compromissos de honra</h3>
+    <p class="mudo peq">Ações pequenas, sem partido e sem custo. Cada uma vale 15 XP.</p>
+    <div class="comp" id="compromissos"></div>
+  </div>
+ </div>
+</section>
+
+<section class="view" id="v-fontes">
+ <div class="col pilha" style="gap:20px">
+  <div class="cab"><span class="olho">📚 Prova antes de ponto</span><h2>Fontes e método</h2><p>O site resume três documentos-base do Projeto 360X, pesquisados e conferidos em 23/12/2026.</p></div>
+  <div class="painel pilha">
+    <h3>Método em seis linhas</h3>
+    <ul class="lst">
+      <li><b>Período:</b> 20 exercícios fechados, de 2006 a 2025, com notas de 2026 quando há dado.</li>
+      <li><b>Valores:</b> somas de 20 anos a preços de dezembro de 2025; cada número anual traz o ano da fonte.</li>
+      <li><b>Estimativas:</b> totais de 20 anos por área aplicam proporções oficiais ao PIB real acumulado de R$ 204 trilhões. São ordens de grandeza.</li>
+      <li><b>Camadas do medo:</b> gasto do Estado, gasto privado, perdas e dinheiro do crime se sobrepõem e não se somam.</li>
+      <li><b>Equilíbrio:</b> mesmo critério para todos os partidos; onde há disputa, os dois lados, sem veredito.</li>
+      <li><b>Princípios:</b> a régua 360X é um exercício normativo do autor. Não é auditoria contábil nem prova de desvio.</li>
+    </ul>
+  </div>
+  <div class="painel pilha">
+    <h3>Limites que o leitor merece saber</h3>
+    <ul class="lst">
+      <li>Parte dos números vem de organizações da sociedade civil ou de entidades de setor, não de órgãos oficiais: FBSP, Instituto Sou da Paz, Diálogo Interamericano e FNCP. O estudo do custo do crime ainda não passou por revisão por pares.</li>
+      <li>Há dados de anos diferentes lado a lado: 2021, 2022, 2024 e 2025.</li>
+      <li>Dois números iguais vêm de estudos diferentes: R$ 146,8 bilhões é a receita do crime em quatro mercados formais (FBSP, 2022) e também a sonegação estimada no mercado ilegal (FNCP, 2025).</li>
+      <li>Os números mais frágeis são educação privada (pesquisa de 2017–2018) e segurança privada.</li>
+      <li>Em vários casos foi lida a cobertura da imprensa ou a página de divulgação, não a íntegra do estudo. É o caso do Anuário 2026, do Atlas 2026 e do estudo do Diálogo Interamericano.</li>
+      <li>A soma de cerca de 1 milhão de homicídios em 20 anos é aproximada.</li>
+      <li>O modelo de liga e as regras de placar são propostas em redação, ainda pendentes de ratificação do autor.</li>
+    </ul>
+  </div>
+  <div id="fontes-lista" class="pilha" style="gap:16px"></div>
+ </div>
+</section>
+</main>
+
+<footer class="rodape">
+ <div class="col">
+  <p><b>Autoria e direção:</b> ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X. Idealizador, gerador, coordenador, diretor e promotor da Equipe 360X.</p>
+  <p>Pesquisa, contas, redação e montagem assistidas por IA (Claude), em 23/12/2026. Versão 1.1. <a href="#fontes">Fontes e método</a></p>
+  <p>Sem cadastro, anúncios, cookies ou rastreadores: seu progresso fica só no seu navegador. A hospedagem é do GitHub Pages e as fontes tipográficas ficam no próprio site.</p>
+  <p>Parte da coleção <a href="https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/">Paradoxos Inexoráveis</a>.</p>
+  <p>O Realmetaverso é obra de ficção, filosofia e construção de mundo. Este site não é parecer jurídico, auditoria contábil nem recomendação de voto.</p>
+  <p>Grato desde já, em nome de Jesus Cristo, amém.</p>
+ </div>
+</footer>
+<script>
+/* Dados do site. Cada número vem dos três documentos-base do Projeto 360X (23/12/2026).
+   Tipos de bloco: dado, est (conta), prop (proposta), piada, fe (ficção e fé), serio, barras, pilha, lados, mm, gov, pares, lista, tabela. */
+var FONTES = {
+ "rfb": {
+  "t": "Receita Federal: Análise da Arrecadação, dezembro de 2025",
+  "u": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/relatorios/arrecadacao-federal/2025/analisemensal-dez-2025.pdf"
+ },
+ "cofog": {
+  "t": "Tesouro Nacional e SOF: despesas por função do governo geral, 2024",
+  "u": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/publicaoes-sobre-orcamento/classificacao-das-funcoes-de-governo-cofog/arquivos/boletim_cofog_2024.pdf/@@display-file/file"
+ },
+ "carga": {
+  "t": "Tesouro Nacional: carga tributária de 2025 (via InfoMoney)",
+  "u": "https://www.infomoney.com.br/?p=3288224"
+ },
+ "despesa": {
+  "t": "Receita e despesa das três esferas em 2025 (Reuters, via InfoMoney)",
+  "u": "https://www.infomoney.com.br/?p=3276616"
+ },
+ "ifi": {
+  "t": "IFI: Relatório de Acompanhamento Fiscal, maio de 2026",
+  "u": "https://www12.senado.leg.br/ifi/pdf/raf112_mai2026.pdf/"
+ },
+ "bcb": {
+  "t": "Banco Central: Estatísticas Fiscais de 30/1/2026",
+  "u": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202601_Texto_de_estatisticas_fiscais.pdf"
+ },
+ "bcb2": {
+  "t": "Banco Central: Estatísticas Fiscais de 30/11/2026",
+  "u": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202611_Texto_de_estatisticas_fiscais.pdf"
+ },
+ "pib": {
+  "t": "IBGE: PIB de 2025",
+  "u": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/45968-pib-cresce-2-3-em-2025-e-fecha-o-ano-em-r-12-7-trilhoes.html"
+ },
+ "pibgov": {
+  "t": "PIB por governo, compilação Valor Final",
+  "u": "https://valorfinal.com.br/custo-de-vida/pib-por-governo"
+ },
+ "pop": {
+  "t": "IBGE: população estimada de 2025 (Agência Gov)",
+  "u": "https://agenciagov.ebc.com.br/noticias/202508/populacao-estimada-do-pais-chega-a-213-4-milhoes-de-habitantes-em-2025"
+ },
+ "renuncias": {
+  "t": "Renúncias tributárias previstas para 2026 (ICL Notícias)",
+  "u": "https://iclnoticias.com.br/?p=106191"
+ },
+ "renuncias2": {
+  "t": "Outra conta das renúncias: R$ 903 bilhões (B3 Bora Investir)",
+  "u": "https://borainvestir.b3.com.br/noticias/beneficios-fiscais-devem-superar-r-900-bi-em-2026-veja-maiores-renuncias/"
+ },
+ "emendas": {
+  "t": "Emendas parlamentares (Itatiaia)",
+  "u": "https://www.itatiaia.com.br/politica/governo-lula-fecha-2025-com-recorde-no-pagamento-de-emendas-parlamentares/"
+ },
+ "emendas2": {
+  "t": "Transparência Brasil: emendas de comissão",
+  "u": "https://www.transparencia.org.br/wp-content/uploads/2020/10/Relatorio-Opacidade-nas-emendas-de-comissao.pdf"
+ },
+ "tcu": {
+  "t": "TCU: Painel de Obras Paralisadas",
+  "u": "https://portal.tcu.gov.br/imprensa/noticias/metade-das-obras-financiadas-com-recursos-federais-estao-paradas"
+ },
+ "petrobras": {
+  "t": "Petrobras: perdas por corrupção no balanço de 2014 (Congresso em Foco)",
+  "u": "https://www.congressoemfoco.com.br/noticias/petrobras-perde-r-62-bilhoes-com-corrupcao/"
+ },
+ "inss": {
+  "t": "CGU e Polícia Federal: Operação Sem Desconto (CNN Brasil)",
+  "u": "https://www.cnnbrasil.com.br/politica/entenda-como-funcionava-a-fraude-de-r-6-bilhoes-em-beneficios-do-inss/"
+ },
+ "fiesp": {
+  "t": "FIESP: custo da corrupção, 2010 (Jornal do Brasil)",
+  "u": "https://www.jb.com.br/economia/noticias/2010/05/13/corrupcao-no-brasil-custa-ate-r-691-bilhoes-por-ano-diz-fiesp.html"
+ },
+ "ipc": {
+  "t": "Transparência Internacional: Índice de Percepção da Corrupção 2025 (Gazeta do Povo)",
+  "u": "https://www.gazetadopovo.com.br/republica/brasil-mantem-pior-posicao-historica-em-ranking-de-corrupcao/"
+ },
+ "cgu": {
+  "t": "Resposta da CGU ao índice de percepção (CNN Brasil)",
+  "u": "https://www.cnnbrasil.com.br/politica/limitacoes-metodologicas-cgu-rebate-queda-do-pais-em-indice-de-corrupcao/"
+ },
+ "eleicao": {
+  "t": "Agência Senado: resultado da eleição de 2026",
+  "u": "https://www12.senado.leg.br/noticias/materias/2026/10/25/lula-e-reeleito-para-quarto-mandato-de-presidente"
+ },
+ "sis": {
+  "t": "IBGE: Síntese de Indicadores Sociais 2026 (via Folha de Pernambuco)",
+  "u": "https://www.folhape.com.br/economia/ibge-pobreza-atinge-menor-valor-da-serie-historica/527857/"
+ },
+ "pnad": {
+  "t": "IBGE: PNAD Contínua, desemprego em 2025",
+  "u": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/45761-desocupacao-cai-para-5-1-em-dezembro-e-2025-tem-melhores-resultados-da-serie-historica.html"
+ },
+ "educ": {
+  "t": "IBGE: educação em 2025",
+  "u": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2012-agencia-de-noticias/noticias/47221-analfabetismo-fica-abaixo-de-5-em-2025-mas-8-4-milhoes-ainda-nao-sabem-ler-e-escrever.html"
+ },
+ "vida": {
+  "t": "IBGE: Tábuas de Mortalidade 2025 (Agência Gov)",
+  "u": "https://agenciagov.ebc.com.br/noticias/202611/expectativa-de-vida-no-brasil-alcanca-76-9-anos-e-bate-recorde-historico"
+ },
+ "atlas": {
+  "t": "Ipea e FBSP: Atlas da Violência 2026",
+  "u": "https://www.ipea.gov.br/portal/categorias/45-todas-as-noticias/noticias/16394-atlas-da-violencia-brasil-registrou-42-590-homicidios-em-2024-menor-resultado-da-serie-historica-mas-subnotificacao-preocupa"
+ },
+ "ideb": {
+  "t": "MEC e Inep: Ideb 2025 (Agência Gov)",
+  "u": "https://agenciagov.ebc.com.br/noticias/202608/ideb-avanca-em-todas-as-etapas-da-educacao-basica"
+ },
+ "pisa": {
+  "t": "OCDE: PISA 2025",
+  "u": "https://www.oecd.org/pt/publications/resultdos-do-pisa-2025-volume-i_afb355f4-pt/brasil_c7e013c5-pt"
+ },
+ "fao": {
+  "t": "FAO: Brasil fora do Mapa da Fome",
+  "u": "https://www.fao.org/brasil/news/detail/Brasil-voltou-a-sair-do-Mapa-da-Fome/pt"
+ },
+ "inpe": {
+  "t": "Inpe: Prodes 2026",
+  "u": "https://www.gov.br/mma/pt-br/noticias-defeso-eleitoral/apresentacao-coletiva-prodes-2026_inpe.pdf/"
+ },
+ "trata": {
+  "t": "Instituto Trata Brasil: Marco Legal do Saneamento 2026",
+  "u": "https://tratabrasil.org.br/wp-content/uploads/2026/07/Release-Avancos-do-Marco-Legal-do-Saneamento.pdf"
+ },
+ "fjp": {
+  "t": "Fundação João Pinheiro: déficit habitacional de 2023 (Agência Gov)",
+  "u": "https://agenciagov.ebc.com.br/noticias/202509/brasil-registra-o-menor-deficit-habitacional-da-historia"
+ },
+ "saude": {
+  "t": "IBGE: Conta-Satélite de Saúde",
+  "u": "https://www.ibge.gov.br/estatisticas/sociais/saude/9056-conta-satelite-de-saude.html"
+ },
+ "saude2": {
+  "t": "Despesas com saúde em 2021 (Agência Brasil)",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2024-04/consumo-de-servicos-de-saude-avanca-103/"
+ },
+ "pof": {
+  "t": "IBGE: POF 2017–2018, educação por pessoa",
+  "u": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/29490-pof-2017-2018-cerca-de-da-renda-disponivel-das-familias-brasileiras-e-nao-monetaria.html"
+ },
+ "abdib": {
+  "t": "EY-Parthenon e ABDIB: Barômetro da Infraestrutura 2025",
+  "u": "https://www.ey.com/pt_br/newsroom/2026/02/investimentos-infraestrutura-devem-bater-recorde-2025"
+ },
+ "pd": {
+  "t": "Ipea: dispêndios em pesquisa e desenvolvimento (dados do MCTI)",
+  "u": "https://ipea.gov.br/cts/pt/central-de-conteudo/artigos/artigos/499-evolucao-dos-dispendios-em-pesquisa-e-desenvolvimento"
+ },
+ "idis": {
+  "t": "IDIS: Pesquisa Doação Brasil 2024",
+  "u": "https://www.idis.org.br/wp-content/uploads/2025/08/InfograficoDigital_PDB_2024.pdf"
+ },
+ "ey": {
+  "t": "EY: Levantamento Financeiro dos Clubes Brasileiros 2025",
+  "u": "https://www.ey.com/pt_br/newsroom/2026/07/receita-clubes-brasileiros-15-bilhoes-reais-2025.html"
+ },
+ "ans": {
+  "t": "ANS: resultado das operadoras em 2025 (IstoÉ Dinheiro)",
+  "u": "https://istoedinheiro.com.br/operadoras-de-saude-suplementar-tiveram-lucro-de-r-244-bi-em-2025-mostra-ans"
+ },
+ "iess": {
+  "t": "IESS e EY: fraudes e desperdícios na saúde suplementar (InfoMoney)",
+  "u": "https://www.infomoney.com.br/?p=2306011"
+ },
+ "integral": {
+  "t": "MEC e Inep: tempo integral no Censo Escolar 2025",
+  "u": "https://agenciagov.ebc.com.br/noticias/202603/crescimento-do-ensino-em-tempo-integral-coloca-em-evidencia-avancos-da-rede-publica"
+ },
+ "abcon": {
+  "t": "ABCON SINDCON: Panorama da Universalização do Saneamento 2026 (Times Brasil)",
+  "u": "https://timesbrasil.com.br/brasil/saneamento-registra-r-291-bilhoes-em-investimentos-e-amplia-mercado-no-brasil/"
+ },
+ "sdp": {
+  "t": "Instituto Sou da Paz: Onde Mora a Impunidade, 9ª edição",
+  "u": "https://soudapaz.org/documentos/onde-mora-a-impunidade-9a-edicao-2/"
+ },
+ "cbf": {
+  "t": "CBF: Sistema de Sustentabilidade Financeira",
+  "u": "https://www.cbf.com.br/a-cbf/noticias/detalhes/comissao-termos-sorteios/cbf-apresenta-sistema-de-sustentabilidade-financeira-do-futebol-brasileiro"
+ },
+ "idss": {
+  "t": "ANS: IDSS 2025, ano-base 2024",
+  "u": "https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-e-indicadores-do-setor/Relatrio_IDSS_ab2024_vf.pdf"
+ },
+ "tpe": {
+  "t": "Todos Pela Educação: ICMS-Educação nos estados",
+  "u": "https://todospelaeducacao.org.br/wordpress/wp-content/uploads/2023/10/estudo-tpe-icms-educacao-nos-estadosdocx.pdf"
+ },
+ "proetica": {
+  "t": "CGU: Empresa Pró-Ética",
+  "u": "https://www.gov.br/pt-br/servicos/avaliacoes-de-programas-de-integridade-no-pro-etica"
+ },
+ "lei14133": {
+  "t": "ConJur: remuneração variável na Lei 14.133",
+  "u": "https://www.conjur.com.br/2024-nov-11/contratos-de-eficiencia-origem-desafios-e-perspectivas//?print=1"
+ },
+ "art174": {
+  "t": "Enciclopédia Jurídica da PUC-SP: art. 174 da Constituição",
+  "u": "https://enciclopediajuridica.pucsp.br/verbetes/planejamento-governamental/"
+ },
+ "tema579": {
+  "t": "Conass: STF e a diferença de classe no SUS (Tema 579)",
+  "u": "https://www.conass.org.br/diferenca-de-classes-no-sus-e-inconstitucional-decide-stf/"
+ },
+ "os": {
+  "t": "Secretaria de Saúde de São Paulo: administração direta e organizações sociais",
+  "u": "https://saude.sp.gov.br/resources/ses/perfil/gestor/destaques/gais-informa/outras-publicacoes-e-analises/ras_2015001_rede_hospitalar_estadual_oss_e_ad.pdf"
+ },
+ "os2": {
+  "t": "Audiência no Senado sobre organizações sociais (Medicina S/A)",
+  "u": "https://medicinasa.com.br/?p=174984"
+ },
+ "bid": {
+  "t": "BID: gastos públicos ineficientes chegam a 3,9% do PIB",
+  "u": "https://www.iadb.org/pt-br/noticias/gastos-publicos-ineficientes-no-brasil-chegam-39-do-pib-estudo-do-bid"
+ },
+ "bm": {
+  "t": "Banco Mundial: Um ajuste justo (2017)",
+  "u": "https://www.worldbank.org/pt/news/press-release/2017/11/21/brazil-new-world-bank-report-analyzes-efficiency-equality-public-expenditure"
+ },
+ "bm2": {
+  "t": "Crítica acadêmica ao relatório do Banco Mundial",
+  "u": "https://www.redalyc.org/journal/298/29863344095/29863344095.pdf"
+ },
+ "anuario": {
+  "t": "FBSP: Anuário Brasileiro de Segurança Pública",
+  "u": "https://forumseguranca.org.br/anuario-brasileiro-de-seguranca-publica/"
+ },
+ "anuario2": {
+  "t": "FBSP: infográfico da 20ª edição do Anuário",
+  "u": "https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026-infografico.pdf"
+ },
+ "mvi": {
+  "t": "Mortes violentas e letalidade policial em 2025 (CNN Brasil)",
+  "u": "https://www.cnnbrasil.com.br/nacional/brasil/quase-80-das-vitimas-de-mortes-violentas-no-brasil-sao-pessoas-negras/"
+ },
+ "dialogo": {
+  "t": "Diálogo Interamericano: custos econômicos do crime no Brasil, 1996–2025",
+  "u": "https://thedialogue.org/analysis/the-economic-costs-of-crime-in-brazil-1996-2025"
+ },
+ "medo": {
+  "t": "FBSP e Datafolha: Medo do crime e eleições 2026, resumo executivo",
+  "u": "https://forumseguranca.org.br/wp-content/uploads/2026/05/os-gatilhos-da-inseguranca-resumo-executivo-2026.pdf"
+ },
+ "fbsp": {
+  "t": "Estudo do FBSP sobre a economia do crime (CartaCapital)",
+  "u": "https://www.cartacapital.com.br/?p=490457"
+ },
+ "fbsp2": {
+  "t": "Estudo do FBSP sobre a economia do crime (Bloomberg Línea)",
+  "u": "https://www.bloomberglinea.com.br/brasil/crime-organizado-no-brasil-ganha-mais-com-combustivel-do-que-com-cocaina-diz-estudo/"
+ },
+ "fncp": {
+  "t": "FNCP: mercado ilegal em 2025",
+  "u": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/mercado-ilegal-bate-recorde-e-impoe-ao-brasil-prejuizo-de-quase-meio-trilhao-302710057.html"
+ },
+ "carbono": {
+  "t": "Operação Carbono Oculto (Agência Gov)",
+  "u": "https://agenciagov.ebc.com.br/noticias/202508/operacao-carbono-oculto-rrb-e-orgaos-parceiros-combatem-organizacao-responsavel-por-sonegacao-e-lavagem-de-dinheiro-no-setor-de-combustiveis"
+ },
+ "mj": {
+  "t": "Balanço do Ministério da Justiça de 2025 (Agência Gov)",
+  "u": "https://agenciagov.ebc.com.br/noticias/202602/balanco-do-mjsp-registra-r-9-5-bilhoes-retirados-do-crime-organizado-e-1-44-mil-toneladas-de-maconha-apreendidas"
+ },
+ "antifaccao": {
+  "t": "Lei Antifacção (Agência Senado)",
+  "u": "https://www12.senado.leg.br/noticias/materias/2026/03/25/lei-antifaccao-de-combate-ao-crime-organizado-entra-em-vigor"
+ },
+ "pec": {
+  "t": "Promulgação da PEC da Segurança Pública (Band)",
+  "u": "https://www.band.com.br/politica/congresso-promulga-pec-da-seguranca-publica-veja-o-que-muda"
+ },
+ "pec55": {
+  "t": "PEC 55/2023, piso para a Defesa (Agência Senado)",
+  "u": "https://www12.senado.leg.br/noticias/materias/2025/09/04/pec-do-orcamento-minimo-para-defesa-e-tema-de-debate-na-cre"
+ },
+ "defesa": {
+  "t": "Defesa: execução de 2025 (Brasil de Fato)",
+  "u": "https://www.brasildefato.com.br/2026/01/27/quase-metade-do-orcamento-da-defesa-foi-para-inativos-e-pensoes-militares-em-2025/"
+ },
+ "defesa2": {
+  "t": "Orçamento da Defesa de 2026 (Sociedade Militar)",
+  "u": "https://www.sociedademilitar.com.br/2026/12/forcas-armadas-brasileiras-tem-orcamento-bilionario-em-2026-mas-apenas-r-101-bilhoes-sao-destinados-a-investimentos-enquanto-despesas-previstas-com-pessoal-ultrapassam-r-107-bilhoes-afch.html"
+ },
+ "sipri": {
+  "t": "SIPRI 2025 (InfoMoney)",
+  "u": "https://www.infomoney.com.br/mercados/gasto-militar-global-atingiu-us-29-tri-em-2025-e-expectativa-e-de-alta-em-2026/"
+ },
+ "justica": {
+  "t": "Justiça em Números 2026 (Diário do Comércio)",
+  "u": "https://diariodocomercio.com.br/economia/gastos-judiciario-recorde-r164-bilhoes-2025/"
+ },
+ "presos": {
+  "t": "Custo do preso, Senappen (Pleno.News)",
+  "u": "https://pleno.news/brasil/em-2025-custo-mensal-por-preso-foi-73-maior-que-salario-minimo.html"
+ },
+ "vagas": {
+  "t": "Déficit de vagas no sistema prisional (Band)",
+  "u": "https://www.band.com.br/nacional/brasil/zerar-deficit-de-202-mil-vagas-em-presidios-custaria-r-14-bilhoes"
+ },
+ "prisional": {
+  "t": "População prisional (Itatiaia)",
+  "u": "https://www.itatiaia.com.br/brasil/brasil-geral/brasil-tem-aumento-de-449-na-populacao-carceraria-em-25-anos-e-quase-1-milhao-de-presos/"
+ },
+ "bidcrime": {
+  "t": "BID: custos do crime na América Latina",
+  "u": "https://www.iadb.org/pt-br/noticias/altos-custos-do-crime-pesam-sobre-america-latina-e-o-caribe"
+ },
+ "fmi": {
+  "t": "FMI: crescimento e violência na América Latina",
+  "u": "https://www.imf.org/es/blogs/articles/2024/12/05/breaking-latin-americas-cycle-of-low-growth-and-violence"
+ },
+ "sus": {
+  "t": "Internações por arma de fogo no SUS, Sou da Paz (ICL Notícias)",
+  "u": "https://iclnoticias.com.br/?p=101510"
+ },
+ "unicef": {
+  "t": "UNICEF: Educação Sob Cerco",
+  "u": "https://www.unicef.org/brazil/comunicados-de-imprensa/metade-dos-estudantes-do-ensino-fundamental-e-medio-sofre-impacto-da-violencia-armada-no-grande-rio"
+ },
+ "fgv": {
+  "t": "Câmeras corporais: FGV EAESP",
+  "u": "https://eaesp.fgv.br/administracao-publica/politicas-publicas/em-sao-paulo-cameras-corporais-contribuem-para-reducao-de-mortes-em-intervencoes-da-pm"
+ },
+ "insper": {
+  "t": "Bônus por meta no Rio de Janeiro: Insper",
+  "u": "https://www.insper.edu.br/pt/conteudos/politicas-publicas/pesquisadores-do-insper-avaliam-a-eficacia-do-bonus-financeiro-para-policiais"
+ },
+ "ep": {
+  "t": "Estado Presente, Espírito Santo: avaliação",
+  "u": "https://revistas.usp.br/ee/article/download/214256/212773/749901"
+ },
+ "ppv": {
+  "t": "Pacto pela Vida, Pernambuco: avaliação",
+  "u": "https://revistas.usp.br/ecoa/article/view/136812"
+ },
+ "unb": {
+  "t": "Remuneração por desempenho e homicídios: dissertação da UnB",
+  "u": "https://www.repositorio.unb.br/bitstream/10482/47765/1/DanielRusso_DISSERT.pdf"
+ },
+ "rev": {
+  "t": "Revisão sistemática de programas de redução de homicídios",
+  "u": "https://www.scielo.br/j/rap/a/NCz9p3XVQnpsHjVXZ6Fs4kv/"
+ },
+ "csp": {
+  "t": "Encarceramento e homicídios em São Paulo: Cadernos de Saúde Pública",
+  "u": "https://doaj.org/article/b715a90df0b2403b8de50e2074891a47"
+ },
+ "td1808": {
+  "t": "Ipea: Texto para Discussão 1808",
+  "u": "https://repositorio.ipea.gov.br/bitstream/11058/973/1/TD_1808.pdf"
+ },
+ "td258": {
+  "t": "Consultoria do Senado: Texto para Discussão 258, armas",
+  "u": "https://www12.senado.leg.br/publicacoes/estudos-legislativos/tipos-de-estudos/textos-para-discussao/td258"
+ },
+ "armas": {
+  "t": "FBSP, 2022: armas de fogo e homicídios",
+  "u": "https://forumseguranca.org.br/wp-content/uploads/2022/09/informe-armas-fogo-homicidios-no-brasil.pdf"
+ },
+ "ato75": {
+  "t": "Ato nº 75: Protocolo Brasil Líder Mundial 2040, página pública",
+  "u": "https://aldenirfilho.github.io/realmetaverso/brasil-2040/"
+ },
+ "parte1": {
+  "t": "Parte 1: panorama do dinheiro público e auditoria 360X (documento-base, acervo do autor)",
+  "u": ""
+ },
+ "parte2": {
+  "t": "Parte 2: dinheiro público + privado e o modelo de liga (documento-base, acervo do autor)",
+  "u": ""
+ },
+ "parte3": {
+  "t": "Parte 3: o preço do medo (documento-base, acervo do autor)",
+  "u": ""
+ },
+ "carta360": {
+  "t": "Carta de Princípios 360X, versão 1.0 (registro do autor)",
+  "u": ""
+ },
+ "ato53": {
+  "t": "Diário Oficial nº 023, Ato nº 53: Das Guildas Empresariais (registro do autor)",
+  "u": ""
+ },
+ "ax150": {
+  "t": "Axioma nº 150, da redenção pelas virtudes (registro do autor)",
+  "u": ""
+ },
+ "codice3": {
+  "t": "Códice III, O Preço do Medo (registro do autor)",
+  "u": ""
+ },
+ "metodo": {
+  "t": "Método e limites deste site (aba Fontes)",
+  "u": ""
+ }
+};
+var GRUPOS_F = [["Dinheiro público", ["rfb", "cofog", "carga", "despesa", "ifi", "bcb", "bcb2", "pib", "pibgov", "pop", "renuncias", "renuncias2", "emendas", "emendas2", "tcu", "petrobras", "inss", "fiesp", "ipc", "cgu", "eleicao"]], ["Indicadores sociais", ["sis", "pnad", "educ", "vida", "atlas", "ideb", "pisa", "fao", "inpe", "trata", "fjp"]], ["Público + privado e modelo de liga", ["saude", "saude2", "pof", "abdib", "pd", "idis", "ey", "ans", "iess", "integral", "abcon", "sdp", "cbf", "idss", "tpe", "proetica", "lei14133", "art174", "tema579", "os", "os2", "bid", "bm", "bm2"]], ["Medo, segurança e crime organizado", ["anuario", "anuario2", "mvi", "dialogo", "medo", "fbsp", "fbsp2", "fncp", "carbono", "mj", "antifaccao", "pec", "pec55", "defesa", "defesa2", "sipri", "justica", "presos", "vagas", "prisional", "bidcrime", "fmi", "sus", "unicef"]], ["O que funciona: evidência dos dois lados", ["fgv", "insper", "ep", "ppv", "unb", "rev", "csp", "td1808", "td258", "armas"]], ["Obra do autor e documentos-base", ["ato75", "carta360", "ato53", "ax150", "codice3", "parte1", "parte2", "parte3"]]];
+var POP = 213.4e6, PIB_BI = 12740;
+var NIVEIS = [[0, "Aprendiz"], [150, "Escudeiro(a) da Conta"], [400, "Cavaleiro(a) da Régua"], [800, "Guardiã(o) do Tesouro"], [1300, "Conselheiro(a) do Reino"]];
+var TEMAS = [["todos", "Todas"], ["dinheiro", "💰 Dinheiro"], ["vida", "🏥 Vida"], ["liga", "⚽ Liga"], ["medo", "😱 Medo"], ["crime", "🕸️ Crime"], ["saber", "🙈 Saber"], ["luz", "✅ Boas notícias"]];
+var MOTORES = { i: "Ignorância", m: "Medo", im: "Ignorância + medo" };
+
+var ESTACOES = [
+{ id: "e1", e: "📏", t: "A régua", s: "Como ler número grande",
+  f: "Bilhão e trilhão só fazem sentido divididos por gente e por PIB.",
+  b: [
+    ["dado", "O PIB de 2025 foi de R$ 12,7 trilhões e o país tem 213,4 milhões de habitantes (IBGE)."],
+    ["est", "R$ 1 bilhão por ano dá R$ 4,69 por brasileiro por ano, ou R$ 0,39 por mês. Já 1% do PIB são R$ 127 bilhões: R$ 597 por pessoa por ano."],
+    ["dado", "Valores de anos diferentes só se comparam corrigidos pela inflação. Aqui, as somas de 20 anos estão a preços de dezembro de 2025."],
+    ["est", "Toda soma de 20 anos por área é estimativa: aplica proporções oficiais ao PIB real acumulado de R$ 204 trilhões, com margem de pelo menos 10%."],
+    ["piada", "Para o Bobo, bilhão é quando a conta chega com nove zeros e ninguém na mesa lembra de ter pedido a sobremesa."]
+  ],
+  q: [
+    { q: "R$ 100 bilhões por ano equivalem a quanto por brasileiro, por mês?", o: ["R$ 3,90", "R$ 39", "R$ 390"], c: 1, x: "R$ 100 bilhões divididos por 213,4 milhões de pessoas e por 12 meses dão R$ 39." },
+    { q: "Pela regra de honra do site, qual frase é constatação?", o: ["O dinheiro sumiu: foi tudo roubado.", "O governo quebrou o país.", "A dívida bruta chegou a 83,7% do PIB em outubro de 2026, segundo o Banco Central."], c: 2, x: "Afirmar com prova é constatação. As outras duas afirmam sem prova: isso é julgar." },
+    { q: "Quanto vale 1% do PIB de 2025?", o: ["Cerca de R$ 127 bilhões", "Cerca de R$ 12,7 bilhões", "Cerca de R$ 1,27 trilhão"], c: 0, x: "O PIB de 2025 foi de R$ 12,7 trilhões; 1% disso são R$ 127 bilhões." }
+  ], ft: ["pib", "pop"] },
+
+{ id: "e2", e: "💰", t: "Quanto entrou", s: "A arrecadação de 20 anos",
+  f: "A União arrecadou R$ 43,5 trilhões em 20 anos. Com estados e municípios, algo perto de R$ 63 a 65 trilhões.",
+  b: [
+    ["dado", "A arrecadação federal foi de R$ 1,5 trilhão em 2006 para R$ 2,9 trilhões em 2025, a preços de 2025: 1,9 vez."],
+    ["barras", { t: "Arrecadação federal média por ano, em R$ trilhões de 2025", d: 2, r: [["2006–2010 · Lula 1 (último ano) e Lula 2 · PT", 1.77], ["2011–2015 · Dilma · PT", 2.19], ["2016–2018 · Dilma até mai/2016 e Temer · MDB", 2.08], ["2019–2022 · Bolsonaro · PSL/PL", 2.29], ["2023–2025 · Lula 3 · PT", 2.78]], n: "Receita Federal, valores corrigidos pelo IPCA; soma própria por período. Barra maior não quer dizer governo melhor: a arrecadação acompanha o tamanho da economia." }],
+    ["est", "A arrecadação federal ficou entre 19% e 23% do PIB em todos os anos. O caixa cresceu sobretudo porque a economia cresceu."],
+    ["dado", "Somando estados e municípios, a carga tributária chegou a 32,40% do PIB em 2025, a maior da série do Tesouro iniciada em 2010."],
+    ["dado", "Em 2025 a despesa das três esferas foi de 46,9% do PIB e a receita total, de 39,5%. A diferença vira dívida."],
+    ["piada", "Majestade, nunca entrou tanto ouro no castelo. E nunca a conta do fiado foi tão alta."]
+  ],
+  q: [
+    { q: "Quanto a União arrecadou de 2006 a 2025, a preços de 2025?", o: ["R$ 4,35 trilhões", "R$ 435 trilhões", "R$ 43,5 trilhões"], c: 2, x: "R$ 43,5 trilhões é a soma da série oficial da Receita Federal corrigida pelo IPCA." },
+    { q: "A arrecadação federal quase dobrou em termos reais. O que os dados mostram como motivo principal?", o: ["A economia cresceu; a fatia do PIB ficou entre 19% e 23%", "A fatia do PIB dobrou", "Foi só inflação"], c: 0, x: "A fatia federal do PIB ficou estável. Os valores já estão corrigidos pela inflação." },
+    { q: "Em 2025 a despesa foi de 46,9% do PIB e a receita, de 39,5%. O que acontece com a diferença?", o: ["É devolvida ao contribuinte", "Vira dívida", "Some do orçamento"], c: 1, x: "O que se gasta acima do que entra é financiado com dívida nova." }
+  ], ft: ["rfb", "carga", "despesa"] },
+
+{ id: "e3", e: "🧾", t: "Para onde foi", s: "O destino de cada R$ 100",
+  f: "De cada R$ 100 que a União gastou em 2024, R$ 40 foram para proteção social e R$ 25 para juros da dívida.",
+  b: [
+    ["barras", { t: "De cada R$ 100 gastos pela União em 2024", d: 1, pre: "R$ ", r: [["Proteção social: aposentadorias, pensões, assistência e trabalho", 40.1], ["Juros e encargos da dívida", 24.8, "a"], ["Serviços gerais e repasses a estados e municípios", 16.3], ["Educação", 6.6], ["Saúde", 6.5], ["Assuntos econômicos", 2.0], ["Ordem pública e segurança", 1.9], ["Defesa", 1.5], ["Habitação, meio ambiente e cultura", 0.4]], n: "Tesouro Nacional e SOF, despesas por função, dados preliminares de 2024." }],
+    ["dado", "União, estados e municípios gastaram juntos R$ 5,38 trilhões em 2024: 45,8% do PIB. Proteção social levou 16,5% do PIB; educação, 5,1%; saúde, 5,0%; segurança e justiça, 2,95%."],
+    ["est", "Em 20 anos, só na União: proteção social ≈ R$ 21,5 trilhões; juros ≈ R$ 12 trilhões; educação e cultura ≈ R$ 3,9 trilhões; saúde ≈ R$ 3,4 trilhões; saneamento e habitação ≈ R$ 0,4 trilhão."],
+    ["dado", "Só a Previdência do INSS custou R$ 1,027 trilhão em 2025: 42,9% da despesa primária federal."],
+    ["lados", { t: "Os dois lados: obrigação não é sobra", a: ["Quem prioriza o gasto social", "O gasto social reduziu a pobreza. Sem os programas, a extrema pobreza seria de 11% em 2025, e não 4,6%."], b: ["Quem prioriza o equilíbrio fiscal", "Contas equilibradas reduziriam juros e dívida. Cada ponto a menos no custo médio da dívida vale R$ 100 a 113 bilhões por ano."] }],
+    ["piada", "O maior programa do governo não tem nome, slogan nem fita de inauguração. Chama-se juros."]
+  ],
+  q: [
+    { q: "De cada R$ 100 da União em 2024, quanto pagou juros e encargos da dívida?", o: ["R$ 6,50", "R$ 24,80", "R$ 40,10"], c: 1, x: "Foram R$ 24,80. Proteção social ficou com R$ 40,10 e saúde, com R$ 6,50." },
+    { q: "E quanto foi para a saúde?", o: ["R$ 6,50", "R$ 16,30", "R$ 24,80"], c: 0, x: "R$ 6,50 pela União. Estados e municípios executam boa parte da saúde, e as três esferas somam 5,0% do PIB." },
+    { q: "Previdência e juros podem ser cortados por decisão simples do governo?", o: ["Sim, por decreto", "Sim, basta vontade política", "Não: são compromissos legais e contratuais"], c: 2, x: "Só mudam com reforma ou com queda sustentada dos juros, que depende de contas equilibradas e de confiança." }
+  ], ft: ["cofog", "ifi", "sis"] },
+
+{ id: "e4", e: "📊", t: "Melhorou e piorou", s: "O placar de 20 anos",
+  f: "A maioria dos indicadores sociais está no melhor nível das séries. As contas públicas e a percepção de corrupção, no pior ou perto dele.",
+  b: [
+    ["mm", {
+      a: [["💼 Desemprego", "14,0% em 2021 (pico)", "5,6% em 2025, menor da série"], ["🍽️ Pobreza", "série desde 2012", "24,8% em 2025, menor da série"], ["🥖 Fome", "voltou ao mapa em 2018–2020", "fora do Mapa da Fome desde 2022–2024"], ["❤️ Expectativa de vida", "72,3 anos em 2006", "76,9 anos em 2025"], ["👶 Mortalidade infantil", "24,9 por mil em 2006", "12 por mil em 2025"], ["🚓 Homicídios", "32,1 por 100 mil em 2017 (pico)", "20,1 em 2024"], ["📖 Analfabetismo", "10,4% em 2006", "4,9% em 2025"], ["🎓 Ideb", "6,0 / 5,0 / 4,3 em 2023", "6,3 / 5,3 / 4,5 em 2025, recorde"], ["🌳 Desmatamento na Amazônia", "27,7 mil km² em 2004", "3.335 km² em 2026, menor da série"]],
+      b: [["🏦 Dívida bruta", "56,4% do PIB em 2006", "83,7% em out/2026"], ["💸 Juros da dívida", "8,4% do PIB em 2015", "R$ 1 trilhão em 2025, primeira vez"], ["🧮 Carga tributária", "30,3% do PIB em 2023", "32,40% em 2025, maior desde 2010"], ["🕵️ Percepção da corrupção", "96ª posição em 2022", "107ª em 2025, nota 35"], ["🧠 PISA", "estável desde 2022", "377 em matemática, abaixo da média da OCDE"], ["🚰 Saneamento", "meta: 90% com esgoto até 2033", "43,3% sem coleta de esgoto em 2024"], ["🏗️ Obras paradas", "8.674 em 2022", "11.469 em abr/2025"], ["🧾 Emendas parlamentares", "R$ 9 bilhões em 2016", "R$ 48,5 bilhões em 2025"], ["⚖️ Desigualdade (Gini)", "0,504 em 2024 (melhor)", "0,511 em 2025"]]
+    }],
+    ["gov", [
+      ["Lula 1 e 2 (PT) · 2006–2010", "Arrecadação média de R$ 1,77 trilhão por ano; PIB de +4,6% ao ano em 2007–2010.", "Crescimento com queda da pobreza; o desmatamento na Amazônia caiu 83% entre 2004 e 2012.", "A bonança das commodities explica boa parte do resultado; o Mensalão e os contratos da Petrobras depois investigados são desse ciclo; despesas permanentes foram criadas em tempo de caixa cheio."],
+      ["Dilma 1 e 2 (PT) · 2011–mai/2016", "R$ 2,19 trilhões por ano; PIB de +1,9% ao ano no primeiro mandato e −3,5% em 2015; juros de 8,4% do PIB em 2015.", "Saída do Mapa da Fome em 2014 e desemprego baixo até 2014; atribuem a recessão ao fim do ciclo externo e à crise política e contestam a base jurídica do impeachment.", "Atribuem a recessão e a piora fiscal à política econômica do período; a Petrobras lançou R$ 6,2 bilhões de perdas por corrupção no balanço de 2014; o mandato terminou em impeachment por irregularidades fiscais."],
+      ["Temer (MDB) · mai/2016–2018", "R$ 2,08 trilhões por ano em 2016–2018; PIB de +1,3% ao ano; homicídios no pico de 32,1 por 100 mil em 2017.", "Fim da recessão, teto de gastos e reforma trabalhista.", "O teto comprimiu investimento e gasto social; o presidente foi denunciado no caso JBS e a Câmara barrou as denúncias; o retorno ao Mapa da Fome começa em 2018–2020."],
+      ["Bolsonaro (PSL, depois PL) · 2019–2022", "R$ 2,29 trilhões por ano; PIB de +1,6% ao ano; desemprego de 14,0% e extrema pobreza de 9,0% em 2021; dívida de 75,3% para 71,7% do PIB.", "Reforma da Previdência, auxílio emergencial, marco do saneamento, dívida menor no fim do mandato e queda dos homicídios.", "Condução da pandemia; orçamento secreto, declarado inconstitucional pelo STF em dez/2022; desmatamento de cerca de 11,6 mil km² em 2022; volta da fome; os descontos no INSS começaram em 2019, segundo CGU e PF."],
+      ["Lula 3 (PT) · 2023–2026", "R$ 2,78 trilhões por ano em 2023–2025; PIB de +2,5% ao ano; desemprego de 5,6% e pobreza de 24,8% em 2025; dívida de 71,7% para 83,7% do PIB.", "Melhores níveis das séries em emprego, pobreza, fome, Ideb e desmatamento; a fraude do INSS foi investigada a partir de 2023 e interrompida em 2025, com R$ 3,6 bilhões devolvidos.", "Dívida 12 pontos do PIB maior, carga tributária e emendas recordes; os descontos sob suspeita no INSS saltaram de R$ 706 milhões em 2022 para R$ 2,8 bilhões em 2024; pior nota no índice de percepção da corrupção, em 2024."]
+    ]],
+    ["dado", "Em 25/10/2026, Lula (PT) foi reeleito com 51,79% dos votos válidos, contra 48,21% de Flávio Bolsonaro (PL); a posse está marcada para 5/1/2027 (Agência Senado)."],
+    ["dado", "Ressalvas de medida: o IBGE adotou novas linhas de pobreza em 2026; a queda dos homicídios convive com alta de 88,6% nos “homicídios ocultos” em 2024; a CGU contesta o índice de percepção por medir percepção, não ocorrência. A pandemia deixou 715 mil mortes até março de 2025."],
+    ["piada", "O galo canta e o sol nasce. Todo governo jura que foi o galo; toda oposição, que o galo atrasou o sol."]
+  ],
+  q: [
+    { q: "Qual destes indicadores piorou no período?", o: ["Expectativa de vida", "Desemprego", "Dívida bruta"], c: 2, x: "A dívida bruta foi de 56,4% do PIB em 2006 para 83,7% em outubro de 2026. Os outros dois melhoraram." },
+    { q: "Um indicador melhorou durante um governo. O que isso prova sobre a causa?", o: ["Sozinho, nada: commodities, pandemia, Congresso, estados e juros também pesam", "Que o governo causou a melhora", "Que foi mérito do governo anterior"], c: 0, x: "Calendário não é causa. Atribuir causa pede estudo que isole os outros fatores." },
+    { q: "Avanços e falhas aparecem em governos de quantos partidos no período?", o: ["Só de um", "De três: PT, MDB e PL", "De nenhum"], c: 1, x: "Há números a favor e contra em todos os governos. O site não dá veredito por partido." }
+  ], ft: ["sis", "pnad", "vida", "atlas", "ideb", "pisa", "fao", "inpe", "bcb2", "eleicao", "pibgov"] },
+
+{ id: "e5", e: "🔎", t: "Por onde escapa", s: "Desvio, desperdício e escolhas",
+  f: "Quase todo o dinheiro tem destino registrado. O desvio provado é pequeno diante do total; as perdas grandes estão no desperdício e em escolhas que dividem opiniões.",
+  b: [
+    ["tabela", { t: "O que foi apurado e o que é legal e recorrente", c: ["Item", "Valor", "Situação"], r: [
+      ["🛢️ Petrobras: perdas por corrupção em balanço", "R$ 6,2 bilhões, contratos até 2014", "a estatal recebeu de volta mais de R$ 6,7 bilhões em acordos; parte foi contestada no STF"],
+      ["👵 INSS: descontos sob suspeita", "R$ 6,3 bilhões, 2019–2024", "nem todo o valor é ilegal; R$ 3,6 bilhões já devolvidos"],
+      ["🏗️ Obras paradas", "R$ 15,9 bilhões já investidos", "11.469 obras em abr/2025"],
+      ["🧾 Emendas parlamentares", "R$ 48,5 bilhões por ano (2025)", "legais; transparência questionada"],
+      ["🎟️ Renúncias tributárias", "R$ 612,8 bilhões por ano (2026)", "legais; 4,4% do PIB"],
+      ["🏦 Juros da dívida", "≈ R$ 1 trilhão por ano (2025)", "contratuais; dependem da taxa e do tamanho da dívida"]] }],
+    ["est", "Piso do valor apurado: os três primeiros itens somam R$ 28,4 bilhões, menos de 0,1% dos R$ 43,5 trilhões arrecadados. É piso, não total: só entra o que foi apurado, e só na esfera federal."],
+    ["est", "Estimativa contestada: a FIESP calculou em 2010 que a corrupção custa de 1,38% a 2,3% do PIB por ano. Se a faixa valesse para os 20 anos, seriam R$ 2,8 a 4,7 trilhões. O cálculo parte de índices de percepção; não é valor apurado."],
+    ["dado", "O que os dados não permitem afirmar: não existe total oficial de dinheiro desviado no país nem conta fechada por partido. Atribuir valor a pessoa ou partido exige processo com prova."],
+    ["lados", { t: "Os dois lados: as renúncias", a: ["Quem defende", "O Simples Nacional, maior renúncia (R$ 120 bilhões), é defendido como apoio a pequenos negócios."], b: ["Quem pede revisão", "Rever 10% renderia R$ 61 bilhões por ano, mais que os R$ 48 bilhões anuais da universalização do saneamento."] }],
+    ["piada", "O desvio provado cabe numa gaveta. O gasto legal que ninguém discute ocupa o castelo inteiro. Vigiar os dois dá trabalho; a plateia só grita com a gaveta."]
+  ],
+  q: [
+    { q: "Os casos federais com valor apurado somam R$ 28,4 bilhões. Esse número é:", o: ["O total da corrupção no país", "Um piso: só o apurado, só na esfera federal", "Uma estimativa da FIESP"], c: 1, x: "É piso. As estimativas do custo total vão a trilhões, mas são contestadas e não são valor apurado." },
+    { q: "Existe um total oficial de dinheiro desviado por partido?", o: ["Sim, do TCU", "Sim, da Receita Federal", "Não existe"], c: 2, x: "Atribuir valor a pessoa ou partido exige processo com prova. Sem isso, é julgar." },
+    { q: "Qual destes é o maior, por ano?", o: ["Renúncias tributárias federais", "Emendas parlamentares", "Universalizar o saneamento"], c: 0, x: "Renúncias: R$ 612,8 bilhões. Emendas: R$ 48,5 bilhões. Saneamento: cerca de R$ 48 bilhões por ano." }
+  ], ft: ["tcu", "petrobras", "inss", "fiesp", "renuncias", "renuncias2", "emendas"] },
+
+{ id: "e6", e: "⚽", t: "O bolo e a liga", s: "Dinheiro público + privado",
+  f: "Somando o que famílias e empresas já pagam nos mesmos setores, o bolo é de ≈ R$ 6,4 trilhões por ano, perto de metade do PIB.",
+  b: [
+    ["pilha", { t: "Dinheiro público e privado por setor, em R$ bilhões por ano", r: [["🏥 Saúde", 635, 724], ["🎓 Educação", 648, 229], ["🏗️ Infraestrutura, saneamento e habitação", 470, 235], ["🛡️ Segurança e justiça", 375, 60], ["🎭 Cultura, esporte e pesquisa das empresas", 51, 91]], n: "Estimativa: fatias do PIB do ano mais recente de cada fonte, aplicadas ao PIB de 2025. Proteção social (≈ R$ 2,1 trilhões, quase tudo transferência pública) fica fora do gráfico para não achatar as barras." }],
+    ["dado", "Na saúde, o país gastou 9,7% do PIB em 2021, em linha com a OCDE. As famílias pagaram 5,7% do PIB; na média da OCDE, 2,3%."],
+    ["est", "O campo de jogo do modelo de liga soma ≈ R$ 3,6 trilhões por ano: serviços prestados por alguém que pode ser medido. Aposentadorias, benefícios e juros ficam fora."],
+    ["prop", "O modelo de liga, em redação e ainda pendente de ratificação do autor: o Estado organiza o campeonato e apita; quem presta o serviço, seja empresa, organização social ou órgão público, disputa por mérito."],
+    ["pares", { t: "Do futebol para o serviço público", r: [["Liga e árbitro", "Estado: regras, licença, medição, tabela pública e prêmio"], ["Clubes", "empresas, organizações sociais e órgãos públicos que prestam o serviço"], ["Atletas", "trabalhadores, com carteira assinada, salário justo e participação"], ["Torcida", "o cidadão, que usa, avalia e fiscaliza nos conselhos"], ["Tabela", "painel público de indicadores auditados"], ["Premiação", "contrato, bônus por resultado, selo e prioridade"], ["Fair play financeiro", "contas auditadas e limite de endividamento"], ["Acesso e descenso", "renovação ou perda de contrato, por mérito e por falha provada"], ["Cotas repartidas", "Fundo de Equidade: parte do ganho ajuda quem está atrás"]] }],
+    ["lista", { t: "Nove regras de pontuação", k: "prop", o: 1, r: ["Poucos indicadores por setor, todos de resultado.", "Ajuste pelo ponto de partida: premia-se a evolução.", "Pontos só somam. A falha tira contrato ou licença, e só com prova.", "Grau por obra, selo por índole.", "Veto de dignidade: trabalho análogo à escravidão, fraude ou dano grave travam a nota.", "Prêmio em três moedas: dinheiro, reputação e prioridade.", "Solidariedade obrigatória: parte do prêmio do líder financia quem está no fim da tabela.", "Transparência de cima para baixo.", "Quem mede não joga."] }],
+    ["dado", "A lei já tem as peças: pagamento por resultado (Lei 14.133/2021), organizações sociais (Lei 9.637/1998), parcerias público-privadas (Lei 11.079/2004), metas do saneamento (Lei 14.026/2020) e o selo Pró-Ética da CGU. Limite: pelo art. 174 da Constituição, o planejamento é só indicativo para o setor privado."],
+    ["lados", { t: "Os dois lados do modelo", a: ["Quem defende mais mercado", "Ranking estatal pode virar o Estado escolhendo vencedores; quem é regulado tende a capturar a régua; o custo de conformidade pesa na pequena empresa."], b: ["Quem defende mais Estado", "Direito não é campeonato: competir pode aumentar a desigualdade e levar à escolha de alunos e pacientes mais fáceis; CGU e TCU apontaram controle fraco em contratos de gestão."] }],
+    ["dado", "A evidência é mista. Estudos em São Paulo e Santa Catarina acharam mais eficiência em hospitais geridos por organizações sociais; os mesmos contratos acumulam achados de controle. No Ceará, o dinheiro ligado a resultado acompanhou o salto do Ideb."],
+    ["piada", "O futebol brasileiro ganhou árbitro financeiro em 2026. Saúde e escola, com um bolo 150 vezes maior, ainda jogam sem tabela única."]
+  ],
+  q: [
+    { q: "Na saúde, quem gasta mais no Brasil?", o: ["O setor público, com folga", "Famílias e empresas: ≈ R$ 724 bilhões contra ≈ R$ 635 bilhões", "Empatam"], c: 1, x: "O total do país está em linha com a OCDE. O que destoa é a divisão entre público e privado." },
+    { q: "O Estado pode obrigar uma empresa privada a entrar na liga fora de contrato?", o: ["Não: pelo art. 174, o planejamento é indicativo para o setor privado", "Sim, sempre", "Só nas capitais"], c: 0, x: "O Estado pode ranquear, licenciar, contratar e premiar. Não pode mandar em empresa fora de contrato ou de setor regulado." },
+    { q: "No modelo, o que acontece com os pontos de honra de quem falha?", o: ["Zera tudo", "Perde em dobro", "Não perde pontos; perde contrato ou licença, e só com prova"], c: 2, x: "Pontos só somam. A consequência da falha é contratual e depende de constatação." }
+  ], ft: ["saude", "abdib", "pof", "cbf", "ey", "lei14133", "art174", "os", "os2", "tpe", "ato75"] },
+
+{ id: "e7", e: "😱", t: "O preço do medo", s: "Segurança, armas e crime organizado",
+  f: "O medo custa pelo menos R$ 440 bilhões por ano: 3,5% do PIB. O crime organizado movimenta mais do que o Estado gasta contra o crime.",
+  b: [
+    ["barras", { t: "A conta do medo, em R$ bilhões por ano", d: 1, r: [["Crime organizado: dinheiro movimentado", 347.9, "a"], ["Estado contra o crime: segurança, justiça criminal e prisões", 263.6], ["Famílias e empresas: segurança privada, seguros e perdas", 160.1], ["Defesa", 118.7]], n: "São camadas diferentes, que se sobrepõem em parte: não se somam. FBSP (2022 a 2024), Anuário 2026, Senappen, Diálogo Interamericano e Ministério da Defesa (2025)." }],
+    ["barras", { t: "De onde vem o dinheiro do crime, em R$ bilhões por ano", d: 1, r: [["Golpes digitais e furto de celular", 186], ["Combustíveis", 61.5], ["Bebidas", 56.9], ["Ouro", 18.2], ["Cocaína", 15, "a"], ["Cigarros", 10.3]], n: "Estimativas do FBSP, de 2022 a 2024. A cocaína rende 12 vezes menos que os golpes." }],
+    ["dado", "96,2% dos brasileiros de 16 anos ou mais temem sofrer alguma violência (Datafolha e FBSP, 2026). No ano anterior, as mortes violentas caíram a 40.775: 19,1 por 100 mil, a menor taxa desde 2012."],
+    ["dado", "O medo tem endereço novo: 15,8% foram vítimas de golpe pela internet ou pelo celular e 41,2% percebem facção ou milícia no bairro. Nas capitais, 55,9%."],
+    ["dado", "De cada 100 homicídios de 2024, 47 viraram denúncia. 25,7% dos presos não têm condenação. O efetivo das polícias está em 64% do previsto."],
+    ["dado", "A Defesa executou R$ 118,7 bilhões em 2025; 47% pagaram inativos e pensionistas."],
+    ["serio", "🎩 Aqui o Bobo tira o chapéu. Foram 42.590 homicídios em 2024 e cerca de 1 milhão em 20 anos (soma aproximada). 77% das vítimas eram negras. As mortes por intervenção policial chegaram a 6.602 em 2025, recorde da série, e os feminicídios, a 1.571."],
+    ["dado", "O custo de R$ 439,5 bilhões é do Diálogo Interamericano e ainda não passou por revisão por pares. Outras réguas vão de 3,44% do PIB (BID, média da América Latina) a cerca de 11% (contas que põem preço nas vidas perdidas)."]
+  ],
+  q: [
+    { q: "O que mais rende ao crime organizado, segundo o FBSP?", o: ["Cocaína", "Golpes digitais e furto de celular", "Cigarros"], c: 1, x: "Golpes e furto de celular: R$ 186 bilhões. Cocaína: R$ 15 bilhões." },
+    { q: "Em 2025, a taxa de mortes violentas no Brasil foi:", o: ["A maior da série", "Igual à de 2017", "A menor desde 2012"], c: 2, x: "19,1 por 100 mil. Mesmo assim, 96,2% dizem ter medo: golpes e domínio de território explicam parte da diferença." },
+    { q: "De cada 100 homicídios de 2024, quantos viraram denúncia até o fim de 2025, nos 19 estados com dados?", o: ["47", "80", "94"], c: 0, x: "47%. O Distrito Federal chegou a 94% e o Ceará ficou em 33%." }
+  ], ft: ["dialogo", "fbsp", "anuario", "mvi", "medo", "sdp", "defesa", "atlas", "bidcrime"] },
+
+{ id: "e8", e: "🚰", t: "As três torneiras", s: "Saídas e a régua 360X",
+  f: "Os cenários levam de R$ 35 a 94 bilhões por ano aos serviços públicos sem tirar um real da proteção.",
+  b: [
+    ["lista", { t: "De onde sai o dinheiro", k: "prop", o: 1, r: ["Dinheiro tomado do crime: impostos recuperados dos mercados ilegais. Base de R$ 146,8 bilhões de sonegação por ano (FNCP).", "Gasto que rende mais dentro da própria segurança: mais investigação, perícia e inteligência com o mesmo orçamento.", "Dividendo da paz: o que sobra quando a violência cai de verdade."] }],
+    ["tabela", { t: "O teto teórico e o chão realista", c: ["Hipótese", "R$ bilhões por ano", "Leitura"], r: [["Teto teórico: todo o gasto do Estado com segurança, justiça criminal, prisões e defesa", "382", "impossível sem desproteger o país; serve só de régua"], ["Teto com o gasto privado de proteção", "542", "4,3% do PIB"], ["Chão realista, com a segurança preservada", "35 a 94", "impostos recuperados mais a arrecadação do crescimento"]] }],
+    ["est", "O que isso compra: recuperar 25% dos impostos (R$ 36,7 bilhões) cobre quase todo o custo de zerar a pobreza extrema (até R$ 32,5 bilhões). Com a arrecadação do crescimento, o total de R$ 57 bilhões paga o piso de dignidade inteiro: cerca de R$ 50 bilhões por ano."],
+    ["dado", "Trava legal: a Lei 15.358/2026 manda o dinheiro confiscado do crime para os fundos de segurança, e a emenda da Segurança Pública, promulgada em 3/12/2026, proíbe bloquear esses fundos. Levar parte a outros serviços exigiria nova lei."],
+    ["lista", { t: "A régua do autor: sete critérios", k: "fe", o: 1, r: ["Integridade: cada real chegou ao destino declarado? (ser íntegro, do Conselho Maior do Realmetaverso; Lucas 16:10)", "Constatação com prova: o valor foi apurado ou é estimativa? (doutrina do julgamento)", "Piso de dignidade: alguém ficou abaixo do mínimo digno havendo recurso? (Carta 360X; Mateus 25:35–40)", "Zelo com o recurso: cada real rendeu o máximo de bem? (parábola dos talentos, Mateus 25:14–30)", "Ordem que começa em cima: há meta, indicador público e prestação de contas? (Protocolo Brasil Líder Mundial 2040)", "Cobrança justa: a carga é proporcional ao que cada um pode dar? (Lucas 3:12–13)", "Cuidado que chega ao interior: o serviço alcançou quem está longe? (Sete Pilares do Protocolo 2040)"] }],
+    ["fe", "A fé cristã entra como fé do autor, com respeito a todas as crenças e a quem não tem crença, como pede o princípio 9 da Carta 360X."],
+    ["lista", { t: "Placar da segurança: nove regras em ratificação", k: "prop", o: 1, r: ["Vida primeiro: do morador, do policial e do suspeito. Morte em ação nunca soma ponto.", "Prova antes de ponto: resultado auditado e cruzado com os dados da saúde.", "Investigar vale mais que apreender.", "O dinheiro do crime volta para quem ele feriu.", "Repasse por evolução de cada estado em relação a si mesmo.", "A ordem começa em cima: comando, tribunais e ministérios publicam metas e gastos antes de cobrar a ponta.", "Redenção com responsabilidade: estudo, trabalho e menor reincidência pontuam; a reparação à vítima continua devida.", "Segurança privada na liga: legalidade, treinamento e nenhum vínculo com milícia.", "Veto, não desconto: execução, tortura ou fraude de estatística tiram o direito ao bônus."] }],
+    ["lados", { t: "Os dois lados da segurança", a: ["Quem pede mais repressão", "O crime responde a risco: se menos da metade dos homicídios vira denúncia, o crime compensa. Pede vagas (faltam 202 mil), penas maiores para facções e efetivo completo."], b: ["Quem pede mais prevenção e controle", "Prender mais, sozinho, não resolve: a população presa foi de 174 mil para 964 mil desde 2000. Pede investigação, perícia, inteligência financeira e controle externo da força."] }],
+    ["dado", "O que já foi testado: câmeras corporais em São Paulo reduziram em 57% as mortes por intervenção policial nas áreas equipadas (FGV); o Estado Presente, no Espírito Santo, teve queda estimada de 38,1% nos homicídios dos municípios mais violentos; o bônus por meta no Rio reduziu crimes (Insper). Já uma dissertação da UnB não encontrou efeito dos programas de remuneração por desempenho sobre os homicídios."],
+    ["piada", "Cenário “cortar tudo”: R$ 382 bilhões livres e nenhum policial, juiz ou soldado. O Bobo fez a conta e trancou a porta."]
+  ],
+  q: [
+    { q: "Qual torneira não cria dinheiro novo, só muda o destino dentro da segurança?", o: ["A torneira 1, do dinheiro tomado do crime", "A torneira 2, do gasto que rende mais", "A torneira 3, do dividendo da paz"], c: 1, x: "Exemplo do estudo: 5% do policiamento ostensivo dos estados aumentaria em quase 60% a verba de inteligência." },
+    { q: "Hoje, para onde vai por lei o dinheiro confiscado do crime?", o: ["Para os fundos de segurança", "Para o saneamento", "Para o Bolsa Família"], c: 0, x: "É o que manda a Lei 15.358/2026. Outro destino exigiria nova lei." },
+    { q: "Pelo Axioma nº 150 do autor, morte em ação policial soma ponto no placar?", o: ["Sim, sempre", "Só em operações grandes", "Nunca: a nota mais alta é para vidas preservadas"], c: 2, x: "Crime não se paga com crime; paga-se com redenção. Força usada sem necessidade não pontua." }
+  ], ft: ["fncp", "antifaccao", "pec", "fmi", "fgv", "ep", "insper", "unb", "csp", "rev", "ato75", "ax150", "carta360"] }
+];
+
+var CARTAS = [
+{ id: "d1", tm: "dinheiro", e: "🏦", t: "Recorde de ouro, recorde de fiado", p: "Majestade, nunca entrou tanto ouro no castelo. E nunca a conta do fiado foi tão alta.", d: "A arrecadação federal bateu recorde em 2025, com R$ 2,887 trilhões, e a carga tributária chegou a 32,40% do PIB, a maior desde 2010. A dívida bruta foi de 56,4% do PIB em 2006 para 83,7% em outubro de 2026. Em 2025 a despesa das três esferas foi de 46,9% do PIB e a receita, de 39,5%.", m: "i", l: ["Quem prioriza o gasto social lembra que ele reduziu a pobreza.", "Quem prioriza o equilíbrio fiscal lembra que ele reduziria juros e dívida."], s: "Zelo com o recurso: meta, indicador público e prestação de contas.", f: ["rfb", "carga", "despesa", "bcb2"] },
+{ id: "d2", tm: "dinheiro", e: "💸", t: "O maior programa do governo não tem nome", p: "Não tem slogan nem fita de inauguração. Chama-se juros.", d: "De cada R$ 100 que a União gastou em 2024, R$ 24,80 pagaram juros e encargos da dívida. A saúde recebeu R$ 6,50 e a educação, R$ 6,60. Em 2025 os juros do setor público passaram de R$ 1 trilhão pela primeira vez.", m: "i", l: ["Juros são contratuais: caem com contas equilibradas e confiança, não por decreto.", "Cada ponto a menos no custo médio da dívida vale R$ 100 a 113 bilhões por ano."], s: "Ordem antes de pressa: dívida menor libera dinheiro sem aumentar imposto.", f: ["cofog", "bcb"] },
+{ id: "d3", tm: "dinheiro", e: "🎟️", t: "Pedágio recorde, passe livre de R$ 612 bilhões", p: "Cobramos o maior pedágio da série e, na mesma cancela, distribuímos R$ 612 bilhões em passe livre.", d: "As renúncias tributárias federais previstas para 2026 somam R$ 612,8 bilhões: 4,4% do PIB. Rever 10% renderia R$ 61 bilhões por ano, mais que os R$ 48 bilhões anuais da universalização do saneamento.", m: "i", l: ["O Simples Nacional, maior renúncia (R$ 120 bilhões), é defendido como apoio a pequenos negócios.", "Outras contas chegam a R$ 903 bilhões em 2026, por incluir itens fora do demonstrativo oficial."], s: "Cobrança justa: a carga deve ser proporcional ao que cada um pode dar.", f: ["renuncias", "renuncias2"] },
+{ id: "d4", tm: "dinheiro", e: "🗄️", t: "A gaveta e o castelo", p: "O desvio provado cabe numa gaveta. O gasto legal que ninguém discute ocupa o castelo inteiro. A plateia só grita com a gaveta.", d: "Os casos federais com valor apurado (Petrobras, INSS e obras paradas) somam R$ 28,4 bilhões: menos de 0,1% dos R$ 43,5 trilhões arrecadados. É piso, não total. A FIESP estimou em 2010 de 1,38% a 2,3% do PIB por ano, o que daria R$ 2,8 a 4,7 trilhões em 20 anos; a conta é contestada.", m: "i", l: ["O valor apurado é só o que se provou, e só na esfera federal: o total real é maior, e ninguém sabe quanto.", "Não existe total oficial de dinheiro desviado nem conta por partido: atribuir valor exige processo com prova."], s: "Constatação com prova: fato, estimativa e acusação são coisas diferentes.", f: ["tcu", "petrobras", "inss", "fiesp"] },
+{ id: "d5", tm: "dinheiro", e: "📮", t: "Multiplicou por cinco em nove anos", p: "A verba que os parlamentares indicam multiplicou por cinco. O STF ainda está pedindo o recibo.", d: "As emendas parlamentares foram de R$ 9 bilhões em 2016 para R$ 48,5 bilhões autorizados em 2025, e o Orçamento de 2026 prevê R$ 61 bilhões. São legais; a transparência é questionada pelo STF e pela Transparência Brasil.", m: "i", s: "A ordem começa em cima: quanto maior o cargo, maior o dever de transparência.", f: ["emendas", "emendas2"] },
+{ id: "d6", tm: "dinheiro", e: "🏗️", t: "11.469 monumentos ao “depois eu termino”", p: "Cada cidade tem o seu. Alguns já fazem aniversário.", d: "As obras paradas com recurso federal eram 8.674 em 2022 e chegaram a 11.469 em abril de 2025, cerca de metade das obras. Elas já receberam R$ 15,9 bilhões. Concluir custa ao menos R$ 20 bilhões, segundo o TCU: 41% das emendas de um ano.", m: "i", s: "Zelo com o recurso: obra parada zero antes de obra nova.", f: ["tcu"] },
+
+{ id: "v1", tm: "vida", e: "🏥", t: "Gasta como rico, divide como pobre", p: "O brasileiro paga o SUS no imposto e o plano no boleto. É sócio de dois clubes e reclama da fila nos dois.", d: "O país gastou 9,7% do PIB em saúde em 2021, em linha com a OCDE. As famílias pagaram 5,7% do PIB (na OCDE, 2,3%) e o governo, 4,0%. Aplicadas ao PIB de 2025, as fatias dão ≈ R$ 724 bilhões privados e ≈ R$ 635 bilhões públicos. Os planos tiveram lucro recorde de R$ 24,4 bilhões em 2025; fraudes e desperdícios custaram de R$ 30 a 34 bilhões em 2022.", m: "i", s: "Tabela única para SUS e planos: os dois sistemas pelas mesmas regras.", f: ["saude", "saude2", "ans", "iess"] },
+{ id: "v2", tm: "vida", e: "🎓", t: "Nota recorde em casa, recuperação lá fora", p: "Na prova de casa tiramos a maior nota da história. Na prova do vizinho, seguimos de recuperação.", d: "O Ideb de 2025 foi de 6,3 nos anos iniciais, 5,3 nos finais e 4,5 no médio, os maiores da série. O analfabetismo caiu de 10,4% em 2006 para 4,9% em 2025. No PISA 2025, o país fez 377 em matemática, 408 em leitura e 409 em ciências: estável e abaixo da média da OCDE.", m: "i", l: ["O Ideb junta aprovação e aprendizagem da rede; o PISA mede jovens de 15 anos em vários países.", "Os dois podem estar certos: mais gente na escola e aprendizado ainda baixo."], s: "Dinheiro que segue a aprendizagem, com ajuste pelo ponto de partida.", f: ["ideb", "pisa", "educ"] },
+{ id: "v3", tm: "vida", e: "🚰", t: "Pix em 10 segundos, esgoto no rio", p: "Mandamos Pix em 10 segundos e esgoto para o rio em tempo real.", d: "Em 2024, 43,3% da população estava sem coleta de esgoto e 15,9% sem água tratada. O investimento foi de R$ 29,1 bilhões, contra R$ 46 a 48 bilhões por ano necessários para a meta de 2033. Em 20 anos a União gastou ≈ R$ 0,4 trilhão com saneamento e habitação e ≈ R$ 12 trilhões com juros (estimativas).", m: "i", s: "Piso de dignidade: saneamento no ritmo da meta custa R$ 17 a 19 bilhões a mais por ano.", f: ["trata", "abcon"] },
+{ id: "v4", tm: "vida", e: "🏘️", t: "Faltam 5,97 milhões de casas", p: "Custam o que pagamos de juros em um ano. Juros é a única conta que nunca atrasa.", d: "O déficit é de 5,97 milhões de moradias. Zerar custaria de R$ 0,9 a 1,2 trilhão, na hipótese de R$ 150 a 200 mil por moradia: cerca de um ano de juros da dívida. Depende mais de crédito que de orçamento e levaria de 15 a 20 anos.", m: "i", s: "Cuidado que chega ao interior.", f: ["fjp"] },
+{ id: "v5", tm: "vida", e: "🍽️", t: "O fim da miséria custa 3% dos juros", p: "Não é falta de dinheiro. É falta de lugar na fila das prioridades.", d: "Tirar 9,7 milhões de pessoas da extrema pobreza custaria no máximo R$ 32,5 bilhões por ano: cerca de 3% do gasto anual com juros. A conta é própria (9,7 milhões × R$ 279 por mês × 12) e é teto: o custo real é menor, porque parte delas já tem alguma renda.", m: "i", s: "Piso de dignidade: ninguém abaixo do mínimo digno havendo recurso.", f: ["sis"] },
+{ id: "v6", tm: "vida", luz: 1, e: "🛟", t: "A rede que ninguém vê", p: "O que funciona não vira manchete.", d: "Sem os programas sociais, a extrema pobreza seria de 11% em 2025, e não 4,6%, segundo o IBGE. O país saiu do Mapa da Fome no triênio 2022–2024. O desemprego de 2025 foi de 5,6% e a pobreza, de 24,8%: os menores níveis das séries.", m: "i", s: "Registrar o acerto também é constatação com prova.", f: ["sis", "fao", "pnad"] },
+{ id: "v7", tm: "vida", e: "🤝", t: "Damos R$ 24 bilhões e desconfiamos do santo", p: "Damos a esmola e desconfiamos do santo.", d: "As pessoas doaram R$ 24,3 bilhões em 2024, o maior volume da série do IDIS: cerca de 75% do que fecharia, no teto, o hiato da pobreza extrema. Só 30% consideram as ONGs confiáveis e 33% acham que elas deixam claro o que fazem com o dinheiro.", m: "im", s: "Doação com comprovante e tabela de transparência das entidades.", f: ["idis"] },
+
+{ id: "l1", tm: "liga", e: "⚽", t: "O futebol tem árbitro financeiro. A escola e o hospital, não", p: "Saúde e educação movimentam 150 vezes a receita da Série A e ainda jogam sem tabela única.", d: "Desde 1º/1/2026 vale o Sistema de Sustentabilidade Financeira da CBF, com agência própria e sanções que vão de advertência a rebaixamento. Os clubes da Série A faturaram R$ 14,9 bilhões em 2025; saúde e educação somam ≈ R$ 2,2 trilhões por ano entre público e privado. As réguas que já existem (IDSS, ICMS-Educação, VAAR, Pró-Ética) não conversam entre si e poucas movem dinheiro.", m: "i", l: ["Mais mercado: ranking estatal pode virar o Estado escolhendo vencedores.", "Mais Estado: direito não é campeonato. Rebaixar clube é possível; fechar o único hospital da cidade, não."], s: "Tabela antes do prêmio. Em serviço essencial, descenso é troca de gestão.", f: ["cbf", "ey", "idss", "tpe"] },
+{ id: "l2", tm: "liga", e: "🧑‍⚖️", t: "Quem apita também joga", p: "No nosso campeonato, o juiz também é dono de time.", d: "O Estado define as regras e também tem times próprios: hospitais, escolas e polícias. Na conta do esclarecimento de homicídios, 8 das 27 unidades da federação nem enviaram dados.", m: "i", s: "Quem mede não joga: dados auditados por terceiro e os mesmos indicadores para público e privado.", f: ["sdp"] },
+{ id: "l3", tm: "liga", luz: 1, e: "🌵", t: "Ceará: o dinheiro que segue a aprendizagem", p: "Quando a regra premia quem ensina, até o Bobo aprende.", d: "No Ceará, 18% da cota municipal do ICMS segue um índice de qualidade da educação. O Ideb dos anos iniciais do estado foi de 2,8 em 2005 para 6,3 em 2019, do 18º para o 3º lugar do país. A Emenda Constitucional 108/2020 levou a regra a todos os estados.", m: "i", l: ["A favor: o dinheiro ligado a resultado acompanhou o salto.", "Ressalva: quando a meta vira alvo, cresce a tentação de escolher o aluno mais fácil. Por isso ajuste de risco e auditoria."], s: "Honra ao mérito com ajuste pelo ponto de partida.", f: ["tpe"] },
+{ id: "l4", tm: "liga", e: "📈", t: "1% de eficiência vale R$ 36 bilhões", p: "Um por cento. O Bobo não pede milagre, pede troco.", d: "Cada 1% de ganho no campo de jogo (≈ R$ 3,6 trilhões por ano) vale ≈ R$ 36 bilhões. Um ganho de 3% só no lado público, ≈ R$ 68 bilhões, pagaria o piso de dignidade de ≈ R$ 50 bilhões por ano. O BID estimou em até 3,9% do PIB a ineficiência do gasto público. São hipóteses: nenhuma fonte garante esse ganho.", m: "i", s: "Piloto pequeno, avaliação independente e escala só com resultado medido.", f: ["bid"] },
+
+{ id: "m1", tm: "medo", e: "🔐", t: "Pagamos dois cadeados", p: "Um no imposto, outro no portão. E dormimos com um olho aberto.", d: "A segurança pública das três esferas custou R$ 163,1 bilhões em 2025. Famílias e empresas gastaram outros R$ 160,1 bilhões: R$ 63,8 bilhões em segurança privada e R$ 96,3 bilhões em seguros e perdas materiais.", m: "m", s: "Ronda em todo bairro, priorizada pelo risco e não pelo pagamento.", f: ["anuario", "dialogo"] },
+{ id: "m2", tm: "medo", e: "😱", t: "O medo não leu o boletim", p: "A violência letal caiu ao menor nível desde 2012. O medo não leu o boletim: estava bloqueando um golpe no celular.", d: "96,2% dos brasileiros de 16 anos ou mais temem sofrer alguma violência. A taxa de mortes violentas de 2025 foi de 19,1 por 100 mil, a menor da série iniciada em 2012. O medo tem endereço novo: 15,8% foram vítimas de golpe pela internet ou pelo celular e 41,2% percebem facção ou milícia no bairro.", m: "m", s: "Medir medo e confiança no mesmo painel que mede crime.", f: ["medo", "anuario", "mvi"] },
+{ id: "m3", tm: "medo", serio: 1, e: "🕵️", t: "Metade sem autor conhecido", d: "Dos homicídios de 2024, 47% viraram denúncia até o fim de 2025, nos 19 estados que enviaram dados. O Distrito Federal chegou a 94% e o Ceará ficou em 33%. A média mundial citada na pesquisa é de 60%.", m: "i", l: ["Mais repressão: se a punição é improvável, o crime compensa.", "Mais prevenção: investigação, perícia e inteligência rendem mais que prender mais."], s: "Investigar vale mais que apreender.", f: ["sdp"] },
+{ id: "m4", tm: "medo", serio: 1, e: "⛓️", t: "Um em cada quatro presos ainda não foi julgado", d: "Cada preso custa R$ 2.637,75 por mês. Dos 964 mil no sistema, 25,7% são provisórios. Faltam 202 mil vagas: R$ 14 bilhões para construir e cerca de R$ 6,4 bilhões por ano para manter. A população presa foi de 174 mil para 964 mil desde 2000.", m: "m", l: ["Mais vagas e penas maiores para facções, pede quem defende repressão.", "As duas maiores facções nasceram dentro de presídios, lembra quem defende prevenção."], s: "Crime não se paga com crime; paga-se com redenção. Estudo, trabalho e menor reincidência pontuam.", f: ["presos", "vagas", "prisional", "anuario"] },
+{ id: "m5", tm: "medo", e: "🪖", t: "A Defesa que paga o passado", p: "De cada R$ 100 da Defesa, R$ 47 pagam quem já deu baixa.", d: "A Defesa executou R$ 118,7 bilhões em 2025; 47% foram para inativos e pensionistas. No Orçamento de 2026, o pessoal soma R$ 107,4 bilhões e o investimento, R$ 10,1 bilhões.", m: "m", l: ["Gasta pouco: 1,1% do PIB contra 2,5% no mundo. A PEC 55/2023 propõe piso de 2%.", "Gasta mal: a folha é dez vezes o investimento."], s: "Liderar pelo exemplo, nunca pela força: o Brasil disputa na arena, não na guerra.", f: ["defesa", "defesa2", "sipri", "pec55"] },
+{ id: "m6", tm: "medo", serio: 1, e: "🩺", t: "O hospital é a parte barata do tiro", d: "O SUS registrou 15,8 mil internações por arma de fogo em 2024, ao custo de R$ 42,3 milhões: R$ 2.680 cada. O grosso da conta está fora do hospital. No Grande Rio, 800 mil alunos estudam em 1.800 escolas de áreas dominadas por grupos armados.", m: "m", s: "Vida primeiro: do morador, do policial e do suspeito.", f: ["sus", "unicef"] },
+{ id: "m7", tm: "medo", serio: 1, e: "🎩", t: "Menos homicídios, mais mortes pelas mãos do Estado", d: "As mortes violentas caíram 8,2% em 2025, mas as mortes por intervenção policial chegaram a 6.602, recorde da série: 16,2% do total. Os feminicídios também bateram recorde, com 1.571 casos. Em São Paulo, câmeras corporais reduziram em 57% as mortes por intervenção policial nas áreas equipadas (FGV).", m: "m", s: "Morte em ação nunca soma ponto. Execução, tortura ou fraude de estatística vetam o bônus.", f: ["mvi", "anuario", "fgv"] },
+{ id: "m8", tm: "medo", e: "🔫", t: "Mais armas, menos crime? Menos armas, menos crime?", p: "Cada lado tem um estudo debaixo do braço. O Bobo leu os dois e pediu um terceiro.", d: "As compras de armas por civis caíram 91% depois de 2022. Há 1,02 milhão de certificados ativos de caçadores, atiradores e colecionadores, com 1,59 milhão de armas.", m: "im", l: ["Mais acesso: direito à legítima defesa; os registros cresceram entre 2019 e 2022 e os homicídios caíram no período.", "Mais controle: o FBSP estima 6.379 homicídios a mais com o aumento de armas; o Ipea atribui ao Estatuto do Desarmamento queda de 12,6% na taxa."], s: "Para a Consultoria do Senado, a pesquisa rigorosa é pouca e não permite conclusão segura para nenhum dos lados.", f: ["td258", "armas"] },
+
+{ id: "c1", tm: "crime", e: "🕸️", t: "O crime tem mais caixa que o combate ao crime", p: "Na planilha, o crime organizado é a empresa mais capitalizada do setor de segurança.", d: "O crime organizado movimenta cerca de R$ 347,9 bilhões por ano, segundo o FBSP. O Estado gasta R$ 263,6 bilhões contra o crime, somando segurança pública, justiça criminal e prisões. São camadas que se sobrepõem: parte do que o crime movimenta é a perda das vítimas.", m: "i", s: "Seguir o dinheiro antes de tudo.", f: ["fbsp", "fbsp2", "anuario"] },
+{ id: "c2", tm: "crime", e: "📱", t: "O crime fez transformação digital", p: "Enquanto a gente vigia a boca de fumo, o crime abriu um call center.", d: "Golpes digitais e furto de celular renderam R$ 186 bilhões ao crime entre julho de 2023 e julho de 2024. Combustíveis, bebidas, ouro e cigarros, R$ 146,8 bilhões em 2022. A cocaína, cerca de R$ 15 bilhões: 12 vezes menos que os golpes.", m: "im", s: "Proteja o celular como protege a porta: verificação em duas etapas.", f: ["fbsp", "medo"] },
+{ id: "c3", tm: "crime", e: "⛽", t: "O posto da esquina", p: "Às vezes a lavanderia do crime tem bomba de gasolina e loja de conveniência.", d: "Os combustíveis renderam R$ 61,5 bilhões ao crime, segundo o FBSP: 13 bilhões de litros e R$ 23 bilhões de arrecadação perdida. A Operação Carbono Oculto apontou R$ 52 bilhões movimentados por cerca de mil postos entre 2020 e 2024.", m: "i", s: "Peça a nota fiscal: imposto recuperado é a torneira 1.", f: ["fbsp", "carbono"] },
+{ id: "c4", tm: "crime", e: "💧", t: "A PF quase se paga, e ainda é uma gota", p: "Rendeu quase o próprio orçamento. Diante do caixa do crime, é uma gota no açude.", d: "A Polícia Federal apreendeu R$ 9,5 bilhões em dinheiro e bens em 2025: 91% do seu orçamento, de R$ 10,4 bilhões, e 2,7% do que o crime movimenta.", m: "i", s: "Mais investigação financeira com o mesmo orçamento: é a torneira 2.", f: ["mj"] },
+{ id: "c5", tm: "crime", e: "🔁", t: "Dinheiro do crime só pode virar mais combate ao crime", p: "Tomamos o dinheiro do crime e ele só pode comprar mais combate ao crime. A escola do bairro que o crime dominou fica olhando.", d: "A Lei 15.358/2026, a Lei Antifacção, destina os bens confiscados aos fundos de segurança. A emenda da Segurança Pública, promulgada em 3/12/2026, pôs o Susp na Constituição e proibiu bloquear os fundos da área. Recuperar 25% dos R$ 146,8 bilhões sonegados no mercado ilegal (FNCP) daria R$ 36,7 bilhões por ano.", m: "m", l: ["A regra atual protege a verba da segurança de cortes; o efetivo das polícias está em 64% do previsto.", "A proposta do autor leva parte do recuperado ao piso de dignidade dos territórios mais atingidos; exigiria nova lei."], s: "O dinheiro do crime volta para quem ele feriu.", f: ["antifaccao", "pec", "fncp"] },
+
+{ id: "s1", tm: "saber", e: "🙈", t: "País sem conta fechada", p: "Discutimos o orçamento como quem discute futebol sem ver o placar.", d: "Não existe total oficial de dinheiro desviado no país. Os totais de 20 anos por área são estimativas. A conta da educação privada usa pesquisa de 2017–2018. No esclarecimento de homicídios, 8 das 27 unidades da federação ficaram fora.", m: "i", s: "Medir antes de propor; publicar a fórmula.", f: ["metodo"] },
+{ id: "s2", tm: "saber", e: "🪞", t: "Percepção não é ocorrência", p: "O termômetro mede a febre que a gente acha que tem.", d: "O Brasil ficou em 107º lugar no Índice de Percepção da Corrupção de 2025, com nota 35, a segunda pior da série. A CGU contesta: o índice mede percepção, não casos reais, e mais investigação pode piorar a percepção no curto prazo.", m: "im", s: "Constatação com prova.", f: ["ipc", "cgu"] },
+{ id: "s3", tm: "saber", serio: 1, e: "🫥", t: "As mortes que mudaram de nome", d: "A queda dos homicídios convive com alta de 88,6% nos “homicídios ocultos” em 2024, de 3.755 para 7.083: mortes violentas sem causa definida. Quando o prêmio depende da estatística, cresce a tentação de reclassificar.", m: "i", s: "Prova antes de ponto: resultado cruzado com os dados da saúde.", f: ["atlas"] },
+{ id: "s4", tm: "saber", e: "🐓", t: "O galo e o sol", p: "O galo canta e o sol nasce. Todo governo jura que foi o galo; toda oposição, que o galo atrasou o sol.", d: "Um indicador que melhora ou piora num governo não prova que o governo causou a mudança. Ciclo de commodities, pandemia, Congresso, estados e juros também pesam. Avanços e falhas aparecem em governos do PT, do MDB e do PL.", m: "i", s: "Pensar não é julgar; afirmar sem prova é julgar.", f: ["metodo", "pibgov"] },
+{ id: "s5", tm: "saber", e: "🎯", t: "Quando a meta vira alvo", p: "Diz-me como me medes e eu te direi como me maquio.", d: "Quem é pago pelo número tende a maquiar o número ou a escolher o paciente e o aluno mais fáceis. Medir custa: coleta e auditoria consomem parte do ganho, e indicador demais vira burocracia.", m: "i", s: "Poucos indicadores, ajuste de risco e auditoria externa.", f: ["metodo"] }
+];
+
+var CONV = [
+  ["Custo direto do crime em 2025", 439.5], ["Dinheiro movimentado pelo crime organizado", 347.9], ["Juros da dívida em 2025", 1008],
+  ["Arrecadação da União em 2025", 2887], ["Previdência do INSS em 2025", 1027], ["Renúncias tributárias federais em 2026", 612.8],
+  ["Segurança pública das três esferas em 2025", 163.1], ["Defesa em 2025", 118.7], ["Emendas parlamentares em 2025", 48.5],
+  ["Fim da pobreza extrema: teto por ano", 32.5], ["Saneamento: o que falta investir por ano", 18], ["Receita dos clubes da Série A em 2025", 14.9]
+];
+
+var MENSAGENS = [
+  "💸 De cada R$ 100 que a União gastou em 2024, R$ 24,80 pagaram juros da dívida e R$ 6,50 foram para a saúde. Fonte: Tesouro Nacional.",
+  "📱 O crime organizado ganha 12 vezes mais com golpes digitais e furto de celular (R$ 186 bilhões) do que com cocaína (R$ 15 bilhões). Fonte: Fórum Brasileiro de Segurança Pública. Ative hoje a verificação em duas etapas.",
+  "😱 96,2% dos brasileiros têm medo de sofrer violência, no ano com a menor taxa de mortes violentas desde 2012. Fontes: Datafolha, FBSP e Anuário 2026.",
+  "🚰 43,3% dos brasileiros vivem sem coleta de esgoto. Universalizar custa cerca de R$ 48 bilhões por ano; as renúncias tributárias federais somam R$ 612,8 bilhões. Fontes: Trata Brasil e orçamento de 2026.",
+  "🍽️ Tirar 9,7 milhões de pessoas da extrema pobreza custaria no máximo R$ 32,5 bilhões por ano: cerca de 3% do que o país paga de juros. Conta com dados do IBGE.",
+  "🛟 Boa notícia também é dado: sem os programas sociais, a extrema pobreza seria de 11%, e não 4,6% (IBGE). O desemprego de 2025 foi o menor da série: 5,6%."
+];
+
+var COMPROMISSOS = [
+  ["c1", "🔐 Ativar a verificação em duas etapas no WhatsApp e no e-mail."],
+  ["c2", "⛽ Pedir a nota fiscal do combustível nesta semana."],
+  ["c3", "🔎 Abrir o portal da transparência do meu município e olhar um gasto."],
+  ["c4", "🕯️ Levar uma carta deste site para uma roda de conversa."],
+  ["c5", "🤝 Antes de doar, pedir o comprovante e a prestação de contas da entidade."],
+  ["c6", "📚 Conferir uma notícia na fonte antes de repassar."]
+];
+
+</script>
+<script>
+/* Brasil dos Paradoxos · Projeto 360X. Script simples, sem biblioteca: monta as seções a partir de 10_data.js,
+   guarda o progresso no navegador de quem visita (quando o navegador permite) e calcula os simuladores. */
+(function () {
+"use strict";
+var LS = "bdp360x.v1";
+var S = { v: 1, fonte: "facil", filtro: "todos", quiz: {}, cartas: {}, pegou: {}, comp: {}, sims: {}, env: {},
+          sim: { t1: 25, t3: 10, cres: true, prio: "pobreza", liga: 3, conv: 0, convv: "" } };
+var xpAnt = null, tAviso;
+
+function $(s, r) { return (r || document).querySelector(s); }
+function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+var ESC = "(?:mil|milhão|milhões|bilhão|bilhões|trilhão|trilhões)(?![A-Za-zÀ-ÿ])";
+var RX = new RegExp("(R\\$ ?\\d(?:[\\d.,]*\\d)?(?: " + ESC + ")?|\\d(?:[\\d.,]*\\d)?%|\\d(?:[\\d.,]*\\d)? " + ESC + ")", "g");
+function rico(s) { return esc(s).replace(RX, "<b>$1</b>"); }
+function nf(v, d) { return Number(v).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d }); }
+function reais(v) { return "R$ " + nf(v, v >= 100 ? 0 : 2); }
+function bi(v) { return "R$ " + nf(v, 1) + " bi"; }
+function porId(id) { return ESTACOES.filter(function (e) { return e.id === id; })[0]; }
+function cartaId(id) { return CARTAS.filter(function (c) { return c.id === id; })[0]; }
+function zap(t) { return "https://wa.me/?text=" + encodeURIComponent(t); }
+var SITE = (function () { var c = document.querySelector('link[rel="canonical"]'); return c && c.href ? " " + c.href : ""; })();
+function assina(t) { return t + " (Brasil dos Paradoxos · Projeto 360X)" + SITE; }
+
+/* ---------- estado ---------- */
+function fundir(d) {
+  if (!d || typeof d !== "object") return;
+  ["fonte", "filtro"].forEach(function (k) { if (typeof d[k] === "string") S[k] = d[k]; });
+  ["quiz", "cartas", "pegou", "comp", "sims", "env"].forEach(function (k) { if (d[k] && typeof d[k] === "object") S[k] = d[k]; });
+  if (d.sim && typeof d.sim === "object") for (var j in S.sim) if (d.sim[j] !== undefined) S.sim[j] = d.sim[j];
+  for (var q in S.quiz) { var a = S.quiz[q]; if (!a || typeof a !== "object") { delete S.quiz[q]; continue; } if (!Array.isArray(a.w)) a.w = []; a.t = a.t || 1; a.ok = !!a.ok; }
+  if (!(S.sim.conv >= 0 && S.sim.conv < CONV.length)) S.sim.conv = 0;
+}
+function carregar() { try { var t = localStorage.getItem(LS); if (t) fundir(JSON.parse(t)); } catch (e) {} }
+function salvar() { try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
+
+/* ---------- XP: só soma ---------- */
+function estOk(e) { return e.q.every(function (_, i) { var a = S.quiz[e.id + "-" + i]; return a && a.ok; }); }
+function xpTotal() {
+  var x = 0, k;
+  for (k in S.cartas) x += 10;
+  for (k in S.quiz) { x += 20; if (S.quiz[k].ok) x += (S.quiz[k].t === 1 ? 10 : 5); }
+  ESTACOES.forEach(function (e) { if (estOk(e)) x += 30; });
+  for (k in S.comp) x += 15;
+  for (k in S.sims) x += 10;
+  for (k in S.env) x += 5;
+  return x;
+}
+function nivel(x) { var i = 0; NIVEIS.forEach(function (n, j) { if (x >= n[0]) i = j; }); return i; }
+function aviso(m) { var el = $("#aviso-xp"); el.textContent = m; el.classList.add("on"); clearTimeout(tAviso); tAviso = setTimeout(function () { el.classList.remove("on"); }, 2400); }
+
+/* ---------- blocos da trilha ---------- */
+var ET = { dado: "Dado", est: "Conta", prop: "Proposta", piada: "Piada", fe: "Ficção e fé" };
+function et(k) { return '<span class="et ' + k + '">' + ET[k] + "</span>"; }
+function barras(g) {
+  var max = Math.max.apply(null, g.r.map(function (r) { return r[1]; })), pre = g.pre || "";
+  var h = '<div class="graf"><p class="h4">' + esc(g.t) + "</p>";
+  g.r.forEach(function (r) {
+    var v = pre + nf(r[1], g.d || 0);
+    h += '<div class="bar"><span class="l">' + esc(r[0]) + '</span><span class="t"><span class="f' + (r[2] ? " " + r[2] : "") + '" style="width:' + (r[1] / max * 100).toFixed(1) + '%" title="' + esc(r[0] + ": " + v) + '"></span></span><span class="v">' + v + "</span></div>";
+  });
+  return h + (g.n ? '<p class="nota">' + esc(g.n) + "</p>" : "") + "</div>";
+}
+function pilha(g) {
+  var max = Math.max.apply(null, g.r.map(function (r) { return r[1] + r[2]; }));
+  var h = '<div class="graf"><p class="h4">' + esc(g.t) + '</p><p class="leg"><span><i style="background:var(--m-ouro)"></i>público</span><span><i style="background:var(--m-ciano)"></i>privado</span></p>';
+  g.r.forEach(function (r) {
+    h += '<div class="bar"><span class="l">' + esc(r[0]) + '</span><span class="t"><span class="f a" style="flex:0 1 ' + (r[1] / max * 100).toFixed(1) + '%;border-radius:0" title="público: R$ ' + nf(r[1], 0) + ' bi"></span><span class="f c" style="flex:0 1 ' + (r[2] / max * 100).toFixed(1) + '%" title="privado: R$ ' + nf(r[2], 0) + ' bi"></span></span><span class="v">' + nf(r[1], 0) + " + " + nf(r[2], 0) + "</span></div>";
+  });
+  return h + (g.n ? '<p class="nota">' + esc(g.n) + "</p>" : "") + "</div>";
+}
+function lados(g) {
+  return '<div><p class="h4">⚖️ ' + esc(g.t) + '</p><div class="lados"><div class="lado"><b>' + esc(g.a[0]) + "</b>" + rico(g.a[1]) + '</div><div class="lado"><b>' + esc(g.b[0]) + "</b>" + rico(g.b[1]) + "</div></div></div>";
+}
+function mm(g) {
+  function col(t, r) { return "<div><p class=\"h4\">" + t + "</p><ul>" + r.map(function (x) { return "<li><b>" + esc(x[0]) + '</b><br><span class="seta">' + esc(x[1]) + " →</span> " + esc(x[2]) + "</li>"; }).join("") + "</ul></div>"; }
+  return '<div class="mm">' + col("✅ Melhorou", g.a) + col("⚠️ Piorou ou travou", g.b) + "</div>";
+}
+function gov(r) {
+  return '<div><p class="h4">🏛️ Leitura por governo, sem veredito</p><p class="peq mudo" style="margin-bottom:8px">Os mesmos três campos para todos: os números, o que apoiadores destacam e o que críticos destacam.</p>' + r.map(function (x) {
+    return '<details class="gov"><summary>' + esc(x[0]) + "</summary><div><p>📊 <b>Números:</b> " + esc(x[1]) + "</p><p>👍 <b>Apoiadores destacam:</b> " + esc(x[2]) + "</p><p>👎 <b>Críticos destacam:</b> " + esc(x[3]) + "</p></div></details>";
+  }).join("") + "</div>";
+}
+function pares(g) {
+  return '<div><p class="h4">' + esc(g.t) + '</p><div class="pares">' + g.r.map(function (x) { return '<div class="par"><b>' + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div>"; }).join("") + "</div></div>";
+}
+function lista(g) {
+  var tag = g.o ? "ol" : "ul";
+  return '<div><p class="h4">' + (g.k ? et(g.k) : "") + esc(g.t) + "</p><" + tag + ' class="lst">' + g.r.map(function (x) { return "<li>" + rico(x) + "</li>"; }).join("") + "</" + tag + "></div>";
+}
+function tabela(g) {
+  return '<div><p class="h4">' + esc(g.t) + '</p><div class="rolar"><table class="tb"><thead><tr>' + g.c.map(function (c) { return "<th>" + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" + g.r.map(function (r) { return "<tr>" + r.map(function (c) { return "<td>" + rico(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div></div>";
+}
+var TIPOS = { barras: barras, pilha: pilha, lados: lados, mm: mm, gov: gov, pares: pares, lista: lista, tabela: tabela };
+function bloco(b) {
+  var k = b[0], v = b[1];
+  if (typeof v !== "string") return TIPOS[k] ? TIPOS[k](v) : "";
+  if (k === "piada") return '<p class="bl piada">🃏 ' + esc(v) + "</p>";
+  if (k === "serio") return '<p class="bl serio">' + rico(v) + "</p>";
+  return '<p class="bl">' + et(k) + rico(v) + "</p>";
+}
+function curto(t) { return t.length > 60 ? t.slice(0, 57).replace(/\s+\S*$/, "") + "…" : t; }
+function fontesHtml(ks) {
+  if (!ks || !ks.length) return "";
+  return '<p class="fts">Fontes: ' + ks.map(function (k) {
+    var f = FONTES[k]; if (!f) return "";
+    if (f.u) return '<a href="' + esc(f.u) + '">' + esc(curto(f.t)) + "</a>";
+    return k === "metodo" ? '<a href="#fontes">' + esc(f.t) + "</a>" : esc(f.t);
+  }).filter(Boolean).join(" · ") + "</p>";
+}
+
+/* ---------- montagem ---------- */
+function renderTrilha() {
+  var h = "";
+  ESTACOES.forEach(function (e, i) {
+    h += '<details class="est" id="' + e.id + '"' + (i === 0 ? " open" : "") + '><summary><span class="n">' + (i + 1) + "</span><h3>" + e.e + " " + esc(e.t) + '</h3><span class="selo"></span></summary><div class="corpo"><p class="frase">' + rico(e.f) + "</p>";
+    e.b.forEach(function (b) { h += bloco(b); });
+    h += '<div class="quiz"><b>🎯 Três perguntas da estação</b>';
+    e.q.forEach(function (q, j) {
+      h += '<fieldset class="q" data-q="' + e.id + "-" + j + '"><legend>' + (j + 1) + ". " + esc(q.q) + "</legend>";
+      q.o.forEach(function (o, n) { h += '<button type="button" data-o="' + n + '">' + esc(o) + "</button>"; });
+      h += '<p class="exp" hidden></p></fieldset>';
+    });
+    h += "</div>" + fontesHtml(e.ft) + "</div></details>";
+  });
+  $("#estacoes").innerHTML = h;
+}
+function textoCarta(c) { return assina(c.e + " " + c.t + ". " + c.d); }
+function renderCartas() {
+  $("#filtros").innerHTML = TEMAS.map(function (t) { return '<button type="button" data-t="' + t[0] + '" aria-pressed="false">' + esc(t[1]) + "</button>"; }).join("");
+  $("#cartas").innerHTML = CARTAS.map(function (c) {
+    return '<article class="carta' + (c.luz ? " luz" : "") + '" id="k-' + c.id + '" data-tm="' + c.tm + '"' + (c.luz ? ' data-luz="1"' : "") + ">" +
+      '<div class="topo-c"><span class="emo" aria-hidden="true">' + c.e + '</span><span class="motor">' + (c.luz ? "Boa notícia" : MOTORES[c.m]) + "</span></div>" +
+      "<h3>" + esc(c.t) + "</h3>" +
+      (c.p ? '<p class="piada-c">🃏 ' + esc(c.p) + "</p>" : '<p class="mudo peq">🎩 Aqui o Bobo tira o chapéu e não faz piada.</p>') +
+      '<div class="acoes"><button class="btn" type="button" data-a="abrir" aria-expanded="false">Ver o dado</button><button class="btn leve" type="button" data-a="pegou" aria-pressed="false">😳 Me pegou</button></div>' +
+      '<div class="verso"><p>' + et("dado") + rico(c.d) + "</p>" +
+      (c.l ? '<div class="lados"><div class="lado"><b>De um lado</b>' + rico(c.l[0]) + '</div><div class="lado"><b>Do outro</b>' + rico(c.l[1]) + "</div></div>" : "") +
+      '<p class="saida">🧭 <b>Saída pela régua do autor:</b> ' + esc(c.s) + "</p>" + fontesHtml(c.f) +
+      '<div class="acoes"><button class="btn leve" type="button" data-a="copiar">📋 Copiar para o grupo</button><a class="btn leve" data-a="zap" href="' + esc(zap(textoCarta(c))) + '">WhatsApp</a></div></div></article>';
+  }).join("");
+}
+function renderSims() {
+  $("#conv-item").innerHTML = CONV.map(function (c, i) { return '<option value="' + i + '">' + esc(c[0]) + " · " + bi(c[1]) + "</option>"; }).join("");
+}
+function renderRoda() {
+  $("#mensagens").innerHTML = MENSAGENS.map(function (m, i) {
+    return '<div class="msg" data-m="' + i + '"><p>' + rico(m) + '</p><div class="acoes"><button class="btn leve" type="button" data-a="copiar">📋 Copiar</button><a class="btn leve" data-a="zap" href="' + esc(zap(assina(m))) + '">WhatsApp</a></div></div>';
+  }).join("");
+  $("#compromissos").innerHTML = COMPROMISSOS.map(function (c) { return '<label for="cp-' + c[0] + '"><input type="checkbox" id="cp-' + c[0] + '" data-c="' + c[0] + '"><span>' + esc(c[1]) + "</span></label>"; }).join("");
+}
+function renderFontes() {
+  $("#fontes-lista").innerHTML = GRUPOS_F.map(function (g) {
+    return '<div class="painel grupo-f"><h3>' + esc(g[0]) + "</h3><ul>" + g[1].map(function (k) { var f = FONTES[k]; return "<li>" + (f.u ? '<a href="' + esc(f.u) + '">' + esc(f.t) + "</a>" : esc(f.t)) + "</li>"; }).join("") + "</ul></div>";
+  }).join("");
+}
+
+/* ---------- simuladores ---------- */
+function calcConv() {
+  var v = parseFloat(String(S.sim.convv).replace(",", "."));
+  if (!(v >= 0)) v = CONV[S.sim.conv][1];
+  var pa = v * 1e9 / POP, pc = v / PIB_BI * 100;
+  $("#conv-ano").textContent = reais(pa);
+  $("#conv-mes").textContent = reais(pa / 12);
+  $("#conv-dia").textContent = reais(pa / 365);
+  $("#conv-pib").textContent = nf(pc, pc < 10 ? 2 : 1) + "%";
+}
+function calcTorn() {
+  var s = S.sim, rec = 146.8 * s.t1 / 100, fundo = rec + (s.cres ? 20.6 : 0);
+  $("#t1-v").textContent = s.t1 + "% · " + bi(rec);
+  $("#torn-fundo").textContent = bi(fundo);
+  var itens = [["🍽️ Zerar a pobreza extrema", 32.5, "teto de R$ 32,5 bi por ano"], ["🚰 Saneamento no ritmo da meta de 2033", 18, "R$ 17 a 19 bi a mais por ano"]];
+  if (s.prio === "san") itens.reverse();
+  var resto = fundo, h = "";
+  itens.forEach(function (it) {
+    var usa = Math.min(resto, it[1]), pc = usa / it[1] * 100; resto -= usa;
+    h += '<div><div class="fila" style="justify-content:space-between"><span>' + it[0] + '</span><b class="num">' + nf(pc, 0) + '%</b></div><div class="t"><span class="f" style="width:' + pc.toFixed(1) + '%"></span></div><span class="peq mudo">' + it[2] + "</span></div>";
+  });
+  h += '<p class="peq">' + (resto > 0.05 ? "Sobram <b>" + bi(resto) + "</b> por ano para escola em tempo integral, atenção primária, investigação e pesquisa. O custo de cada uma pede estudo próprio." : "Neste cenário não sobra nada depois do piso de dignidade.") + "</p>";
+  $("#torn-cob").innerHTML = h;
+  $("#prio-pobreza").setAttribute("aria-pressed", s.prio !== "san");
+  $("#prio-san").setAttribute("aria-pressed", s.prio === "san");
+  $("#t3-v").textContent = s.t3 + "%";
+  $("#t3-total").textContent = bi(439.5 * s.t3 / 100);
+  $("#t3-priv").textContent = bi(160.1 * s.t3 / 100);
+  $("#t3-vidas").textContent = nf(Math.round(40775 * s.t3 / 10000) * 100, 0);
+}
+function calcLiga() {
+  var g = S.sim.liga, pu = 2254.2 * g / 100, pr = 1373.5 * g / 100;
+  $("#liga-v").textContent = nf(g, 1) + "%";
+  $("#liga-total").textContent = bi(pu + pr);
+  $("#liga-pub").textContent = bi(pu);
+  $("#liga-priv").textContent = bi(pr);
+  $("#liga-piso").textContent = nf(pu / 50 * 100, 0) + "%";
+}
+function aplicaSims() {
+  var s = S.sim;
+  $("#conv-item").value = String(s.conv); $("#conv-val").value = s.convv;
+  $("#t1").value = s.t1; $("#t3").value = s.t3; $("#cres").checked = !!s.cres; $("#liga").value = s.liga;
+  calcConv(); calcTorn(); calcLiga();
+}
+function tocou(k) { if (!S.sims[k]) { S.sims[k] = 1; pintar(); } else salvar(); }
+
+/* ---------- pintura do estado ---------- */
+function pintaFonte() {
+  var facil = S.fonte !== "padrao", b = $("#btn-fonte");
+  document.body.classList.toggle("padrao", !facil);
+  b.setAttribute("aria-pressed", facil);
+  b.textContent = facil ? "Aa fácil" : "Aa padrão";
+  b.setAttribute("aria-label", facil ? "Fonte de leitura fácil ligada. Tocar para a fonte padrão." : "Fonte padrão ligada. Tocar para a fonte de leitura fácil.");
+}
+function pintaQuiz() {
+  $$("fieldset.q").forEach(function (fs) {
+    var id = fs.getAttribute("data-q"), a = S.quiz[id], p = id.split("-"), q = porId(p[0]).q[+p[1]], exp = $(".exp", fs);
+    $$("button", fs).forEach(function (b) {
+      var j = +b.getAttribute("data-o"); b.className = ""; b.disabled = false;
+      if (!a) return;
+      if (a.ok) { b.disabled = true; if (j === q.c) b.className = "certa"; }
+      if (a.w.indexOf(j) >= 0) { b.className = "quase"; b.disabled = true; }
+    });
+    if (a && a.ok) { exp.hidden = false; exp.className = "exp"; exp.textContent = (a.t > 1 ? "✅ Corrigido: erro reconhecido soma honra. " : "✅ ") + q.x; }
+    else if (a && a.w.length) { exp.hidden = false; exp.className = "exp quase"; exp.textContent = "🟠 Quase. Tente outra: corrigir vale ponto."; }
+    else exp.hidden = true;
+  });
+}
+function pintaCartas() {
+  var f = S.filtro, vis = 0, ab = 0;
+  $$("#filtros button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-t") === f); });
+  $$(".carta").forEach(function (el) {
+    var id = el.id.slice(2), on = f === "todos" || el.getAttribute("data-tm") === f || (f === "luz" && el.hasAttribute("data-luz"));
+    el.hidden = !on; if (on) vis++; if (S.cartas[id]) ab++;
+    $('[data-a="pegou"]', el).setAttribute("aria-pressed", !!S.pegou[id]);
+  });
+  $("#cartas-n").textContent = vis + (vis === 1 ? " carta" : " cartas") + " neste filtro · " + ab + " de " + CARTAS.length + " já abertas";
+}
+function pintaRoda() {
+  var ks = Object.keys(S.pegou).filter(function (k) { return S.pegou[k] && cartaId(k); }), t = $("#termometro");
+  if (!ks.length) t.innerHTML = '<p class="mudo">Nenhuma carta marcada ainda. Abra as cartas e toque em “😳 Me pegou” nas que mexerem com você.</p><p><a class="btn" href="#paradoxos">Ir para as cartas</a></p>';
+  else t.innerHTML = ks.map(function (k) { var c = cartaId(k); return "<p>" + c.e + " <b>" + esc(c.t) + "</b></p>"; }).join("") + '<p class="peq mudo">Leve a primeira da lista para a roda de conversa.</p>';
+  COMPROMISSOS.forEach(function (c) { var i = $("#cp-" + c[0]); if (i) i.checked = S.comp[c[0]] === 1; });
+}
+function pintar() {
+  var x = xpTotal(), n = nivel(x), prox = NIVEIS[n + 1], feitas = 0;
+  $("#xp-topo").textContent = nf(x, 0);
+  $("#nivel-nome").textContent = NIVEIS[n][1];
+  $("#nivel-bar").style.width = (prox ? Math.min(100, (x - NIVEIS[n][0]) / (prox[0] - NIVEIS[n][0]) * 100) : 100).toFixed(1) + "%";
+  $("#nivel-txt").textContent = nf(x, 0) + " XP." + (prox ? " Faltam " + nf(prox[0] - x, 0) + " para o título de " + prox[1] + "." : " Título mais alto desta versão. A escada de honra não tem fim.");
+  $("#prog-nivel").textContent = NIVEIS[n][1] + " · " + nf(x, 0) + " XP";
+  ESTACOES.forEach(function (e) {
+    var ok = estOk(e), d = $("#" + e.id), r = e.q.filter(function (_, i) { var a = S.quiz[e.id + "-" + i]; return a && a.ok; }).length;
+    if (ok) feitas++;
+    d.setAttribute("data-ok", ok ? "1" : "0");
+    $(".selo", d).textContent = e.s + " · " + (ok ? "✅ estação concluída" : r + " de 3 respostas certas");
+  });
+  $("#prog-txt").textContent = feitas + " de " + ESTACOES.length + " estações";
+  $("#prog-bar").style.width = (feitas / ESTACOES.length * 100).toFixed(1) + "%";
+  pintaQuiz(); pintaCartas(); pintaRoda();
+  if (xpAnt !== null && x > xpAnt) aviso("+" + (x - xpAnt) + " XP · honra ao mérito" + (nivel(x) > nivel(xpAnt) ? " · novo título: " + NIVEIS[n][1] : ""));
+  xpAnt = x;
+  salvar();
+}
+
+/* ---------- abas ---------- */
+var VIEWS = ["inicio", "trilha", "paradoxos", "simuladores", "roda", "fontes"];
+function rota() {
+  var h = (location.hash || "").replace("#", "");
+  if (VIEWS.indexOf(h) < 0) h = "inicio";
+  VIEWS.forEach(function (v) { var el = $("#v-" + v); if (el) el.classList.toggle("on", v === h); });
+  $$(".doca a").forEach(function (a) { var on = a.getAttribute("data-v") === h; a.classList.toggle("on", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  window.scrollTo(0, 0);
+}
+
+/* ---------- copiar ---------- */
+function copiar(txt, btn) {
+  function ok() { var o = btn.textContent; btn.textContent = "✅ Copiado"; setTimeout(function () { btn.textContent = o; }, 1600); }
+  function falha() {
+    var caixa = btn.parentNode, ta = caixa.nextElementSibling;
+    if (!ta || !ta.classList || !ta.classList.contains("copia")) { ta = document.createElement("textarea"); ta.className = "copia"; ta.readOnly = true; ta.setAttribute("aria-label", "Texto para copiar: toque e segure"); caixa.insertAdjacentElement("afterend", ta); }
+    ta.value = txt; ta.focus(); ta.select();
+  }
+  try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(txt).then(ok, falha); return; } } catch (e) {}
+  falha();
+}
+
+/* ---------- eventos ---------- */
+function ligar() {
+  window.addEventListener("hashchange", rota);
+  $("#btn-fonte").addEventListener("click", function () { S.fonte = S.fonte === "padrao" ? "facil" : "padrao"; pintaFonte(); salvar(); });
+  $("#estacoes").addEventListener("click", function (ev) {
+    var b = ev.target.closest("button[data-o]"); if (!b) return;
+    var id = b.closest("fieldset").getAttribute("data-q"), p = id.split("-"), q = porId(p[0]).q[+p[1]], j = +b.getAttribute("data-o");
+    var a = S.quiz[id] || (S.quiz[id] = { t: 0, ok: false, w: [] });
+    if (a.ok) return;
+    a.t++;
+    if (j === q.c) a.ok = true; else if (a.w.indexOf(j) < 0) a.w.push(j);
+    pintar();
+  });
+  $("#filtros").addEventListener("click", function (ev) { var b = ev.target.closest("button[data-t]"); if (!b) return; S.filtro = b.getAttribute("data-t"); pintaCartas(); salvar(); });
+  $("#cartas").addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-a]"); if (!b) return;
+    var el = b.closest(".carta"), id = el.id.slice(2), a = b.getAttribute("data-a"), c = cartaId(id);
+    if (a === "abrir") { var ab = el.classList.toggle("aberta"); b.setAttribute("aria-expanded", ab); b.textContent = ab ? "Fechar o verso" : "Ver o dado"; if (ab && !S.cartas[id]) { S.cartas[id] = 1; pintar(); } }
+    else if (a === "pegou") { if (S.pegou[id]) delete S.pegou[id]; else S.pegou[id] = 1; pintar(); }
+    else if (a === "copiar") { copiar(textoCarta(c), b); if (!S.env[id]) { S.env[id] = 1; pintar(); } }
+    else if (a === "zap") { if (!S.env[id]) { S.env[id] = 1; pintar(); } }
+  });
+  $("#mensagens").addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-a]"); if (!b) return;
+    var i = b.closest(".msg").getAttribute("data-m"), k = "msg" + i;
+    if (b.getAttribute("data-a") === "copiar") copiar(assina(MENSAGENS[+i]), b);
+    if (!S.env[k]) { S.env[k] = 1; pintar(); }
+  });
+  $("#compromissos").addEventListener("change", function (ev) { var c = ev.target.getAttribute("data-c"); if (!c) return; S.comp[c] = ev.target.checked ? 1 : 0; pintar(); });
+  $("#conv-item").addEventListener("change", function (ev) { S.sim.conv = +ev.target.value; S.sim.convv = ""; $("#conv-val").value = ""; calcConv(); tocou("conv"); });
+  $("#conv-val").addEventListener("input", function (ev) { S.sim.convv = ev.target.value; calcConv(); tocou("conv"); });
+  $("#t1").addEventListener("input", function (ev) { S.sim.t1 = +ev.target.value; calcTorn(); tocou("torn"); });
+  $("#t3").addEventListener("input", function (ev) { S.sim.t3 = +ev.target.value; calcTorn(); tocou("torn"); });
+  $("#cres").addEventListener("change", function (ev) { S.sim.cres = ev.target.checked; calcTorn(); tocou("torn"); });
+  $("#prio-pobreza").addEventListener("click", function () { S.sim.prio = "pobreza"; calcTorn(); tocou("torn"); });
+  $("#prio-san").addEventListener("click", function () { S.sim.prio = "san"; calcTorn(); tocou("torn"); });
+  $("#liga").addEventListener("input", function (ev) { S.sim.liga = +ev.target.value; calcLiga(); tocou("liga"); });
+}
+
+/* ---------- partida ---------- */
+carregar();
+renderTrilha(); renderCartas(); renderSims(); renderRoda(); renderFontes();
+ligar(); pintaFonte(); aplicaSims(); pintar(); rota();
+/* Se a página for republicada com alguém dentro, o progresso volta. */
+try {
+  var hot = window.claude && window.claude.hot;
+  if (hot && hot.snapshot) hot.snapshot(function () { return S; });
+  if (hot && hot.ready) hot.ready(function (d) { if (d && typeof d === "object" && Object.keys(d).length) { fundir(d); pintaFonte(); aplicaSims(); xpAnt = null; pintar(); } });
+} catch (e) {}
+})();
+
+</script>
+</body>
+</html>

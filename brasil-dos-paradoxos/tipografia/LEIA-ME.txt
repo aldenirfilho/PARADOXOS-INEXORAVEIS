@@ -1,0 +1,13 @@
+Fontes tipograficas do site Brasil dos Paradoxos
+================================================
+
+Os arquivos desta pasta sao servidos pelo proprio site; nada e carregado de terceiros.
+
+- Grenze Gotisch (pesos 500, 700 e 800), subconjunto latin, do pacote npm @fontsource/grenze-gotisch 5.3.1.
+  Licenca SIL Open Font License 1.1: LICENCA-Grenze-Gotisch-OFL.txt
+- Atkinson Hyperlegible (400, 700 e 400 italico), subconjunto latin, do pacote npm @fontsource/atkinson-hyperlegible 5.3.1.
+  Licenca SIL Open Font License 1.1: LICENCA-Atkinson-Hyperlegible-OFL.txt
+- OpenDyslexic (Regular, Bold e Italic), do pacote npm open-dyslexic 1.0.3.
+  Licenca: LICENCA-OpenDyslexic.txt
+
+Os arquivos nao foram modificados.

@@ -13,6 +13,7 @@ Teste o exemplo com zero e três dias de atraso. A cobertura deve cair de duas p
 ## Ler o projeto
 
 - [Página principal](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/)
+- [Brasil dos Paradoxos — trilha, cartas e simuladores](brasil-dos-paradoxos/) · [Paradoxos](brasil-dos-paradoxos/#paradoxos) · [Simuladores](brasil-dos-paradoxos/#simuladores) · [Fontes e método](brasil-dos-paradoxos/#fontes)
 - [Quando o aviso muda o futuro](ciencia-fe-e-futuro/) · [Simulação](ciencia-fe-e-futuro/#alcance) · [Realmetaverso e NEXUS 360X](ciencia-fe-e-futuro/#projetos)
 - [Inteligência e planeta](inteligencia-e-planeta/) · [Simulador de energia](inteligencia-e-planeta/#simulador) · [Plano de 90 dias](inteligencia-e-planeta/#pilotos)
 - [Completude do Complexo](completude-do-complexo/) · [Seis perguntas](completude-do-complexo/#perguntas)
@@ -21,6 +22,12 @@ Teste o exemplo com zero e três dias de atraso. A cobertura deve cair de duas p
 - [O Preço do Medo — dossiê e comparações revistas](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/preco-do-medo/)
 - [Coleção de Paradoxos no Realmetaverso](https://aldenirfilho.github.io/realmetaverso/paradoxos/)
 - [Códice III no Projeto 360X Mundo](https://aldenirfilho.github.io/projeto-360x-mundo/codice-iii.html)
+
+## Brasil dos Paradoxos · 23/12/2026
+
+A página `brasil-dos-paradoxos/` apresenta vinte anos de dinheiro público e privado do Brasil (2006–2025) e o custo do medo em uma trilha de oito estações com perguntas, 35 cartas de paradoxos, três simuladores e um roteiro de roda de conversa. Dado, conta própria, proposta, piada e ficção aparecem com etiquetas separadas. A aba Fontes e método lista 98 referências, 91 com link, e os limites do levantamento. A tese da ignorância e do medo é do autor; os pontos em disputa mostram os dois lados, e a página não atribui culpa a pessoa ou partido.
+
+Página única que depende de JavaScript: sem ele, só o início aparece, com um aviso. O progresso fica no armazenamento local do navegador; não há cadastro, cookies nem requisições a terceiros. As fontes tipográficas estão em `brasil-dos-paradoxos/tipografia/`, com as licenças. Publicada em pasta própria; o destaque na página principal aguarda decisão do autor.
 
 ## Ciência, fé e previsões · 21/12/2026
 

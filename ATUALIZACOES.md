@@ -1,5 +1,12 @@
 # Atualizações editoriais
 
+## 23/12/2026 — Brasil dos Paradoxos
+
+- Site didático em página única sobre o dinheiro público e privado do Brasil (2006–2025) e o custo do medo: trilha de oito estações com perguntas, 35 cartas de paradoxos, três simuladores e roteiro de roda de conversa.
+- 98 referências na aba Fontes e método, 91 com link. Dado, conta própria, proposta, piada e ficção têm etiquetas separadas, e os pontos em disputa aparecem com os dois lados.
+- Fontes tipográficas servidas da própria pasta, sem requisições a terceiros. O progresso fica só no navegador de quem visita.
+- Publicado em pasta própria. O destaque na página principal aguarda decisão do autor.
+
 ## 22/12/2026 — Soberania Produtiva 360X
 
 - Quatro paradoxos sobre reposição e uma oficina fictícia inspirada no Portal do Acaraú.
