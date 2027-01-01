@@ -76,3 +76,9 @@ Site estático no GitHub Pages, branch `main`, raiz do repositório. Cada ensaio
 
 Acesso gratuito, sem cadastro, anúncios ou rastreamento incorporado pela atualização. A leitura e as tabelas da nova página funcionam sem JavaScript; os controles do simulador dependem dele. Arquivos locais e fontes do sistema. Esta revisão não altera as licenças dos acervos ou dos materiais de terceiros.
 
+
+## Descoberta pública e indexação
+
+- [Mapa XML das páginas canônicas](https://aldenirfilho.github.io/PARADOXOS-INEXORAVEIS/sitemap.xml). Envie esse endereço no Google Search Console e no Bing Webmaster Tools após verificar a propriedade.
+- Verificação local dos títulos, descrições, URLs canônicas e mapa: `python3 ferramentas/verificar_seo.py`. Acrescente cada nova página pública canônica ao mapa. A versão da oficina para guardar sem conexão aponta para o ensaio e não é incluída separadamente.
+- O site usa uma URL de projeto do GitHub Pages. A política `robots.txt` é determinada na raiz do host `aldenirfilho.github.io`, não nesta subpasta. A publicação do mapa não garante que buscadores indexem cada página nem uma posição específica.
